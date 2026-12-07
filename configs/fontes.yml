@@ -1,0 +1,43 @@
+projeto: Floresta Viva AI
+versao_pipeline: "0.1.0-etapa1"
+
+regioes_prioritarias:
+  - id: transamazonica
+    nome: Transamazônica
+    prioridade_regiao: 1
+    municipios_ibge: ["1508153", "1505650", "1504455"]  # Uruará, Placas, Medicilândia
+  - id: baixo_amazonas
+    nome: Baixo Amazonas
+    prioridade_regiao: 2
+    municipios_ibge: ["1505108", "1505306"]  # Óbidos, Oriximiná
+  - id: santarem_tapara
+    nome: Santarém e Tapará
+    prioridade_regiao: 3
+    municipios_ibge: ["1506807"]  # Santarém (Tapará como território dentro/relacionado)
+  - id: baixo_tocantins_marajo
+    nome: Baixo Tocantins e Marajó
+    prioridade_regiao: 4
+    municipios_ibge: []  # vigilância regional — preenchimento ampliado depois
+
+inpe_queimadas:
+  nome: INPE Programa Queimadas
+  tipo_dado: foco_calor
+  disclaimer: "Foco de calor não equivale a área queimada medida."
+  csv_diario_brasil: "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/diario/Brasil/focos_diario_br_{yyyymmdd}.csv"
+  portal: "https://data.inpe.br/queimadas/dados-abertos/"
+  estado_filtro: "PARÁ"
+  estado_id: 15
+  janela_dias_padrao: 3
+
+prioridade_v0_experimental:
+  aviso: "Pesos experimentais — não validados cientificamente."
+  pesos:
+    intensidade: 0.35
+    recencia: 0.20
+    exposicao_regiao: 0.25
+    clima: 0.10
+    oficial: 0.10
+  limiares_score:
+    P1: 0.65
+    P2: 0.40
+    P3: 0.20

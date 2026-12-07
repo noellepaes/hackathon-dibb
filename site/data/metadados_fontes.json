@@ -1,0 +1,14 @@
+{
+  "atualizado_em": "2026-12-06T21:34:07.152734+00:00",
+  "fontes": [
+    {
+      "id": "inpe_queimadas",
+      "nome": "INPE Programa Queimadas",
+      "produto": "Focos de calor CSV diário",
+      "url": "https://data.inpe.br/queimadas/dados-abertos/",
+      "tipo": "foco_calor",
+      "status": "ok",
+      "licenca_nota": "Dados abertos INPE — citar a fonte no site."
+    }
+  ]
+}

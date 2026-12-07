@@ -1,0 +1,57 @@
+1. Abertura
+No topo aparece a pergunta do projeto: "E se a IA não só previsse onde a floresta vai cair, mas mostrasse oportunidades que ajudam a mantê-la em pé?". Logo abaixo vêm três números do Pará:
+
+R$ 13,85 bilhões gerados pela bioeconomia;
+só 2,9% do valor da castanha fica com quem coleta;
+1.130 km² desmatados no último ano.
+
+É o que prende a atenção de quem chega.
+
+2. O mapa
+É a parte principal: um mapa da Amazônia, ou só do Pará, com uma bolinha em cada município. Uns botões trocam o que o mapa mostra:
+
+Risco: a cor mostra onde a floresta está mais ameaçada. Amarelo é pouco risco, laranja forte é muito.
+Bioeconomia: a cor mostra onde já existe produção de açaí, castanha, cacau ou mandioca.
+Prioridade: junta os dois e pinta cada município pelo tipo de ação que ele precisa.
+
+Por cima aparecem os polos, como o Tapará, a Transamazônica e o Baixo Tocantins, marcados com um símbolo diferente.
+
+3. A ficha
+Ao clicar num município, abre ao lado uma ficha com:
+
+o nível de risco e os motivos dele, como "muitos alertas" ou "pouca chuva";
+o que o município produz e quanto vale;
+a situação documental: se tem certificação, se tem ato oficial ou se não há informação;
+uma sugestão, por exemplo: "fortalecer a cadeia do açaí junto com monitoramento".
+
+4. A matriz
+Um gráfico com o risco na horizontal e o potencial da bioeconomia na vertical, dividido em quatro quadrados:
+
+Risco alto e muita produção: conservar e fortalecer a bioeconomia. É o grupo mais importante.
+Risco alto e pouca produção: fiscalizar primeiro.
+Risco baixo e muita produção: investir na cadeia.
+Risco baixo e pouca produção: só acompanhar.
+
+5. Ranking
+Uma lista dos municípios mais prioritários, com busca e filtros por estado.
+
+6. Queimadas
+As regiões onde o fogo ameaça a produção, em ordem de prioridade, com o que aconteceu e o que vigiar. Também mostra uma "ficha do alerta", que diz onde foi, quando, qual atividade está em risco e de onde veio a informação.
+
+7. Garimpo e uso do solo
+Áreas de mineração, principalmente dentro de terras indígenas e unidades de conservação, usando dados do MapBiomas.
+
+8. Assistente
+Uma caixinha onde dá para perguntar "Onde priorizar o açaí no Pará?" e o site responde com os municípios e o motivo.
+
+9. Fontes e limites
+No final, de onde vem cada dado e o que ele não prova. Por exemplo: alerta não é taxa oficial, e sem certificação não significa ilegal.
+
+O que tem por trás
+Os dados não ficam guardados no site. Um programa em Python baixa as informações do INPE, do IBGE e do MapBiomas, cruza tudo por município e gera um arquivo. O site só lê esse arquivo e desenha o mapa e as fichas. Se aparecer um dado novo, muda o programa e o site continua igual.
+
+Quase tudo isso já existe no protótipo que eu publiquei: abertura, mapa, fichas, matriz, ranking, queimadas e assistente. O que falta:
+
+a camada de garimpo;
+os dados reais nos municípios, porque hoje os valores são ilustrativos;
+o risco calculado pelo modelo treinado com o PRODES.

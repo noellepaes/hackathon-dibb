@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+data/raw/
+data/interim/
+logs/
+.DS_Store
+Thumbs.db
+*_extracted.txt
