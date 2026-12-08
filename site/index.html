@@ -3,70 +3,547 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Floresta Viva AI — Queimadas Pará</title>
+  <title>Floresta Viva AI — Monitoramento de Queimadas no Pará</title>
+  <meta name="description" content="Plataforma de monitoramento ambiental do Pará: focos de calor do INPE (Programa Queimadas), alertas municipais, territórios e bioeconomia." />
+  <meta name="theme-color" content="#123D2B" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Floresta Viva AI — Inteligência para proteger o futuro da floresta" />
+  <meta property="og:description" content="Mapa e alertas de focos de calor no Pará com dados abertos do INPE." />
+  <meta property="og:locale" content="pt_BR" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" />
+
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin="" />
   <link rel="stylesheet" href="css/styles.css" />
+
+  <script defer
+          src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+          crossorigin=""></script>
+  <script defer src="js/secoes.js"></script>
+  <script defer src="js/app.js"></script>
 </head>
+
 <body>
-  <header class="hero">
-    <p class="brand">Floresta Viva AI</p>
-    <h1>Monitoramento de focos de calor no Pará</h1>
-    <p class="lead">
-      Dados abertos do INPE Programa Queimadas. Foco de calor não é área queimada.
-    </p>
-    <div class="hero-stats" id="hero-stats"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="header-inner">
+      <a class="logo" href="#inicio" aria-label="Floresta Viva AI — início">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <ellipse cx="24" cy="24" rx="21" ry="9" transform="rotate(-28 24 24)" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/>
+          <path d="M24 6c9 7 12 17 6 27-2 3-4 5-6 8-2-3-4-5-6-8-6-10-3-20 6-27z" fill="#57945B"/>
+          <path d="M24 13v27M24 22l-5-4M24 29l5-4" stroke="#123D2B" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <circle cx="41" cy="14" r="2.6" fill="#DDEBD5"/>
+        </svg>
+        <span class="logo-text">Floresta Viva <b>AI</b></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menu</span>
+      </button>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#projeto">O projeto</a></li>
+          <li><a href="#monitoramento">Monitoramento</a></li>
+          <li><a href="#territorios">Territórios</a></li>
+          <li><a href="#bioeconomia">Bioeconomia</a></li>
+          <li><a href="#metodologia">Metodologia</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn-leaf header-cta" href="#monitoramento">Abrir monitoramento</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="toolbar">
-    <label>
-      Prioridade
-      <select id="filtro-prioridade">
-        <option value="todas">Todas</option>
-        <option value="P1">P1</option>
-        <option value="P2">P2</option>
-        <option value="P3">P3</option>
-        <option value="P4">P4</option>
-      </select>
-    </label>
-    <label>
-      Município
-      <select id="filtro-municipio">
-        <option value="todos">Todos</option>
-      </select>
-    </label>
-    <label>
-      Busca
-      <input id="busca" type="search" placeholder="Ex.: Uruará" />
-    </label>
-    <p class="toolbar-note" id="meta-linha"></p>
-  </section>
+  <main id="conteudo">
 
-  <main class="layout">
-    <div id="mapa" aria-label="Mapa de focos de calor"></div>
-    <aside id="painel">
-      <h2>Alertas municipais</h2>
-      <ol id="lista-alertas"></ol>
-      <article id="ficha" class="ficha vazia">
-        <p>Selecione um alerta ou um foco no mapa.</p>
-      </article>
-    </aside>
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-topo" aria-hidden="true"></div>
+
+      <svg class="hero-orbita" viewBox="0 0 600 600" aria-hidden="true">
+        <ellipse cx="300" cy="300" rx="280" ry="110" transform="rotate(-22 300 300)" />
+        <ellipse cx="300" cy="300" rx="220" ry="80" transform="rotate(-22 300 300)" class="fina" />
+        <g class="satelite">
+          <rect x="-7" y="-4" width="14" height="8" rx="1.5" />
+          <rect x="-22" y="-2.5" width="12" height="5" class="painel" />
+          <rect x="10" y="-2.5" width="12" height="5" class="painel" />
+        </g>
+      </svg>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-local">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            Pará, Amazônia brasileira
+          </p>
+          <h1 id="hero-titulo">Inteligência para proteger o futuro da floresta.</h1>
+          <p class="hero-sub">
+            Monitoramento ambiental inteligente para compreender os alertas, acompanhar o território
+            e fortalecer caminhos para uma Amazônia sustentável.
+          </p>
+          <div class="hero-acoes">
+            <a class="btn btn-leaf btn-lg" href="#monitoramento">Explorar monitoramento</a>
+            <a class="btn btn-ghost btn-lg" href="#projeto">Conhecer o projeto</a>
+          </div>
+        </div>
+
+        <aside class="hero-hud" aria-label="Situação dos dados">
+          <p class="hud-titulo">
+            <span class="hud-pulso" aria-hidden="true"></span>
+            Dados de satélite
+          </p>
+          <dl>
+            <div><dt>Fonte</dt><dd id="hud-fonte">INPE — Programa Queimadas</dd></div>
+            <div><dt>Atualizado em</dt><dd id="hud-atualizado">carregando…</dd></div>
+            <div><dt>Centro do mapa</dt><dd>3°48′ S · 52°30′ O</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="hero-faixa">
+        <div class="hero-stats" id="hero-stats" aria-live="polite"></div>
+        <p class="hero-aviso">Foco de calor é a detecção de fogo ativo por satélite. <strong>Não equivale a área queimada.</strong></p>
+      </div>
+    </section>
+
+    <section class="secao sobre" id="projeto" aria-labelledby="sobre-titulo">
+      <div class="container sobre-grid">
+        <div class="sobre-texto revelar">
+          <p class="kicker">O projeto</p>
+          <h2 id="sobre-titulo">Conhecer o território é o primeiro passo para protegê-lo.</h2>
+          <p class="sobre-lead">
+            O Floresta Viva AI reúne dados abertos de satélite, informação geográfica e um modelo
+            experimental de priorização para transformar milhares de detecções de fogo em alertas
+            municipais que qualquer pessoa consegue ler.
+          </p>
+          <p>
+            Cada foco de calor detectado pelo INPE no Pará é associado ao seu município, agrupado em um
+            alerta e classificado por prioridade. O resultado aparece em um mapa interativo e em fichas
+            que explicam o motivo de cada classificação.
+          </p>
+
+          <ul class="pilares">
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="4"/><path d="M6 6l5 5M26 26l-5-5M4 16a12 12 0 0 1 12-12M28 16a12 12 0 0 1-12 12"/></svg>
+              <div><h3>Dados de satélite</h3><p>Focos de calor do Programa Queimadas, do INPE, lidos do arquivo diário.</p></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="3"/><path d="M12 4v4M20 4v4M12 24v4M20 24v4M4 12h4M4 20h4M24 12h4M24 20h4"/></svg>
+              <div><h3>Inteligência artificial</h3><p>Score experimental (v0) que ordena os alertas. Os pesos ainda estão em validação.</p></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 8l8-3 8 3 8-3v19l-8 3-8-3-8 3z"/><path d="M12 5v19M20 8v19"/></svg>
+              <div><h3>Informação geográfica</h3><p>Municípios, polos e regiões prioritárias organizam o que está acontecendo e onde.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="sobre-foto revelar">
+          <div class="foto foto-sobre" role="img" aria-label="Rio atravessando a floresta amazônica"></div>
+          <figcaption>Rios e floresta: o território que os dados ajudam a acompanhar.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao monitoramento" id="monitoramento" aria-labelledby="mon-titulo">
+      <div class="container-largo">
+        <div class="secao-cabeca revelar">
+          <div>
+            <p class="kicker">Monitoramento</p>
+            <h2 id="mon-titulo">Focos de calor no Pará, município por município</h2>
+          </div>
+          <p class="secao-intro">
+            Cada ponto é uma detecção de fogo ativo feita por satélite. Escolha um alerta na lista ou
+            clique em um ponto do mapa para abrir a ficha completa.
+          </p>
+        </div>
+
+        <div class="aviso-foco" role="note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 0 2 1 3 2 3 0-3 0-5 1-8z"/></svg>
+          <p><strong>Foco de calor não é área queimada.</strong> Um foco indica fogo ativo no momento da passagem do satélite. Ele não mede o tamanho da área atingida, e vários focos podem pertencer ao mesmo incêndio.</p>
+        </div>
+
+        <section class="toolbar" aria-labelledby="titulo-filtros">
+          <h3 id="titulo-filtros" class="sr-only">Filtros</h3>
+
+          <label for="filtro-prioridade">
+            Prioridade
+            <select id="filtro-prioridade" name="prioridade">
+              <option value="todas">Todas</option>
+              <option value="P1">P1 — Crítica</option>
+              <option value="P2">P2 — Alta</option>
+              <option value="P3">P3 — Média</option>
+              <option value="P4">P4 — Baixa</option>
+            </select>
+          </label>
+
+          <label for="filtro-municipio">
+            Município
+            <select id="filtro-municipio" name="municipio">
+              <option value="todos">Todos</option>
+            </select>
+          </label>
+
+          <label for="busca">
+            Buscar
+            <input id="busca" name="busca" type="search"
+                   placeholder="Ex.: Uruará" autocomplete="off" />
+          </label>
+
+          <p class="toolbar-note" id="meta-linha" aria-live="polite"></p>
+        </section>
+
+        <div class="layout">
+          <div class="mapa-moldura">
+            <div id="mapa" role="region" aria-label="Mapa interativo de focos de calor no Pará">
+              <div class="mapa-carregando" id="mapa-carregando">
+                <span class="spinner" aria-hidden="true"></span>
+                Carregando focos de calor…
+              </div>
+            </div>
+            <div class="legenda" aria-label="Legenda de prioridade">
+              <span class="legenda-titulo">Prioridade do alerta</span>
+              <span><i class="bola P1"></i>P1 Crítica</span>
+              <span><i class="bola P2"></i>P2 Alta</span>
+              <span><i class="bola P3"></i>P3 Média</span>
+              <span><i class="bola P4"></i>P4 Baixa</span>
+            </div>
+          </div>
+
+          <aside id="painel" aria-labelledby="titulo-alertas">
+            <div class="painel-cabeca">
+              <h3 id="titulo-alertas">Alertas municipais</h3>
+              <span class="painel-contagem" id="contagem-alertas" aria-live="polite"></span>
+            </div>
+
+            <ol id="lista-alertas" aria-live="polite"></ol>
+
+            <article id="ficha" class="ficha vazia" aria-live="polite">
+              <p>Selecione um alerta na lista ou um foco no mapa para ver os detalhes.</p>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao territorios" id="territorios" aria-labelledby="ter-titulo">
+      <div class="container-largo territorios-grid">
+        <div class="territorios-texto revelar">
+          <p class="kicker">Territórios</p>
+          <h2 id="ter-titulo">O Pará visto por polos e municípios</h2>
+          <p>
+            O monitoramento acompanha os municípios paraenses com focos detectados e os agrupa nos polos
+            definidos pela equipe. As regiões prioritárias são
+            <strong>Transamazônica, Baixo Amazonas, Santarém/Tapará e Baixo Tocantins/Marajó</strong>.
+          </p>
+
+          <div class="polos" id="lista-polos" aria-live="polite">
+            <p class="polos-vazio">Os polos aparecem aqui quando os dados forem carregados.</p>
+          </div>
+
+          <p class="nota-pendente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg>
+            Os círculos marcam a posição de referência de cada município e não seus limites. Polígonos municipais,
+            áreas de interesse ambiental e áreas produtivas ainda não foram integrados. Por isso não aparecem no mapa.
+          </p>
+        </div>
+
+        <div class="territorio-mapa-moldura revelar">
+          <div id="mapa-territorio" role="region" aria-label="Mapa de municípios com focos, agrupados por polo"></div>
+          <p class="territorio-legenda">Tamanho do círculo proporcional ao número de focos no município. Clique para abrir o alerta.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao bioeconomia" id="bioeconomia" aria-labelledby="bio-titulo">
+      <div class="container-largo">
+        <div class="secao-cabeca revelar">
+          <div>
+            <p class="kicker kicker-claro">Bioeconomia</p>
+            <h2 id="bio-titulo">Uma floresta que também gera oportunidades</h2>
+          </div>
+          <p class="secao-intro">
+            Preservar a floresta também significa proteger as cadeias produtivas e as comunidades que
+            vivem dela. O fogo perto dessas atividades é um dos critérios que o projeto observa.
+          </p>
+        </div>
+
+        <ul class="bio-grade" id="bio-grade">
+          <li class="bio-card bio-grande" data-cadeia="acai">
+            <div class="foto foto-acai" role="img" aria-label="Cachos de açaí"></div>
+            <div class="bio-texto">
+              <h3>Açaí</h3>
+              <p>Base da alimentação e da renda de comunidades ribeirinhas, colhido nas várzeas.</p>
+              <p class="bio-dado" hidden></p>
+            </div>
+          </li>
+          <li class="bio-card" data-cadeia="castanha">
+            <div class="foto foto-castanha" role="img" aria-label="Castanhas-do-pará"></div>
+            <div class="bio-texto">
+              <h3>Castanha-do-pará</h3>
+              <p>Coletada na floresta em pé. Depende de castanheiras vivas e de mata conservada.</p>
+              <p class="bio-dado" hidden></p>
+            </div>
+          </li>
+          <li class="bio-card" data-cadeia="cacau">
+            <div class="foto foto-cacau" role="img" aria-label="Frutos de cacau"></div>
+            <div class="bio-texto">
+              <h3>Cacau</h3>
+              <p>Cultivado à sombra da floresta, em sistemas agroflorestais da Transamazônica.</p>
+              <p class="bio-dado" hidden></p>
+            </div>
+          </li>
+          <li class="bio-card" data-cadeia="mandioca">
+            <div class="foto foto-mandioca" role="img" aria-label="Raízes de mandioca"></div>
+            <div class="bio-texto">
+              <h3>Mandioca</h3>
+              <p>Farinha, tucupi e goma: presente na mesa e na economia de quase todo o estado.</p>
+              <p class="bio-dado" hidden></p>
+            </div>
+          </li>
+          <li class="bio-card" data-cadeia="pesca">
+            <div class="foto foto-pesca" role="img" aria-label="Pesca artesanal no rio"></div>
+            <div class="bio-texto">
+              <h3>Pesca e pirarucu</h3>
+              <p>Manejo comunitário nos lagos e rios do Baixo Amazonas.</p>
+              <p class="bio-dado" hidden></p>
+            </div>
+          </li>
+          <li class="bio-card bio-grande" data-cadeia="florestais">
+            <div class="foto foto-florestais" role="img" aria-label="Produtos florestais não madeireiros"></div>
+            <div class="bio-texto">
+              <h3>Produtos florestais</h3>
+              <p>Óleos, sementes, fibras e resinas que só existem enquanto a floresta existe.</p>
+              <p class="bio-dado" hidden></p>
+            </div>
+          </li>
+        </ul>
+        <p class="bio-nota">
+          Não mostramos dados de produção porque eles ainda não foram validados pela equipe. Quando aparece,
+          a contagem de alertas vem do campo “atividade exposta” do arquivo de dados.
+        </p>
+      </div>
+    </section>
+
+    <section class="secao indicadores" id="indicadores" aria-labelledby="ind-titulo">
+      <div class="container-largo">
+        <div class="secao-cabeca revelar">
+          <div>
+            <p class="kicker">Dados e indicadores</p>
+            <h2 id="ind-titulo">O que os dados desta janela mostram</h2>
+          </div>
+          <p class="secao-intro" id="ind-origem">
+            Todos os números abaixo são calculados no navegador a partir do arquivo gerado pelo pipeline.
+          </p>
+        </div>
+
+        <div class="ind-numeros" id="ind-numeros" aria-live="polite"></div>
+
+        <div class="ind-graficos">
+          <figure class="grafico">
+            <figcaption>
+              <h3>Alertas por prioridade</h3>
+              <p>Quantidade de municípios em cada nível do modelo experimental.</p>
+            </figcaption>
+            <div class="barras" id="graf-prioridade"></div>
+          </figure>
+
+          <figure class="grafico">
+            <figcaption>
+              <h3>Municípios com mais focos</h3>
+              <p>Os 8 municípios com mais detecções na janela.</p>
+            </figcaption>
+            <div class="barras" id="graf-municipios"></div>
+          </figure>
+
+          <figure class="grafico grafico-largo">
+            <figcaption>
+              <h3>Focos por dia</h3>
+              <p>Detecções no mapa agrupadas pela data da passagem do satélite (GMT).</p>
+            </figcaption>
+            <div class="colunas" id="graf-dias"></div>
+          </figure>
+        </div>
+
+        <p class="ind-pendente">
+          Os boletins oficiais da SEMAS e do Ibama ainda não foram integrados. Por isso esta seção não mostra área queimada nem
+          situação oficial agregada.
+        </p>
+      </div>
+    </section>
+
+    <section class="secao conteudos" id="conteudos" aria-labelledby="cont-titulo">
+      <div class="container-largo">
+        <div class="secao-cabeca revelar">
+          <div>
+            <p class="kicker">Para entender</p>
+            <h2 id="cont-titulo">Informação ambiental sem complicação</h2>
+          </div>
+        </div>
+
+        <div class="editorial">
+          <article class="materia materia-destaque revelar">
+            <div class="foto foto-materia-1" role="img" aria-label="Fumaça sobre a floresta vista do alto"></div>
+            <div class="materia-texto">
+              <p class="materia-tema">Queimadas</p>
+              <h3>O que um foco de calor diz e o que ele não diz</h3>
+              <p>
+                Satélites detectam pontos com temperatura muito acima do entorno. Isso indica fogo ativo
+                naquele momento, mas não informa a área queimada, a causa do fogo nem se ele já foi controlado.
+              </p>
+              <a class="link-seta" href="#metodologia">Ler a metodologia</a>
+            </div>
+          </article>
+
+          <article class="materia revelar">
+            <div class="foto foto-materia-2" role="img" aria-label="Floresta densa"></div>
+            <div class="materia-texto">
+              <p class="materia-tema">Monitoramento</p>
+              <h3>Como a prioridade de um alerta é definida</h3>
+              <p>O modelo v0 gera um score experimental para cada município. Cada ficha mostra os motivos da classificação.</p>
+              <a class="link-seta" href="#monitoramento">Ver os alertas</a>
+            </div>
+          </article>
+
+          <article class="materia revelar">
+            <div class="foto foto-materia-3" role="img" aria-label="Comunidade ribeirinha"></div>
+            <div class="materia-texto">
+              <p class="materia-tema">Bioeconomia</p>
+              <h3>Por que o fogo importa para quem vive da floresta</h3>
+              <p>Açaí, castanha e cacau dependem de floresta em pé. O fogo próximo dessas áreas ameaça renda e alimento.</p>
+              <a class="link-seta" href="#bioeconomia">Conhecer as cadeias</a>
+            </div>
+          </article>
+
+          <article class="materia materia-status revelar">
+            <div class="materia-texto">
+              <p class="materia-tema">Atualizações do projeto</p>
+              <h3>Últimos dados processados</h3>
+              <p id="status-atualizacao">Aguardando o carregamento dos dados.</p>
+              <ul class="status-lista">
+                <li class="ok">Coleta diária dos focos do INPE</li>
+                <li class="ok">Alertas municipais com score experimental</li>
+                <li class="pendente">Integração com boletins da SEMAS e do Ibama</li>
+                <li class="pendente">Polígonos de áreas produtivas</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao fontes" id="metodologia" aria-labelledby="titulo-fontes">
+      <div class="container fontes-grid">
+        <div>
+          <p class="kicker">Metodologia</p>
+          <h2 id="titulo-fontes">Fontes, metodologia e limitações</h2>
+          <p class="fontes-intro">Transparência sobre de onde vêm os dados e até onde eles vão.</p>
+        </div>
+
+        <dl>
+          <div>
+            <dt>Fonte dos focos</dt>
+            <dd>
+              INPE, Programa Queimadas (arquivo CSV diário).
+              <a href="https://data.inpe.br/queimadas/dados-abertos/" target="_blank" rel="noopener noreferrer">
+                Acessar dados abertos<span class="sr-only"> (abre em nova aba)</span>
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt>Tipo de dado</dt>
+            <dd>Foco de calor (fogo ativo) detectado por satélite. <em>Não</em> representa área queimada medida.</dd>
+          </div>
+          <div>
+            <dt>Classificação de prioridade</dt>
+            <dd>Modelo experimental (v0), com pesos ainda não validados cientificamente.</dd>
+          </div>
+          <div>
+            <dt>Regiões prioritárias</dt>
+            <dd>Transamazônica, Baixo Amazonas, Santarém/Tapará e Baixo Tocantins/Marajó, conforme documentação da equipe.</dd>
+          </div>
+          <div>
+            <dt>Situação oficial</dt>
+            <dd>Os boletins da SEMAS e do Ibama ainda não foram integrados de forma automática nesta etapa.</dd>
+          </div>
+          <div>
+            <dt>Limites territoriais</dt>
+            <dd>Municípios aparecem por ponto de referência. Polígonos e áreas produtivas estão pendentes.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="cta-final" aria-labelledby="cta-titulo">
+      <div class="cta-topo" aria-hidden="true"></div>
+      <div class="container cta-inner revelar">
+        <h2 id="cta-titulo">A tecnologia também pode ajudar a manter a floresta viva.</h2>
+        <p>Explore informações ambientais, acompanhe os alertas e conheça uma nova maneira de olhar para o território amazônico.</p>
+        <a class="btn btn-leaf btn-lg" href="#monitoramento">Acessar monitoramento</a>
+      </div>
+    </section>
   </main>
 
-  <section class="fontes">
-    <h2>Fontes, metodologia e limites</h2>
-    <ul>
-      <li><strong>Fonte dos focos:</strong> INPE — Programa Queimadas (CSV diário). <a href="https://data.inpe.br/queimadas/dados-abertos/" target="_blank" rel="noopener">Dados abertos</a>.</li>
-      <li><strong>Tipo de dado:</strong> foco de calor / fogo ativo detectado por satélite — <em>não</em> área queimada medida.</li>
-      <li><strong>Prioridade:</strong> classificação experimental (v0) com pesos ainda não validados cientificamente.</li>
-      <li><strong>Regiões prioritárias:</strong> Transamazônica, Baixo Amazonas, Santarém/Tapará, Baixo Tocantins/Marajó (documentação da equipe).</li>
-      <li><strong>Situação oficial:</strong> boletins SEMAS/Ibama ainda não automatizados nesta etapa.</li>
-    </ul>
-  </section>
+  <footer class="site-footer" id="contato">
+    <div class="container-largo footer-grid">
+      <div class="footer-marca">
+        <a class="logo" href="#inicio">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <ellipse cx="24" cy="24" rx="21" ry="9" transform="rotate(-28 24 24)" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/>
+            <path d="M24 6c9 7 12 17 6 27-2 3-4 5-6 8-2-3-4-5-6-8-6-10-3-20 6-27z" fill="#57945B"/>
+            <path d="M24 13v27M24 22l-5-4M24 29l5-4" stroke="#123D2B" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+            <circle cx="41" cy="14" r="2.6" fill="#DDEBD5"/>
+          </svg>
+          <span class="logo-text">Floresta Viva <b>AI</b></span>
+        </a>
+        <p>
+          Plataforma experimental de monitoramento ambiental do Pará, feita com dados abertos de satélite
+          para apoiar a informação sobre queimadas e o cuidado com a floresta.
+        </p>
+      </div>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="js/app.js"></script>
+      <nav aria-label="Rodapé">
+        <h2>Navegação</h2>
+        <ul>
+          <li><a href="#projeto">O projeto</a></li>
+          <li><a href="#monitoramento">Monitoramento</a></li>
+          <li><a href="#territorios">Territórios</a></li>
+          <li><a href="#bioeconomia">Bioeconomia</a></li>
+          <li><a href="#indicadores">Indicadores</a></li>
+          <li><a href="#metodologia">Metodologia</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Fontes de dados</h2>
+        <ul>
+          <li><a href="https://data.inpe.br/queimadas/dados-abertos/" target="_blank" rel="noopener noreferrer">INPE, Programa Queimadas<span class="sr-only"> (abre em nova aba)</span></a></li>
+          <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap<span class="sr-only"> (abre em nova aba)</span></a></li>
+          <li><a href="https://carto.com/attributions" target="_blank" rel="noopener noreferrer">CARTO (mapa base)<span class="sr-only"> (abre em nova aba)</span></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Contato</h2>
+        <p>Projeto desenvolvido para o Hackathon HACKTROM.</p>
+      </div>
+    </div>
+
+    <div class="container-largo footer-base">
+      <p><strong>Floresta Viva AI</strong>, Hackathon HACKTROM, <span id="ano-atual">2026</span></p>
+      <p class="footer-note">Ferramenta experimental de apoio à informação. Não substitui comunicados oficiais.</p>
+    </div>
+  </footer>
 </body>
 </html>
