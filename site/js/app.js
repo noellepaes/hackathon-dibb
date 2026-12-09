@@ -69,7 +69,7 @@
   function normalizar(txt) {
     return String(txt ?? "")
       .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[̀-ͯ]/g, "")
       .toLowerCase();
   }
 

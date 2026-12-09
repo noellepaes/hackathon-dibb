@@ -146,7 +146,7 @@ a:hover { color: var(--floresta); }
   cursor: pointer;
 }
 .btn:active { transform: translateY(1px); }
-.btn-lg { padding: .95rem 1.6rem; font-size: 1.06rem; }
+.btn-lg { padding: 1.05rem 1.85rem; font-size: 1.15rem; }
 
 .btn-leaf { background: var(--folha); color: var(--branco); }
 .btn-leaf:hover { background: var(--amazonico); color: var(--branco); }
@@ -205,9 +205,10 @@ a:hover { color: var(--floresta); }
 .logo-text b { font-weight: 700; color: var(--suave); }
 
 .main-nav {
-  margin-left: auto;
+  flex: 1;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 1.75rem;
 }
 .main-nav ul {
@@ -221,7 +222,7 @@ a:hover { color: var(--floresta); }
   color: rgba(255,255,255,.88);
   text-decoration: none;
   font-weight: 600;
-  font-size: .98rem;
+  font-size: 1.05rem;
   padding-block: .4rem;
 }
 .main-nav ul a::after {
@@ -280,10 +281,10 @@ a:hover { color: var(--floresta); }
   position: absolute; inset: -4%;
   z-index: -3;
   background:
-    url("../img/hero-amazonia.jpg") center 40% / cover no-repeat,
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_Amazon_Rainforest.jpg?width=2400") center 40% / cover no-repeat,
     radial-gradient(1200px 700px at 75% 30%, #2d6b48 0%, transparent 60%),
     linear-gradient(160deg, #1b4a33 0%, #0e2f21 100%);
-  animation: respirar 28s ease-in-out infinite alternate;
+  animation: entrar-fundo 2.6s var(--ease) both, respirar 28s ease-in-out 2.6s infinite alternate;
 }
 .hero::before {
   content: "";
@@ -298,35 +299,69 @@ a:hover { color: var(--floresta); }
   background: url("../img/topografia-clara.svg") center / cover no-repeat;
   opacity: .1;
   mix-blend-mode: screen;
+  animation: deriva 40s ease-in-out infinite alternate;
 }
+
+@keyframes entrar-fundo {
+  from { transform: scale(1.16); filter: brightness(.45) saturate(.7); }
+  to   { transform: scale(1); filter: none; }
+}
+@keyframes deriva {
+  from { transform: translate(0, 0) scale(1.05); }
+  to   { transform: translate(-3%, 2%) scale(1.12); }
+}
+@keyframes subir {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes entrar-lado {
+  from { opacity: 0; transform: translateX(48px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes palavra {
+  from { transform: translateY(110%); }
+  to   { transform: none; }
+}
+@keyframes brilho {
+  from { transform: translateX(-120%) skewX(-20deg); }
+  to   { transform: translateX(320%) skewX(-20deg); }
+}
+
+.hero-anim {
+  opacity: 0;
+  animation: subir 1s var(--ease) var(--d, 0s) forwards;
+}
+.hero-anim-lado { animation-name: entrar-lado; }
+
+.hero h1.dividido .palavra {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: .14em;
+  margin-bottom: -.14em;
+  vertical-align: top;
+}
+.hero h1.dividido .palavra > span {
+  display: inline-block;
+  transform: translateY(110%);
+  animation: palavra 1s var(--ease) calc(.35s + var(--i) * .08s) forwards;
+}
+
+.hero-acoes .btn { position: relative; overflow: hidden; }
+.hero-acoes .btn-leaf::after {
+  content: "";
+  position: absolute; top: 0; bottom: 0; left: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+  transform: translateX(-120%) skewX(-20deg);
+  animation: brilho 1.2s var(--ease) 2.2s 1;
+}
+.hero-acoes .btn-leaf:hover::after { animation: brilho .9s var(--ease); }
+.hero-acoes .btn:hover { transform: translateY(-2px); }
 
 @keyframes respirar {
   from { transform: scale(1); }
   to   { transform: scale(1.06) translate(-1%, -1%); }
 }
-
-.hero-orbita {
-  position: absolute;
-  right: -6vw; top: 8vh;
-  width: min(58vw, 760px);
-  z-index: -1;
-  pointer-events: none;
-}
-.hero-orbita ellipse {
-  fill: none;
-  stroke: rgba(221,235,213,.35);
-  stroke-width: 1.2;
-  stroke-dasharray: 2 7;
-}
-.hero-orbita ellipse.fina { stroke: rgba(221,235,213,.18); stroke-dasharray: none; }
-.hero-orbita .satelite {
-  fill: var(--suave);
-  offset-path: path("M 40.4 404.9 A 280 110 -22 1 1 559.6 195.1 A 280 110 -22 1 1 40.4 404.9");
-  offset-rotate: auto;
-  animation: orbita 38s linear infinite;
-}
-.hero-orbita .satelite .painel { fill: rgba(221,235,213,.65); }
-@keyframes orbita { from { offset-distance: 0%; } to { offset-distance: 100%; } }
 
 .hero-inner {
   flex: 1;
@@ -342,24 +377,26 @@ a:hover { color: var(--floresta); }
 
 .hero-local {
   display: inline-flex; align-items: center; gap: .45rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.6rem;
   font-weight: 600;
+  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
   color: var(--suave);
 }
-.hero-local svg { width: 18px; height: 18px; fill: var(--folha); }
+.hero-local svg { width: 22px; height: 22px; fill: var(--folha); }
 
 .hero h1 {
-  font-size: clamp(2.5rem, min(6.2vw, 9.5vh), 5.6rem);
+  font-size: clamp(2.9rem, min(7.6vw, 11.5vh), 7.4rem);
   font-weight: 300;
   line-height: .98;
   letter-spacing: -0.035em;
-  max-width: 13ch;
+  max-width: 14ch;
   margin-bottom: 1.6rem;
 }
 
 .hero-sub {
-  max-width: 54ch;
-  font-size: clamp(1.06rem, 1.4vw, 1.25rem);
+  max-width: 52ch;
+  font-size: clamp(1.15rem, 1.65vw, 1.5rem);
+  line-height: 1.5;
   color: var(--muted-claro);
   margin-bottom: 2.2rem;
 }
@@ -367,8 +404,8 @@ a:hover { color: var(--floresta); }
 .hero-acoes { display: flex; flex-wrap: wrap; gap: .85rem; }
 
 .hero-hud {
-  width: 300px;
-  padding: 1.25rem 1.35rem;
+  width: 340px;
+  padding: 1.4rem 1.5rem;
   border: 1px solid var(--line-claro);
   border-radius: var(--r-md);
   background: rgba(10, 33, 23, .5);
@@ -378,7 +415,7 @@ a:hover { color: var(--floresta); }
   display: flex; align-items: center; gap: .55rem;
   margin: 0 0 .9rem;
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.25rem;
 }
 .hud-pulso {
   width: 9px; height: 9px; border-radius: 50%;
@@ -392,8 +429,8 @@ a:hover { color: var(--floresta); }
 }
 .hero-hud dl { margin: 0; display: grid; gap: .6rem; }
 .hero-hud dl div { display: grid; gap: .05rem; }
-.hero-hud dt { font-size: .85rem; color: rgba(221,235,213,.7); }
-.hero-hud dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.hero-hud dt { font-size: .95rem; color: rgba(221,235,213,.7); }
+.hero-hud dd { margin: 0; font-weight: 600; font-size: 1.12rem; font-variant-numeric: tabular-nums; }
 
 .hero-faixa {
   width: 100%;
@@ -412,18 +449,18 @@ a:hover { color: var(--floresta); }
 .hero-stats div { display: grid; gap: .1rem; padding-left: 1rem; border-left: 2px solid var(--folha); }
 .hero-stats strong {
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
   font-weight: 500;
   line-height: 1.05;
   font-variant-numeric: tabular-nums;
 }
-.hero-stats span { color: var(--muted-claro); font-size: .95rem; }
+.hero-stats span { color: var(--muted-claro); font-size: 1.1rem; }
 
 .hero-aviso {
   max-width: calc(var(--largo) + 2 * var(--pad-x));
   margin: 0 auto;
-  padding: .6rem var(--pad-x) 1.3rem;
-  font-size: .95rem;
+  padding: .7rem var(--pad-x) 1.4rem;
+  font-size: 1.05rem;
   color: var(--muted-claro);
 }
 .hero-aviso strong { color: #fff; }
@@ -434,16 +471,16 @@ a:hover { color: var(--floresta); }
   background-position: center;
   background-repeat: no-repeat;
 }
-.foto-sobre      { background-image: url("../img/sobre-rio.jpg"),        url("../img/topografia-clara.svg"), linear-gradient(150deg, #286344, #123D2B); }
-.foto-acai       { background-image: url("../img/bio-acai.jpg"),         url("../img/topografia-clara.svg"), linear-gradient(150deg, #3a2a4a, #183F30); }
-.foto-castanha   { background-image: url("../img/bio-castanha.jpg"),     url("../img/topografia-clara.svg"), linear-gradient(150deg, #6b5235, #183F30); }
-.foto-cacau      { background-image: url("../img/bio-cacau.jpg"),        url("../img/topografia-clara.svg"), linear-gradient(150deg, #8a5a2b, #183F30); }
-.foto-mandioca   { background-image: url("../img/bio-mandioca.jpg"),     url("../img/topografia-clara.svg"), linear-gradient(150deg, #9c8458, #286344); }
-.foto-pesca      { background-image: url("../img/bio-pesca.jpg"),        url("../img/topografia-clara.svg"), linear-gradient(150deg, #2b5d6b, #183F30); }
-.foto-florestais { background-image: url("../img/bio-florestais.jpg"),   url("../img/topografia-clara.svg"), linear-gradient(150deg, #57945B, #123D2B); }
-.foto-materia-1  { background-image: url("../img/materia-fumaca.jpg"),   url("../img/topografia-clara.svg"), linear-gradient(150deg, #6d6a5e, #183F30); }
-.foto-materia-2  { background-image: url("../img/materia-floresta.jpg"), url("../img/topografia-clara.svg"), linear-gradient(150deg, #286344, #123D2B); }
-.foto-materia-3  { background-image: url("../img/materia-comunidade.jpg"), url("../img/topografia-clara.svg"), linear-gradient(150deg, #2b5d6b, #183F30); }
+.foto-sobre      { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/River_in_the_Amazon_rainforest.jpg?width=1200"),        url("../img/topografia-clara.svg"), linear-gradient(150deg, #286344, #123D2B); }
+.foto-acai       { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Euterpe_oleracea_(assai)_marjad_3.jpg?width=1400"),         url("../img/topografia-clara.svg"), linear-gradient(150deg, #3a2a4a, #183F30); }
+.foto-castanha   { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Bertholletia_excelsa_fruit_and_seeds.jpg?width=900"),     url("../img/topografia-clara.svg"), linear-gradient(150deg, #6b5235, #183F30); }
+.foto-cacau      { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Matadecacao.jpg?width=1000"),        url("../img/topografia-clara.svg"), linear-gradient(150deg, #8a5a2b, #183F30); }
+.foto-mandioca   { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Manihot_esculenta_001.jpg?width=1000"),     url("../img/topografia-clara.svg"), linear-gradient(150deg, #9c8458, #286344); }
+.foto-pesca      { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Arapaima049.JPG?width=1000"),        url("../img/topografia-clara.svg"), linear-gradient(150deg, #2b5d6b, #183F30); }
+.foto-florestais { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Castanheira_de_castanha_do_Brasil.jpg?width=1400"),   url("../img/topografia-clara.svg"), linear-gradient(150deg, #57945B, #123D2B); }
+.foto-materia-1  { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Desmatamento_e_Queimdas_2020_(50209434097).jpg?width=1400"),   url("../img/topografia-clara.svg"), linear-gradient(150deg, #6d6a5e, #183F30); }
+.foto-materia-2  { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Floresta_Nacional_do_Tapaj%C3%B3s-1.jpg?width=1000"), url("../img/topografia-clara.svg"), linear-gradient(150deg, #286344, #123D2B); }
+.foto-materia-3  { background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Ribeirinha_%E2%80%93_Arquitetura_do_Pertencimento.jpg?width=1000"), url("../img/topografia-clara.svg"), linear-gradient(150deg, #2b5d6b, #183F30); }
 
 .sobre {
   background:
@@ -834,6 +871,9 @@ a:hover { color: var(--floresta); }
   overflow: hidden;
   background: var(--bege);
 }
+.mapa-claro {
+  filter: grayscale(1) sepia(.18) hue-rotate(50deg) brightness(1.08) contrast(.82);
+}
 .territorio-legenda {
   margin: .75rem 1.25rem .4rem 140px;
   text-align: right;
@@ -1133,6 +1173,24 @@ a:hover { color: var(--floresta); }
 .footer-base p { margin: 0; }
 .footer-base strong { color: #fff; font-family: var(--font-display); font-weight: 500; }
 
+.creditos {
+  padding-bottom: 1.5rem;
+  font-size: .88rem;
+}
+.creditos summary {
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  padding: .5rem 0;
+}
+.creditos p { margin: .25rem 0 .6rem; }
+.creditos ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: .35rem 1.5rem;
+}
+.creditos a { text-decoration: underline; }
+
 .js-revelar .revelar {
   opacity: 0;
   transform: translateY(24px);
@@ -1207,10 +1265,10 @@ a:hover { color: var(--floresta); }
   .logo-mark { width: 36px; height: 36px; }
   .logo-text { font-size: 1.15rem; }
 
-  .hero-orbita { width: 120vw; right: -50vw; top: 12vh; opacity: .6; }
   .hero-hud dl { grid-template-columns: 1fr; }
   .hero-stats { grid-template-columns: 1fr; gap: .9rem; }
   .hero-acoes .btn { flex: 1 1 100%; }
+  .hero h1 { font-size: clamp(2.6rem, 12vw, 3.6rem); }
 
   .monitoramento { border-radius: 28px 28px 0 0; margin-top: -28px; }
   .toolbar label { flex: 1 1 100%; }
@@ -1247,4 +1305,6 @@ a:hover { color: var(--floresta); }
     scroll-behavior: auto !important;
   }
   .js-revelar .revelar { opacity: 1; transform: none; }
+  .hero-anim { opacity: 1; animation: none !important; }
+  .hero h1.dividido .palavra > span { transform: none; animation: none !important; }
 }
