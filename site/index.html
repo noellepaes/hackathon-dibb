@@ -330,6 +330,20 @@
 
           <div class="bio-resumo" id="bio-resumo" aria-live="polite"></div>
 
+          <div class="bio-mapa-bloco">
+            <div class="bio-mapa-cabeca">
+              <h4>Mapa da bioeconomia no Pará (cadeia da mandioca)</h4>
+              <div class="bio-legenda">
+                <span><i class="dot dot-ok"></i> Certificação/registro confirmado</span>
+                <span><i class="dot dot-info"></i> Empresa B</span>
+                <span><i class="dot dot-neutro"></i> CNPJ ativo (sem reg. localizado)</span>
+                <span><i class="dot dot-ver"></i> Em verificação</span>
+                <span><i class="dot dot-apoio"></i> Apoio</span>
+              </div>
+            </div>
+            <div id="mapa-bioeconomia" class="mapa-extra" aria-label="Mapa de empreendimentos da bioeconomia no Pará"></div>
+          </div>
+
           <div class="bio-filtros" id="bio-filtros-emp">
             <label>
               Situação documental
@@ -353,6 +367,37 @@
 
           <div class="bio-lista" id="bio-lista" aria-live="polite"></div>
           <p class="bio-aviso-base" id="bio-aviso-base"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao cruzamento" id="cruzamento" aria-labelledby="cruz-titulo">
+      <div class="container-largo">
+        <div class="secao-cabeca revelar">
+          <div>
+            <p class="kicker">Cruzamento territorial</p>
+            <h2 id="cruz-titulo">Focos de calor × Bioeconomia: onde o fogo encontra a produção</h2>
+          </div>
+          <p class="secao-intro">
+            Este mapa cruza os focos de calor do INPE com os empreendimentos mapeados da bioeconomia por município,
+            apontando onde há sobreposição para apoiar a priorização.
+          </p>
+        </div>
+
+        <div class="cruz-grid">
+          <div class="cruz-mapa-wrap">
+            <div class="bio-legenda" style="margin-bottom:.6rem">
+              <span><i class="dot dot-sobre"></i> Sobreposição (foco + bioeconomia)</span>
+              <span><i class="dot dot-foco"></i> Somente focos de calor</span>
+              <span><i class="dot dot-ok"></i> Bioeconomia sem foco na janela</span>
+            </div>
+            <div id="mapa-cruzamento" class="mapa-extra mapa-cruz" aria-label="Mapa de cruzamento entre focos de calor e bioeconomia"></div>
+          </div>
+
+          <aside class="cruz-painel" id="cruz-conclusao" aria-live="polite">
+            <h3>Conclusão do cruzamento</h3>
+            <p class="bio-vazio">Carregando dados de focos e bioeconomia…</p>
+          </aside>
         </div>
       </div>
     </section>

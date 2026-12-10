@@ -13,9 +13,23 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-XLSX_PATH = ROOT / "data" / "fontes" / "Bioeconomias_no_para(mandioca)_legalizacao.xlsx"
+FONTES_DIR = ROOT / "data" / "fontes"
 PROCESSED = ROOT / "data" / "processed"
 SITE_DATA = ROOT / "site" / "data"
+
+
+def resolve_xlsx_path() -> Path:
+    candidatos = [
+        FONTES_DIR / "Bioeconomias_no_para(mandioca)_legalização.xlsx",
+        FONTES_DIR / "Bioeconomias_no_para(mandioca)_legalizacao.xlsx",
+    ]
+    for p in candidatos:
+        if p.exists():
+            return p
+    encontrados = sorted(FONTES_DIR.glob("*.xlsx"))
+    if encontrados:
+        return encontrados[0]
+    raise FileNotFoundError(f"Nenhuma planilha .xlsx encontrada em {FONTES_DIR}")
 
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
@@ -145,10 +159,8 @@ def _limpar_categoria(cat: str) -> str:
 
 
 def build() -> dict:
-    if not XLSX_PATH.exists():
-        raise FileNotFoundError(f"Planilha não encontrada: {XLSX_PATH}")
-
-    sheets = read_xlsx_sheets(XLSX_PATH)
+    xlsx_path = resolve_xlsx_path()
+    sheets = read_xlsx_sheets(xlsx_path)
     emp_rows = sheet_to_dicts(sheets.get("Empreendimentos", []))
     apoio_rows = sheet_to_dicts(sheets.get("Apoio e Governança", []))
     ver_rows = sheet_to_dicts(sheets.get("Em verificação", []))
@@ -262,7 +274,7 @@ def build() -> dict:
             "projeto": "Floresta Viva AI",
             "modulo": "bioeconomia_mandioca",
             "gerado_em": datetime.now(timezone.utc).isoformat(),
-            "arquivo_origem": str(XLSX_PATH.relative_to(ROOT)).replace("\\", "/"),
+            "arquivo_origem": str(xlsx_path.relative_to(ROOT)).replace("\\", "/"),
             "data_verificacao_base": "2026-12-08",
             "conferencia_adicional_web": {
                 "data": "2026-12-09",
