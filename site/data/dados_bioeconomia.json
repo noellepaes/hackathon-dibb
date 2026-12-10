@@ -2,7 +2,7 @@
   "meta": {
     "projeto": "Floresta Viva AI",
     "modulo": "bioeconomia",
-    "gerado_em": "2026-12-10T01:16:48.868760+00:00",
+    "gerado_em": "2026-12-10T02:25:57.920219+00:00",
     "ano_referencia": 2025,
     "periodo_serie": "2021-2025",
     "unidades": {
@@ -18,7 +18,7 @@
       "municipios_com_dados": 143,
       "valor_total_mil_reais": 19718742.0,
       "quantidade_total_t": 6188143.0,
-      "empreendimentos": 11,
+      "empreendimentos": 54,
       "em_verificacao": 13,
       "apoio_governanca": 3
     }
@@ -104,8 +104,10 @@
           "area_ha": 30290.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "ACAI-PA-008"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -116,6 +118,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -563,8 +570,11 @@
           "area_ha": 16657.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 2,
+      "empreendimentos_ids": [
+        "CAST-PA-003",
+        "CAST-PA-006"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -575,6 +585,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -658,8 +673,11 @@
           "area_ha": 470.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 2,
+      "empreendimentos_ids": [
+        "CAST-PA-004",
+        "MADE-PA-002"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -670,6 +688,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -761,8 +784,11 @@
           "area_ha": 6391.0
         }
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 4,
       "empreendimentos_ids": [
+        "CAST-PA-008",
+        "CAST-PA-010",
+        "CACAU-PA-003",
         "MAND-PA-006"
       ],
       "fontes": [
@@ -778,8 +804,8 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/21550336000106",
-          "referencia": "2026-12-08"
+          "url": "https://ideflorbio.pa.gov.br/floresta-estadual-do-iriri/",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -926,8 +952,11 @@
           "area_ha": 20.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 2,
+      "empreendimentos_ids": [
+        "ACAI-PA-005",
+        "CACAU-PA-006"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -938,6 +967,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -1321,8 +1355,10 @@
           "area_ha": 1426.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "MADE-PA-001-AVE"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -1333,6 +1369,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -1749,7 +1790,7 @@
       ],
       "n_empreendimentos_mapeados": 1,
       "empreendimentos_ids": [
-        "MAND-PA-004"
+        "MAND-PA-004-REV"
       ],
       "fontes": [
         {
@@ -2183,7 +2224,7 @@
       ],
       "n_empreendimentos_mapeados": 1,
       "empreendimentos_ids": [
-        "MAND-PA-001"
+        "MAND-PA-001-REV"
       ],
       "fontes": [
         {
@@ -2299,8 +2340,10 @@
           "area_ha": 9716.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "CACAU-PA-004"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -2311,6 +2354,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.emater.pa.gov.br/noticia/com-apoio-da-emater-produtores-de-cacau-recebem-selo-nacional-da-agricultura-familiar",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -3266,7 +3314,7 @@
       ],
       "n_empreendimentos_mapeados": 1,
       "empreendimentos_ids": [
-        "MAND-PA-003"
+        "MAND-PA-003-REV"
       ],
       "fontes": [
         {
@@ -5098,9 +5146,13 @@
           "area_ha": 1775.0
         }
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 5,
       "empreendimentos_ids": [
-        "MAND-PA-005"
+        "MAND-PA-002",
+        "MAND-PA-003",
+        "MAND-PA-004",
+        "MAND-PA-005",
+        "MAND-PA-005-REV"
       ],
       "fontes": [
         {
@@ -5115,8 +5167,8 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/14837986000163",
-          "referencia": "2026-12-08"
+          "url": "https://www.emater.pa.gov.br/noticia/governo-do-para-garante-cadastro-ambiental-para-agricultores-de-irituia",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -5596,8 +5648,10 @@
           "area_ha": 6030.0
         }
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 3,
       "empreendimentos_ids": [
+        "MADE-PA-001-JUR",
+        "MADE-PA-003",
         "MAND-PA-010"
       ],
       "fontes": [
@@ -5613,8 +5667,8 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/54974818000134",
-          "referencia": "2026-12-08"
+          "url": "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -6275,8 +6329,11 @@
           "area_ha": 47473.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 2,
+      "empreendimentos_ids": [
+        "CACAU-PA-001",
+        "CACAU-PA-005"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -6287,6 +6344,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/apoio-federal-impulsiona-arranjo-produtivo-do-cacau-no-para",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -6742,8 +6804,10 @@
           "area_ha": 6416.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "CAST-PA-005"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -6754,6 +6818,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -7359,8 +7428,11 @@
           "area_ha": 8825.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 2,
+      "empreendimentos_ids": [
+        "CAST-PA-002",
+        "CAST-PA-007"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -7371,6 +7443,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -7557,8 +7634,10 @@
           "area_ha": 12000.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "CAST-PA-001"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -7569,6 +7648,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -9423,8 +9507,12 @@
           "area_ha": 70.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 3,
+      "empreendimentos_ids": [
+        "ACAI-PA-002",
+        "ACAI-PA-003",
+        "ACAI-PA-004"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -9435,6 +9523,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.emater.pa.gov.br/noticia/emater-fortalece-cadeia-produtiva-de-acai-em-salvaterra",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -10079,8 +10172,17 @@
           "area_ha": 3439.0
         }
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 10,
       "empreendimentos_ids": [
+        "PIRA-PA-001",
+        "PIRA-PA-002",
+        "PIRA-PA-003",
+        "PIRA-PA-004",
+        "PIRA-PA-005",
+        "PIRA-PA-006",
+        "PIRA-PA-007",
+        "MADE-PA-001-SAN",
+        "MADE-PA-003",
         "MAND-PA-014"
       ],
       "fontes": [
@@ -10096,8 +10198,8 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/01083639000140",
-          "referencia": "2026-12-08"
+          "url": "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -10616,8 +10718,10 @@
           "area_ha": 6540.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "CAST-PA-009"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -10628,6 +10732,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://ideflorbio.pa.gov.br/floresta-estadual-do-iriri/",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -11209,8 +11318,10 @@
           "area_ha": 5070.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 1,
+      "empreendimentos_ids": [
+        "ACAI-PA-001"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -11221,6 +11332,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://pmssbv.pa.gov.br/banco-brasil-fomenta-o-beneficiamento-de-acai-na-ilha-marajo/",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -11761,8 +11877,11 @@
           "area_ha": 12794.0
         }
       ],
-      "n_empreendimentos_mapeados": 0,
-      "empreendimentos_ids": [],
+      "n_empreendimentos_mapeados": 2,
+      "empreendimentos_ids": [
+        "CACAU-PA-002",
+        "CACAU-PA-007"
+      ],
       "fontes": [
         {
           "nome": "IBGE SIDRA — PEVS (Tabela 289)",
@@ -11773,6 +11892,11 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.camta.com.br/",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -12488,9 +12612,10 @@
           "area_ha": 4930.0
         }
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 2,
       "empreendimentos_ids": [
-        "MAND-PA-002"
+        "ACAI-PA-009",
+        "MAND-PA-002-REV"
       ],
       "fontes": [
         {
@@ -12505,8 +12630,8 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/19667425000187",
-          "referencia": "2026-12-08"
+          "url": "https://agenciapara.com.br/noticia/75714/governo-do-para-fortalece-bioeconomia-com-apoio-a-cooperativas-de-polpas-por-meio-do-inova-sociobio",
+          "referencia": "2026-12-09"
         }
       ]
     },
@@ -12703,16 +12828,1437 @@
   },
   "empreendimentos": [
     {
+      "id": "ACAI-PA-001",
+      "nome": "Cooperativa Agroextrativista da Veneza do Marajó (COPAVEM)",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "cooperativa agroextrativista e agroindústria de beneficiamento",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "açaí; polpa de açaí",
+      "selo_ou_validacao": "Fair for Life (confirmado na página do programa); certificação orgânica relatada na notícia de 2015, não localizada no CNPO/MAPA consultado em 2026-12-07",
+      "registros_confirmados": "Convênio para implantação de agroindústria de beneficiamento de açaí; produção informada de 11 mil rasas na safra de 2014; capacidade inicial projetada de 30 toneladas de polpa por mês; evidência histórica de 2015; operação atual não confirmada",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Produção Orgânica",
+        "Fair for Life / Fairtrade"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte municipal reproduz notícia de 2015 e confirma o projeto e as certificações à época; não foi localizada confirmação atual de operação, CNPJ ou localização georreferenciada.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1507706",
+      "municipio": "São Sebastião da Boa Vista",
+      "mesorregiao": "Marajó",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://pmssbv.pa.gov.br/banco-brasil-fomenta-o-beneficiamento-de-acai-na-ilha-marajo/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-002",
+      "nome": "Cooperativa Agropecuária e Pesca Artesanal de Monsarás (Coopapam)",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "cooperativa de produtores agropecuários e pesca artesanal",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "açaí in natura e beneficiado (vínculo à cadeia produtiva local)",
+      "selo_ou_validacao": null,
+      "registros_confirmados": "Participação confirmada no Grupo de Trabalho da cadeia produtiva do açaí em Salvaterra, articulado por Emater e parceiros institucionais",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A página da Emater confirma a participação na cadeia de açaí, mas não detalha CNPJ, volume, unidade de beneficiamento ou certificação individual da cooperativa.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506302",
+      "municipio": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/emater-fortalece-cadeia-produtiva-de-acai-em-salvaterra"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-003",
+      "nome": "Cooperativa Açaí Marajoara (Coopam)",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "cooperativa",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "açaí in natura e beneficiado (vínculo à cadeia produtiva local)",
+      "selo_ou_validacao": null,
+      "registros_confirmados": "Participação confirmada no Grupo de Trabalho da cadeia produtiva do açaí em Salvaterra, articulado por Emater e parceiros institucionais",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A página da Emater confirma a participação na cadeia de açaí, mas não detalha CNPJ, volume, unidade de beneficiamento ou certificação individual da cooperativa.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506302",
+      "municipio": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/emater-fortalece-cadeia-produtiva-de-acai-em-salvaterra"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-004",
+      "nome": "Sítio Manoel Domingos / Centro Manejaí",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "propriedade-referência e iniciativa de manejo e organização da cadeia",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "açaí de terra firme e açaí nativo de várzea; manejo e beneficiamento orientado",
+      "selo_ou_validacao": "Centro Manejaí em instalação/projeto com apoio de Emater, Embrapa e Sebrae; não é certificação do sítio",
+      "registros_confirmados": "Propriedade-referência com mais de mil pés de açaí de terra firme e açaizal nativo em várzea; sede de reuniões e instalação prevista do Centro Manejaí",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte identifica a propriedade e seus responsáveis apenas como família Camila e Ronildo Pacheco; não confirma CNPJ, matrícula, certificação ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506302",
+      "municipio": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/emater-fortalece-cadeia-produtiva-de-acai-em-salvaterra"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-005",
+      "nome": "Moss Earth",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "empresa de bioeconomia e aproveitamento de resíduo agroindustrial",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "biochar/biocarbono e biofertilizante produzidos a partir de caroço de açaí",
+      "selo_ou_validacao": null,
+      "registros_confirmados": "Proposta de negócio para reutilização industrial do caroço de açaí; intenção de instalação no Distrito Industrial de Ananindeua; operação efetiva não confirmada",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A fonte oficial confirma proposta e intenção de instalação, não operação efetiva, CNPJ, licença ou endereço específico.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500800",
+      "municipio": "Ananindeua",
+      "mesorregiao": "Metropolitana de Belém",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-006",
+      "nome": "Amazon BioFert",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "empresa/startup de bioeconomia e aproveitamento de resíduo agroindustrial",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "biochar/biocarbono e biofertilizante produzidos a partir de caroço de açaí",
+      "selo_ou_validacao": null,
+      "registros_confirmados": "Proposta de negócio para utilização industrial do caroço de açaí na produção de biochar e biofertilizante; município da empresa não informado na fonte",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma a empresa e a proposta tecnológica, mas não informa município, operação efetiva, CNPJ, licença ou endereço.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": null,
+      "municipio": "",
+      "mesorregiao": "",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-007",
+      "nome": "INOVI Tecnologia",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "empresa de tecnologia e descarbonização com aproveitamento de resíduo agroindustrial",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "biochar/biocarbono, biofertilizante e potencial geração de créditos de carbono a partir de caroço de açaí",
+      "selo_ou_validacao": null,
+      "registros_confirmados": "Proposta de utilização industrial do caroço de açaí; projeto de descarbonização associado à Fazenda DHR em Abaetetuba; Abaetetuba não é município confirmado da INOVI",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A fonte não confirma que a sede da INOVI seja em Abaetetuba nem informa CNPJ, operação efetiva, licença ou coordenadas; Abaetetuba é o município da atividade pretendida da Fazenda DHR mencionada pelo representante.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": null,
+      "municipio": "",
+      "mesorregiao": "",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-008",
+      "nome": "Fazenda DHR",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "fazenda/área de atividade pretendida para descarbonização e aproveitamento de resíduo",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "biochar/biocarbono, biofertilizante e potencial geração de créditos de carbono a partir de caroço de açaí",
+      "selo_ou_validacao": null,
+      "registros_confirmados": "Consultor da INOVI Tecnologia e representante da Fazenda DHR informou intenção de iniciar atividades de descarbonização em Abaetetuba usando caroço de açaí e conciliando produção de energia e alimentos",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A fonte confirma intenção/projeto, mas não comprova início das atividades, titularidade, CNPJ, licença, área ou coordenadas da fazenda.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500107",
+      "municipio": "Abaetetuba",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "ACAI-PA-009",
+      "nome": "Cooperativa dos Agricultores Familiares de Viseu (Coopaviseu)",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "cooperativa da agricultura familiar",
+      "cadeia": "acai",
+      "cadeia_rotulo": "Açaí",
+      "produtos": "açaí, buriti e bacuri mencionados em declaração/contexto da iniciativa; volume e comercialização específica de açaí não confirmados",
+      "selo_ou_validacao": "Inova Sociobio 2.0: apoio/capacitação; não é selo individual confirmado",
+      "registros_confirmados": "Participação no Inova Sociobio 2.0 e declaração do presidente sobre produtos locais como açaí, buriti e bacuri",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A Agência Pará confirma a cooperativa, município e declaração sobre açaí, mas não detalha unidade, volume ou produto específico de açaí comercializado pela Coopaviseu.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1508308",
+      "municipio": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/75714/governo-do-para-fortalece-bioeconomia-com-apoio-a-cooperativas-de-polpas-por-meio-do-inova-sociobio"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-001",
+      "nome": "Floresta Estadual do Trombetas – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização/cadastramento coletivo de extrativistas de extrativistas pelo IDEFLOR-Bio; supervisão estadual",
+      "registros_confirmados": "Floresta Estadual do Trombetas; mais de 600 trabalhadores previamente cadastrados e autorizados para a safra de 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1505304",
+      "municipio": "Oriximiná",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-002",
+      "nome": "Floresta Estadual do Trombetas – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização/cadastramento coletivo de extrativistas de extrativistas pelo IDEFLOR-Bio; supervisão estadual",
+      "registros_confirmados": "Floresta Estadual do Trombetas; mais de 600 trabalhadores previamente cadastrados e autorizados para a safra de 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1505106",
+      "municipio": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-003",
+      "nome": "Floresta Estadual do Trombetas – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização/cadastramento coletivo de extrativistas de extrativistas pelo IDEFLOR-Bio; supervisão estadual",
+      "registros_confirmados": "Floresta Estadual do Trombetas; mais de 600 trabalhadores previamente cadastrados e autorizados para a safra de 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500404",
+      "municipio": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-004",
+      "nome": "Floresta Estadual do Paru – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização do IDEFLOR-Bio para coleta em 2024; regras e diretrizes estaduais de coleta sustentável",
+      "registros_confirmados": "Floresta Estadual do Paru; coleta antecipada autorizada em 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500503",
+      "municipio": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://agenciapara.com.br/noticia/52464/ideflor-bio-autoriza-coleta-da-castanha-do-para-na-floresta-estadual-do-paru",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-005",
+      "nome": "Floresta Estadual do Paru – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização do IDEFLOR-Bio para coleta em 2024; regras e diretrizes estaduais de coleta sustentável",
+      "registros_confirmados": "Floresta Estadual do Paru; coleta antecipada autorizada em 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1504802",
+      "municipio": "Monte Alegre",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://agenciapara.com.br/noticia/52464/ideflor-bio-autoriza-coleta-da-castanha-do-para-na-floresta-estadual-do-paru",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-006",
+      "nome": "Floresta Estadual do Paru – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização do IDEFLOR-Bio para coleta em 2024; regras e diretrizes estaduais de coleta sustentável",
+      "registros_confirmados": "Floresta Estadual do Paru; coleta antecipada autorizada em 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500404",
+      "municipio": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://agenciapara.com.br/noticia/52464/ideflor-bio-autoriza-coleta-da-castanha-do-para-na-floresta-estadual-do-paru",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-007",
+      "nome": "Floresta Estadual do Paru – coleta autorizada de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará in natura e produtos do extrativismo florestal",
+      "selo_ou_validacao": "Autorização do IDEFLOR-Bio para coleta em 2024; regras e diretrizes estaduais de coleta sustentável",
+      "registros_confirmados": "Floresta Estadual do Paru; coleta antecipada autorizada em 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Autorização/Gestão IDEFLOR-Bio"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O achado é uma área e cadeia extrativista, não uma pessoa jurídica; CNPJ e coordenadas individuais dos coletores não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1505106",
+      "municipio": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+        "https://agenciapara.com.br/noticia/52464/ideflor-bio-autoriza-coleta-da-castanha-do-para-na-floresta-estadual-do-paru",
+        "https://ideflorbio.pa.gov.br/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-008",
+      "nome": "Floresta Estadual do Iriri – extrativismo comunitário de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo comunitário",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará, óleos vegetais e sementes florestais",
+      "selo_ou_validacao": "Unidade de Conservação estadual de uso sustentável; Plano de Gestão publicado em 2024; coleta comunitária relatada, sem selo individual",
+      "registros_confirmados": "FLOTA Iriri; cartilha do Plano de Gestão registra que quase todos os beiradeiros fazem coleta de castanha e que há potencial de exploração",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A evidência confirma potencial e coleta comunitária relatada, mas não confirma empreendimento formal, CNPJ ou autorização individual de comercialização; a unidade abrange também São Félix do Xingu.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/floresta-estadual-do-iriri/",
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Cartilha_Flota-Iriri.pdf"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-009",
+      "nome": "Floresta Estadual do Iriri – extrativismo comunitário de castanha-do-pará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade de conservação/área de manejo florestal e extrativismo comunitário",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará, óleos vegetais e sementes florestais",
+      "selo_ou_validacao": "Unidade de Conservação estadual de uso sustentável; Plano de Gestão publicado em 2024; coleta comunitária relatada, sem selo individual",
+      "registros_confirmados": "FLOTA Iriri; cartilha do Plano de Gestão registra que quase todos os beiradeiros fazem coleta de castanha e que há potencial de exploração",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A evidência confirma potencial e coleta comunitária relatada, mas não confirma empreendimento formal, CNPJ ou autorização individual de comercialização; a unidade abrange também Altamira.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1507300",
+      "municipio": "São Félix do Xingu",
+      "mesorregiao": "Sudeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/floresta-estadual-do-iriri/",
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Cartilha_Flota-Iriri.pdf"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CAST-PA-010",
+      "nome": "Rede de Cantinas da Terra do Meio",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "rede comunitária de comercialização e beneficiamento de produtos florestais",
+      "cadeia": "castanha",
+      "cadeia_rotulo": "Castanha-do-pará",
+      "produtos": "castanha-do-pará e outros produtos da floresta",
+      "selo_ou_validacao": "Referência no Plano Estadual de Bioeconomia do Pará e descrição operacional pela TNC; não é selo ou autorização",
+      "registros_confirmados": "PlanoBio-PA registra compra de castanha-do-pará de produtores de terras indígenas e reservas extrativistas por meio da Rede de Cantinas da Terra do Meio, no médio Xingu, em Altamira",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "A fonte confirma a rede e sua relação com a cadeia, mas não confirma CNPJ, coordenadas ou selo/certificação formal da própria rede.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://sistemas.semas.pa.gov.br/legislacao/files/anexos/192126_Plano%20-%20Bioeconomia.pdf",
+        "https://www.tnc.org.br/conecte-se/comunicacao/noticias/semana-do-extrativismo-22/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-001",
+      "nome": "Cacau Way",
+      "razao_social": "Cooperativa Agroindustrial da Transamazônica (Coopatrans)",
+      "cnpj": null,
+      "categoria": "agroindústria cooperativa de chocolate",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Chocolate amazônico, chocolates finos, amêndoas de cacau e derivados",
+      "selo_ou_validacao": "Amêndoas laureadas no Cacao of Excellence Awards em 2024 e 2026 e no Festival Internacional do Chocolate e Cacau de Belém em 2024",
+      "registros_confirmados": "Empreendimento identificado pelo MIDR como fábrica de chocolates da Coopatrans; apoio de R$ 2,5 milhões do PDRSX para agroindustrialização",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte oficial confirma a agroindustrialização do cacau da agricultura familiar e a localização, mas o CNPJ não foi confirmado em fonte oficial consultada.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1504455",
+      "municipio": "Medicilândia",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.gov.br/mdr/pt-br/noticias/apoio-federal-impulsiona-arranjo-produtivo-do-cacau-no-para",
+        "https://somoscooperativismo.coop.br/noticias-representacao/cacauway-posiciona-medicil-ndia-como-o-maior-mundial-produtor-de-cacau"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-002",
+      "nome": "Cooperativa Agrícola Mista de Tomé-Açu (CAMTA)",
+      "razao_social": "Cooperativa Agrícola Mista de Tomé-Açu",
+      "cnpj": null,
+      "categoria": "cooperativa agrícola e agroindústria",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Amêndoas de cacau produzidas em cultivo sustentável e sistema agroflorestal; produtos agroindustriais",
+      "selo_ou_validacao": "IG territorial do Cacau de Tomé-Açu (INPI, BR402014000010-7, concedida em 2019); ACTA é titular/requerente identificada, não a CAMTA",
+      "registros_confirmados": "Site institucional confirma a cooperativa, endereço em Tomé-Açu e atuação com amêndoas de cacau; Agência Pará confirma IG do cacau de Tomé-Açu e exportação; a IG territorial não foi atribuída à CAMTA como titular",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A IG é territorial do cacau de Tomé-Açu e não foi atribuído neste registro um número de processo INPI não localizado nas fontes abertas consultadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1508001",
+      "municipio": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.camta.com.br/",
+        "https://agenciapara.com.br/noticia/38427/cacau-de-tome-acu-se-destaca-como-unico-com-indicacao-geografica-do-para",
+        "https://www.agenciapara.com.br/noticia/52712/com-apoio-do-estado-producao-e-exportacao-do-cacau-paraense-crescem-com-reconhecimento-internacional"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-003",
+      "nome": "Cooperativa Central de Produção Orgânica da Transamazônica e Xingu (CEPOTX)",
+      "razao_social": "Cooperativa Central de Produção Orgânica da Transamazônica e Xingu",
+      "cnpj": null,
+      "categoria": "cooperativa central de produção orgânica",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Cacau orgânico e derivados; produção orgânica de cooperados",
+      "selo_ou_validacao": "Produção orgânica relatada para o Sítio Paraíso Orgânico vinculado à CEPOTX; CEPOTX não localizada nominalmente no CNPO-MAPA consultado em 2026-12-07",
+      "registros_confirmados": "Agência Pará identifica a CEPOTX como cooperativa sediada em Altamira e exportadora de produtos orgânicos de cacau; Emater confirma que o Sítio Paraíso Orgânico integra a CEPOTX",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Produção Orgânica"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma a cooperativa, sede e cadeia orgânica, mas não confirmou CNPJ, número de certificação orgânica ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/52712/com-apoio-do-estado-producao-e-exportacao-do-cacau-paraense-crescem-com-reconhecimento-internacional",
+        "https://www.emater.pa.gov.br/noticia/com-apoio-da-emater-produtores-de-cacau-recebem-selo-nacional-da-agricultura-familiar"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-004",
+      "nome": "Cacau Xingu",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "agroindústria familiar de chocolate",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Chocolate e derivados de cacau, com origem em amêndoas do Sítio Paraíso Orgânico",
+      "selo_ou_validacao": "Selo Nacional da Agricultura Familiar recebido em 2024; dois produtos cadastrados como orgânicos segundo a Emater; matéria-prima de sítio certificado como orgânico",
+      "registros_confirmados": "Emater identifica a Cacau Xingu como propriedade de agricultores familiares de Brasil Novo e primeira a receber o Selo Nacional da Agricultura Familiar em 2024",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Produção Orgânica",
+        "Selo Nacional da Agricultura Familiar"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma marca, município, produtos e selos, mas não informa razão social, CNPJ ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1501725",
+      "municipio": "Brasil Novo",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/com-apoio-da-emater-produtores-de-cacau-recebem-selo-nacional-da-agricultura-familiar"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-005",
+      "nome": "Ascurra Chocolate",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "agroindústria familiar de chocolate tree to bar",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Chocolate próprio tree to bar, amêndoas de cacau fino e fornecimento de cacau para marcas bean to bar",
+      "selo_ou_validacao": "SENAF previsto/em articulação na fonte da Emater; premiações de cacau/chocolate confirmadas; emissão individual do selo não confirmada",
+      "registros_confirmados": "Agência Pará e Emater identificam o empreendimento, a família produtora, o Sítio Ascurra e a atuação em Medicilândia",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A evidência é institucional e confirma processamento e origem do cacau, mas não confirma razão social, CNPJ ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1504455",
+      "municipio": "Medicilândia",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/com-apoio-da-emater-produtores-de-cacau-recebem-selo-nacional-da-agricultura-familiar",
+        "https://agenciapara.com.br/noticia/67778/medicilandia-se-destaca-com-a-maior-quantidade-de-chocolate-premiado-em-concurso-na-feira-do-cacau",
+        "https://www.agenciapara.com.br/noticia/52712/com-apoio-do-estado-producao-e-exportacao-do-cacau-paraense-crescem-com-reconhecimento-internacional"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-006",
+      "nome": "Da Cruz Chocolates",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "agroindústria familiar de chocolate",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Chocolate artesanal e derivados de cacau",
+      "selo_ou_validacao": "Sem selo ou certificação específica confirmada nas fontes consultadas",
+      "registros_confirmados": "Agência Pará identifica Chiara Cruz como produtora de cacau e chocolate e a marca Da Cruz Chocolates em Ananindeua; a matéria informa plantio inicial em Moju e produção profissional de chocolate",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "Há evidência institucional de produção e transformação de cacau em chocolate, mas não foram confirmados selo, razão social, CNPJ ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500800",
+      "municipio": "Ananindeua",
+      "mesorregiao": "Metropolitana de Belém",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/52712/com-apoio-do-estado-producao-e-exportacao-do-cacau-paraense-crescem-com-reconhecimento-internacional",
+        "https://www.sedap.pa.gov.br/index.php/node/205"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "CACAU-PA-007",
+      "nome": "Indicação Geográfica do Cacau de Tomé-Açu / Conselho Regulador da IG",
+      "razao_social": "Associação Cultural e Fomento Agrícola de Tomé-Açu (ACTA)",
+      "cnpj": null,
+      "categoria": "área territorial de produção e organização reguladora de indicação geográfica",
+      "cadeia": "cacau",
+      "cadeia_rotulo": "Cacau",
+      "produtos": "Amêndoas de cacau, massa de cacau, cacau artesanal, pão, manteiga e cacau em pó produzidos em sistemas agroflorestais",
+      "selo_ou_validacao": "Indicação Geográfica do Cacau de Tomé-Açu, reconhecida em 2019",
+      "registros_confirmados": "Agência Pará confirma 970 cacauicultores, 3.770 hectares de área colhida em 2021, Conselho Regulador da IG e ACTA; produção territorial de 2.748 toneladas em 2021",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "IG INPI"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O registro representa área e governança territorial da IG, não uma propriedade individual. Número do processo INPI, CNPJ da ACTA e coordenadas do polígono não foram confirmados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1508001",
+      "municipio": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://agenciapara.com.br/noticia/38427/cacau-de-tome-acu-se-destaca-como-unico-com-indicacao-geografica-do-para"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
       "id": "MAND-PA-001",
+      "nome": "Casa de farinha comunitária da Comunidade de Castanheiro / COOFAB",
+      "razao_social": "Cooperativa dos Agricultores Familiares de Bujaru (COOFAB)",
+      "cnpj": null,
+      "categoria": "cooperativa e agroindústria/casa de farinha comunitária",
+      "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
+      "produtos": "Farinha de mandioca e farinha de tapioca",
+      "selo_ou_validacao": "Certificado Artesanal ADEPARA nº 0174, expedido em 05/12/2025, autorizando a produção de farinha de mandioca e farinha de tapioca",
+      "registros_confirmados": "Certificado Artesanal ADEPARÁ nº 0174, expedido em 05/12/2025, autorizando farinha de mandioca e farinha de tapioca; a fonte localiza a unidade entre Bujaru e Concórdia do Pará e não informa validade",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Registro/Selo ADEPARÁ"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A notícia localiza a casa de farinha no KM 20 da PA-140, entre Bujaru e Concórdia do Pará; o CNPJ da cooperativa não foi confirmado em fonte oficial consultada.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": null,
+      "municipio": "",
+      "mesorregiao": "",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.adepara.pa.gov.br/node/726"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MAND-PA-002",
+      "nome": "Cooperativa D'Irituia",
+      "razao_social": "Cooperativa Agropecuária dos Agricultores Familiares Irituenses",
+      "cnpj": null,
+      "categoria": "cooperativa de agricultores familiares",
+      "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
+      "produtos": "Mandioca plantada e beneficiada; farinha e derivados; também produtos agroextrativistas e sistemas agroflorestais",
+      "selo_ou_validacao": "Acompanhamento e força-tarefa de regularização de CAR pela EMATER-PA, com participação de 38 famílias membros da cooperativa",
+      "registros_confirmados": "EMATER-PA confirma a cooperativa, as comunidades Araraquara, Lago Grande e Floresta e o trabalho de plantio e beneficiamento de mandioca pelas famílias; a fonte confirma força-tarefa de emissão/retificação de CAR, não número ou situação individual de CAR",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte oficial confirma a cadeia e a cooperativa, mas não confirma CNPJ, certificação orgânica ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/governo-do-para-garante-cadastro-ambiental-para-agricultores-de-irituia"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MAND-PA-003",
+      "nome": "Sítio Monte Cristo",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "propriedade/agricultora familiar vinculada à cadeia da mandioca",
+      "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
+      "produtos": "Mandioca; cuí de farinha d'água com manteiga de garrafa, jambu e temperos; hortaliças orgânicas",
+      "selo_ou_validacao": "Acompanhamento da EMATER-PA no âmbito de ação de cadastro ambiental rural",
+      "registros_confirmados": "Área de 32 hectares, na comunidade Km 24 da BR-010, região de São Francisco; cultivo de mandioca confirmado pela EMATER-PA",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A reportagem não informa nome completo da agricultora, CNPJ, certificação orgânica formal ou coordenadas; o produto cuí é descrito como receita autoral comercializada.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/governo-do-para-garante-cadastro-ambiental-para-agricultores-de-irituia"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MAND-PA-004",
+      "nome": "Unidade de Referência Tecnológica de Mandioca da Comunidade Quilombola Nova Laodicéia",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "unidade demonstrativa de assistência técnica em comunidade quilombola",
+      "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
+      "produtos": "Mandioca e farinha de mandioca",
+      "selo_ou_validacao": "Unidade de Referência Tecnológica implantada e acompanhada pela EMATER-PA",
+      "registros_confirmados": "Área de um hectare na propriedade de Terezinha Xavier; 23 famílias beneficiadas diretamente e cerca de 150 potencialmente alcançadas; comunidades envolvidas incluem Nova Laodicéia, São Francisco do Maracaxeta, São José do Patauateua e São José da Boa Vista; evidência originalmente publicada em 13/05/2021",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "É unidade de demonstração e assistência técnica, não necessariamente uma agroindústria ou empreendimento comercial autônomo; CNPJ e coordenadas não foram informados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://emater.pa.gov.br/noticia/emater-implanta-unidades-de-referencia-tecnologica-para-aumento-de-renda-de-agricultores"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MAND-PA-005",
+      "nome": "Associação de Produção e Comercialização do Assentamento Luís Carlos Prestes (Aprocalpes)",
+      "razao_social": "Associação de Produção e Comercialização do Assentamento Luís Carlos Prestes (Aprocalpes)",
+      "cnpj": null,
+      "categoria": "associação de agricultores familiares em assentamento",
+      "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
+      "produtos": "Mandioca plantada e beneficiada; açaí, caju, hortaliças, cítricos e pupunha",
+      "selo_ou_validacao": "Ação de emissão de 10 CAFs pela EMATER-PA, com demanda adicional de pelo menos 15 famílias",
+      "registros_confirmados": "Assentamento federal Luís Carlos Prestes, KM 19 da BR-010; associação com 22 associados; plantio e beneficiamento de mandioca confirmados pela EMATER-PA; evidência originalmente publicada em 28/02/2025; trata de CAFs, não CAR",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma a atividade e a organização, mas não apresenta CNPJ, certificação sanitária ou coordenadas da associação.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://www.emater.pa.gov.br/noticia/emater-cadastra-assentados-de-irituia-para-comercializacao-de-produtos"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-001",
+      "nome": "Comunidade Pixuna do Tapará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "comunidade ribeirinha manejadora; área de manejo comunitário",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu fresco e salgado; pescado de manejo comunitário",
+      "selo_ou_validacao": "Acordo de Pesca do Tapará citado por Prefeitura/SEMAS; documento primário integral não localizado; participação na 7ª Feira do Pirarucu de Manejo do Pará",
+      "registros_confirmados": "A Prefeitura de Santarém registra manejo do pirarucu pela comunidade há décadas, vigilância e contagem anual nos lagos; em 2026 a comunidade integrou a feira com pescado capturado em lagos naturais. A comunidade integra o Conselho das Comunidades do Tapará e o acordo de pesca formado por nove comunidades.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "É uma comunidade e não foi identificada razão social ou CNPJ nas fontes consultadas; coordenadas não foram publicadas nas fontes verificadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+        "https://santarem.pa.gov.br/noticias/turismo/manejo-sustentavel-do-pirarucu-gera-renda-e-fortalece-o-turismo-em-pixuna-do-tapara-2x3dfr",
+        "https://www.semas.pa.gov.br/Home/Noticias/19323/governo-do-para-entrega-tecnologias-digitais-para-fortalecer-monitoramento-territorial-e-manejo-do-pirarucu-em-santarem/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-002",
+      "nome": "Comunidade Tapará Miri",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "comunidade ribeirinha manejadora; área de manejo comunitário",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu fresco e salgado; pescado de manejo comunitário",
+      "selo_ou_validacao": "Acordo de Pesca do Tapará citado por Prefeitura/SEMAS; documento primário integral não localizado; participação na 7ª Feira do Pirarucu de Manejo do Pará",
+      "registros_confirmados": "A Prefeitura de Santarém identifica Tapará Miri como uma das seis comunidades fornecedoras de pirarucu capturado em lagos naturais para a 7ª Feira do Pirarucu de Manejo do Pará de 2026. A feira é realizada pelas comunidades integrantes do Conselho de Pesca Regional do PAE Tapará.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma a participação da comunidade no manejo e na comercialização coletiva, mas não informa CNPJ, razão social ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+        "https://www.semas.pa.gov.br/Home/Noticias/19323/governo-do-para-entrega-tecnologias-digitais-para-fortalecer-monitoramento-territorial-e-manejo-do-pirarucu-em-santarem/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-003",
+      "nome": "Comunidade Santa Maria do Tapará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "comunidade ribeirinha manejadora; área de manejo comunitário",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu fresco e salgado; pratos e receita de pirarucu; pescado de manejo comunitário",
+      "selo_ou_validacao": "Acordo de Pesca do Tapará citado por Prefeitura/SEMAS; documento primário integral não localizado; participação na 7ª Feira do Pirarucu de Manejo do Pará",
+      "registros_confirmados": "A Prefeitura de Santarém registra Santa Maria do Tapará como comunidade manejadora e fornecedora de pirarucu para a feira de 2026. A comunidade integra o acordo de pesca do Tapará; a SEMAS informa que recebeu lancha para apoiar o acordo e que representantes das nove comunidades receberam certificados do acordo.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte não confirma CNPJ ou razão social da comunidade, nem coordenadas específicas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+        "https://santarem.pa.gov.br/noticias/meio-ambiente/manejo-do-pirarucu-garante-alimento-e-renda-aos-santarenos-t4zdpg",
+        "https://www.semas.pa.gov.br/Home/Noticias/19323/governo-do-para-entrega-tecnologias-digitais-para-fortalecer-monitoramento-territorial-e-manejo-do-pirarucu-em-santarem/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-004",
+      "nome": "Comunidade Costa do Tapará",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "comunidade ribeirinha manejadora; área de manejo comunitário",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu fresco e salgado; pescado de manejo comunitário",
+      "selo_ou_validacao": "Acordo de Pesca do Tapará citado por Prefeitura/SEMAS; documento primário integral não localizado; participação na 7ª Feira do Pirarucu de Manejo do Pará",
+      "registros_confirmados": "A Prefeitura de Santarém registra Costa do Tapará como comunidade promotora de manejo, fiscalização de lagos e comercialização de pirarucu; em 2026 a comunidade integrou a feira com pescado de lagos naturais. Integra o acordo de pesca do Tapará.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "É uma comunidade, sem razão social ou CNPJ confirmado nas fontes consultadas; coordenadas específicas não foram publicadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+        "https://santarem.pa.gov.br/noticias/meio-ambiente/manejo-do-pirarucu-garante-alimento-e-renda-aos-santarenos-t4zdpg",
+        "https://www.semas.pa.gov.br/Home/Noticias/19323/governo-do-para-entrega-tecnologias-digitais-para-fortalecer-monitoramento-territorial-e-manejo-do-pirarucu-em-santarem/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-005",
+      "nome": "Comunidade Tapará Grande",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "comunidade ribeirinha manejadora; área de manejo comunitário",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu fresco e salgado; pescado de manejo comunitário",
+      "selo_ou_validacao": "Acordo de Pesca do Tapará citado por Prefeitura/SEMAS; documento primário integral não localizado; participação na 7ª Feira do Pirarucu de Manejo do Pará",
+      "registros_confirmados": "A Prefeitura de Santarém identifica Tapará Grande como uma das seis comunidades de várzea que forneceram pirarucu de lagos naturais para a 7ª Feira do Pirarucu de Manejo do Pará de 2026. A feira é realizada pelas comunidades do Conselho de Pesca Regional do PAE Tapará.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma a comunidade, o município e sua participação na cadeia de manejo/comercialização, mas não confirma CNPJ, razão social ou coordenadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+        "https://www.semas.pa.gov.br/Home/Noticias/19323/governo-do-para-entrega-tecnologias-digitais-para-fortalecer-monitoramento-territorial-e-manejo-do-pirarucu-em-santarem/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-006",
+      "nome": "Comunidade Igarapé da Praia",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "comunidade ribeirinha manejadora; área de manejo comunitário",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu fresco e salgado; pescado de manejo comunitário",
+      "selo_ou_validacao": "Acordo de Pesca do Tapará citado por Prefeitura/SEMAS; documento primário integral não localizado; participação na 7ª Feira do Pirarucu de Manejo do Pará",
+      "registros_confirmados": "A Prefeitura de Santarém identifica Igarapé da Praia como uma das seis comunidades fornecedoras de pirarucu capturado em lagos naturais para a 7ª Feira do Pirarucu de Manejo do Pará de 2026. A feira reúne comunidades do Conselho de Pesca Regional do PAE Tapará.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A fonte confirma a participação na cadeia, mas não publica CNPJ, razão social ou coordenadas específicas da comunidade.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-feira-em-santarem-f3x2hx",
+        "https://www.semas.pa.gov.br/Home/Noticias/19323/governo-do-para-entrega-tecnologias-digitais-para-fortalecer-monitoramento-territorial-e-manejo-do-pirarucu-em-santarem/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "PIRA-PA-007",
+      "nome": "Associação dos Nativos Moradores da Ilha de São Miguel (ANMISN)",
+      "razao_social": "",
+      "cnpj": null,
+      "categoria": "associação comunitária; organização de moradores e comercialização de pescado manejado",
+      "cadeia": "pesca_pirarucu",
+      "cadeia_rotulo": "Pirarucu e pesca",
+      "produtos": "Pirarucu manejado; pescado artesanal",
+      "selo_ou_validacao": "Acordo comunitário de pesca reconhecido por sentença judicial; Projeto de Assentamento Agroextrativista (PAE) reconhecido pelo Incra",
+      "registros_confirmados": "A Prefeitura de Santarém registra a ANMISN como participante da discussão sobre manejo do pirarucu na Ilha de São Miguel. A comunidade maneja a espécie há aproximadamente 40 anos, realiza contagem anual, captura em período permitido e vende o pirarucu à associação, que revende a restaurantes urbanos de Santarém. A área é descrita como PAE e possui acordo de pesca reconhecido por sentença judicial.",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Acordo de Pesca"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "O nome da associação e a atuação foram confirmados por fonte municipal, mas CNPJ/razão social registral e coordenadas não foram confirmados nas fontes consultadas.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://santarem.pa.gov.br/noticias/gerais/comunitarios-da-ilha-de-sao-miguel-discutem-melhorias-para-manejo-do-pirarucu-454106eb0376-1b3f-4afa-ac21-041e34976d17"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MADE-PA-001-AVE",
+      "nome": "Unidade de Manejo Florestal UMF V – Conjunto de Glebas Mamuru-Arapiuns",
+      "razao_social": "M C S AGROFLORESTAL E CONSTRUÇÃO CIVIL LTDA",
+      "cnpj": null,
+      "categoria": "empresa concessionária de floresta pública estadual",
+      "cadeia": "madeira_manejo",
+      "cadeia_rotulo": "Madeira sustentável e manejo florestal",
+      "produtos": "Madeira em tora; material lenhoso residual de exploração; produtos florestais não madeireiros",
+      "selo_ou_validacao": "Contrato de concessão florestal IDEFLOR-Bio; previsão de cadeia de custódia como meio de verificação",
+      "registros_confirmados": "Contrato de Concessão Florestal da UMF 5 – Conjunto de Glebas Mamuru-Arapiuns, decorrente da Concorrência nº 001/2017; UMF V com área estimada de 53.668,27 ha; linha municipal derivada do mesmo contrato da UMF V",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Concessão Florestal (IDEFLOR-Bio)"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "Contrato confirma concessionária e UMF; o CNPJ 11.472.539/0001-26 foi rejeitado como inválido na consulta Minha Receita e foi deixado vazio. A concessão é uma única UMF representada em três linhas para o join municipal.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1501006",
+      "municipio": "Aveiro",
+      "mesorregiao": "Sudoeste Paraense",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+        "https://ideflorbio.pa.gov.br/concessao-florestal/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MADE-PA-001-JUR",
+      "nome": "Unidade de Manejo Florestal UMF V – Conjunto de Glebas Mamuru-Arapiuns",
+      "razao_social": "M C S AGROFLORESTAL E CONSTRUÇÃO CIVIL LTDA",
+      "cnpj": null,
+      "categoria": "empresa concessionária de floresta pública estadual",
+      "cadeia": "madeira_manejo",
+      "cadeia_rotulo": "Madeira sustentável e manejo florestal",
+      "produtos": "Madeira em tora; material lenhoso residual de exploração; produtos florestais não madeireiros",
+      "selo_ou_validacao": "Contrato de concessão florestal IDEFLOR-Bio; previsão de cadeia de custódia como meio de verificação",
+      "registros_confirmados": "Contrato de Concessão Florestal da UMF 5 – Conjunto de Glebas Mamuru-Arapiuns, decorrente da Concorrência nº 001/2017; UMF V com área estimada de 53.668,27 ha; linha municipal derivada do mesmo contrato da UMF V",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Concessão Florestal (IDEFLOR-Bio)"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "Contrato confirma concessionária e UMF; o CNPJ 11.472.539/0001-26 foi rejeitado como inválido na consulta Minha Receita e foi deixado vazio. A concessão é uma única UMF representada em três linhas para o join municipal.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1503903",
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+        "https://ideflorbio.pa.gov.br/concessao-florestal/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MADE-PA-001-SAN",
+      "nome": "Unidade de Manejo Florestal UMF V – Conjunto de Glebas Mamuru-Arapiuns",
+      "razao_social": "M C S AGROFLORESTAL E CONSTRUÇÃO CIVIL LTDA",
+      "cnpj": null,
+      "categoria": "empresa concessionária de floresta pública estadual",
+      "cadeia": "madeira_manejo",
+      "cadeia_rotulo": "Madeira sustentável e manejo florestal",
+      "produtos": "Madeira em tora; material lenhoso residual de exploração; produtos florestais não madeireiros",
+      "selo_ou_validacao": "Contrato de concessão florestal IDEFLOR-Bio; previsão de cadeia de custódia como meio de verificação",
+      "registros_confirmados": "Contrato de Concessão Florestal da UMF 5 – Conjunto de Glebas Mamuru-Arapiuns, decorrente da Concorrência nº 001/2017; UMF V com área estimada de 53.668,27 ha; linha municipal derivada do mesmo contrato da UMF V",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Concessão Florestal (IDEFLOR-Bio)"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "Contrato confirma concessionária e UMF; o CNPJ 11.472.539/0001-26 foi rejeitado como inválido na consulta Minha Receita e foi deixado vazio. A concessão é uma única UMF representada em três linhas para o join municipal.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+        "https://ideflorbio.pa.gov.br/concessao-florestal/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MADE-PA-002",
+      "nome": "Unidade de Manejo Florestal UMF II – Floresta Estadual do Paru",
+      "razao_social": "MADEIREIRA SEGREDO LTDA EPP",
+      "cnpj": "04.393.943/0001-82",
+      "categoria": "empresa concessionária de floresta pública estadual",
+      "cadeia": "madeira_manejo",
+      "cadeia_rotulo": "Madeira sustentável e manejo florestal",
+      "produtos": "Madeira; material lenhoso residual de exploração; produtos florestais não madeireiros; serviços de ecoturismo",
+      "selo_ou_validacao": "Contrato de concessão florestal IDEFLOR; concessão decorrente da Concorrência nº 002/2011",
+      "registros_confirmados": "Contrato de Concessão Florestal – UMF II da Floresta Estadual do Paru; área de 90.115,11 ha; memorial descritivo identifica o município de Almeirim/PA",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Concessão Florestal (IDEFLOR-Bio)"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A evidência é contratual e institucional, mas não foi localizada nesta pesquisa certificação florestal independente vigente da empresa.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1500503",
+      "municipio": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": null,
+      "longitude": null,
+      "precisao_coordenada": "",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/UMF_2_SEGREDO.pdf",
+        "https://ideflorbio.pa.gov.br/concessao-florestal/"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MADE-PA-003",
+      "nome": "Unidade de Manejo Florestal UMF I – Conjunto de Glebas Mamuru-Arapiuns",
+      "razao_social": "LN GUERRA INDÚSTRIA E COMÉRCIO DE MADEIRAS LTDA",
+      "cnpj": null,
+      "categoria": "empresa concessionária de floresta pública estadual e unidade auditada",
+      "cadeia": "madeira_manejo",
+      "cadeia_rotulo": "Madeira sustentável e manejo florestal",
+      "produtos": "Madeira; material lenhoso residual da exploração; produtos não madeireiros",
+      "selo_ou_validacao": "Auditoria Florestal Independente do Imaflora; contrato de concessão florestal pública IDEFLOR nº 01/2011; parecer final registra conformidade após ações corretivas",
+      "registros_confirmados": "Relatório público de Auditoria Florestal Independente: uma UMF, Gleba Mamuru-Arapiuns – UMF I, área de 45.657,53 ha; contrato de concessão de 30 anos, prorrogável por 5; localização nos municípios de Santarém e Juruti",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
+      "selos": [
+        "Concessão Florestal (IDEFLOR-Bio)",
+        "Auditoria Imaflora"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "A auditoria é de 2013/2014 e comprova a concessão, o manejo e a conformidade avaliada naquele ciclo; não foi localizada nesta pesquisa confirmação mais recente do status operacional nem certificação independente vigente.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "cod_ibge": "1506807",
+      "municipio": "Santarém; Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "latitude": -2.81852,
+      "longitude": -56.16094,
+      "precisao_coordenada": "ponto de referência da UMF informado no relatório de auditoria; não representa necessariamente o centro ou os limites completos da área",
+      "legenda_coordenada": "",
+      "fontes_url": [
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2024/07/Resumo-Publico-AFI-LN-Guerra.pdf",
+        "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/1a-TA-Contrato-concessao.pdf"
+      ],
+      "data_verificacao": "2026-12-09",
+      "arquivo_origem": "bioeconomia_para_revisada.xlsx"
+    },
+    {
+      "id": "MAND-PA-001-REV",
       "nome": "COOMAC",
       "razao_social": "COOPERATIVA MISTA DOS AGRICULTORES FAMILIARES E EXTRATIVISTAS DOS CAETES - COOMAC",
       "cnpj": "12.330.741/0001-10",
       "categoria": "Cooperativa",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha d'água IG Bragança; óleos vegetais (CNAE principal)",
+      "selo_ou_validacao": "IG INPI - Indicação de Procedência Bragança (BR402019000001-1, 18/05/2021): requerente",
       "registros_confirmados": "IG INPI: Indicação de Procedência 'Bragança' (farinha de mandioca), registro BR402019000001-1, concedida em 18/05/2021; COOMAC é a requerente",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "IG INPI"
       ],
@@ -12732,19 +14278,22 @@
         "https://minhareceita.org/12330741000110",
         "https://bancodeleis.alepa.pa.gov.br/arquivos/lei9948_2023_27774.pdf"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
-      "id": "MAND-PA-002",
+      "id": "MAND-PA-002-REV",
       "nome": "Coopaviseu",
       "razao_social": "COOPERATIVA AMAZONIA AGROINDUSTRIAL VISEU PARA",
       "cnpj": "19.667.425/0001-87",
       "categoria": "Cooperativa",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Fécula/amido; farinha de mandioca (área da IG Bragança)",
+      "selo_ou_validacao": "Organização de produtores citada no processo da IG Farinha de Bragança (Sebrae/DOL)",
       "registros_confirmados": null,
       "situacao_documental_codigo": "sem_registro_localizado",
-      "situacao_documental": "CNPJ ativo; registro setorial não localizado em fontes públicas",
+      "situacao_documental": "Sem registro setorial confirmado em fontes públicas",
       "selos": [],
       "enquadramento_bioeconomico": "fraco",
       "ressalva_enquadramento": "Citada no processo da IG, mas a atividade principal é fécula industrial e o uso do selo não está confirmado.",
@@ -12763,19 +14312,22 @@
         "https://agenciasebrae.com.br/?p=3470",
         "https://dol.com.br/noticias/para/653727/farinha-de-braganca-agora-e-iguaria-brasileira-unica"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
-      "id": "MAND-PA-003",
+      "id": "MAND-PA-003-REV",
       "nome": "COAFRA",
       "razao_social": "COOPERATIVA AGROINDUSTRIAL FRUTOS DA AMAZONIA - COAFRA",
       "cnpj": "43.003.212/0001-35",
       "categoria": "Cooperativa",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca; goma de tapioca; macaxeira a vácuo",
+      "selo_ou_validacao": "Sistema OCB/PA; registro ADEPARÁ dos produtos",
       "registros_confirmados": "ADEPARÁ: Selo Artesanal, certificado de registro nº 117 da cooperativa (jan/2024; nº 118 e 120 para produtores associados); registro também de goma de tapioca e macaxeira a vácuo",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Registro/Selo ADEPARÁ",
         "Sistema OCB/PA"
@@ -12796,19 +14348,22 @@
         "https://portalamazonia.com/economia/farinha-cooperativa-para/",
         "https://mundocoop.com.br/agronegocio/cooperativa-coafra-consolida-crescimento-e-gera-renda-para-a-agricultores-paraenses/"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
-      "id": "MAND-PA-004",
+      "id": "MAND-PA-004-REV",
       "nome": "Manioca",
       "razao_social": "MANIOCA COMERCIO DE ALIMENTOS DA AMAZONIA LTDA",
       "cnpj": "10.904.618/0001-30",
       "categoria": "Agroindústria/Foodtech",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Tucupi; farinhas; farofas; molhos; programa Raízes de compra de agricultores",
+      "selo_ou_validacao": "Empresa B certificada (B Lab / Sistema B)",
       "registros_confirmados": null,
-      "situacao_documental_codigo": "certificacao_privada",
-      "situacao_documental": "Certificação socioambiental (registro sanitário não localizado)",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Empresa B (B Corp)"
       ],
@@ -12828,21 +14383,24 @@
         "https://www.bcorporation.net/en-us/find-a-b-corp/company/manioca-com-de-alimentos-da-amazonia-ltda/",
         "https://diariodopara.com.br/para/produto-chave-da-sociobioeconomia-paraense-mandioca-reune-tradicao-e-inovacao/"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
-      "id": "MAND-PA-005",
+      "id": "MAND-PA-005-REV",
       "nome": "D'Irituia",
       "razao_social": "COOPERATIVA AGROPECUARIA DOS PRODUTORES FAMILIARES IRITUIENSES-D'IRITUIA",
       "cnpj": "14.837.986/0001-63",
       "categoria": "Cooperativa",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca (inclui farinha diferenciada com UFRA); farinha de tapioca; goma; tucupi; maniva; produtos de SAF",
+      "selo_ou_validacao": "Orgânico MAPA via OCS (22 cooperados com Declaração de Produtor Orgânico); sistemas agroflorestais",
       "registros_confirmados": "MAPA orgânico (OCS): 22 cooperados com Declaração de Produtor Orgânico; a cooperativa em si não é certificada (nº não divulgado)",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
-        "Orgânico MAPA (OCS)"
+        "Produção Orgânica"
       ],
       "enquadramento_bioeconomico": "com ressalva",
       "ressalva_enquadramento": "O orgânico MAPA (OCS) é dos cooperados, não da cooperativa, e a informação vem de artigo acadêmico.",
@@ -12859,7 +14417,8 @@
         "https://minhareceita.org/14837986000163",
         "https://periodicos.ufsm.br/rgc/article/view/41007"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
       "id": "MAND-PA-006",
@@ -12868,10 +14427,12 @@
       "cnpj": "21.550.336/0001-06",
       "categoria": "Associação Comunitária / Indígena / Quilombola",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca indígena 'Sasa tiha'",
+      "selo_ou_validacao": "Selo Artesanal ADEPARÁ (primeiro registro de estabelecimento indígena no Pará)",
       "registros_confirmados": "ADEPARÁ: Selo Artesanal (Lei estadual 7.565/2011) para a farinha 'Sasa tiha', primeiro estabelecimento indígena registrado no PA (nº não divulgado)",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Registro/Selo ADEPARÁ"
       ],
@@ -12891,7 +14452,8 @@
         "https://agenciapara.com.br/news/72275/assessorias",
         "https://mapaosc.ipea.gov.br/detalhar/406173/associacao-juruna-tubya"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
       "id": "MAND-PA-010",
@@ -12900,10 +14462,12 @@
       "cnpj": "54.974.818/0001-34",
       "categoria": "Cooperativa",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca (agroindústria mecanizada comunitária)",
+      "selo_ou_validacao": "Registro ADEPARÁ (venda em todo o estado); agroindústria comunitária apoiada pela Prefeitura e Instituto Alcoa",
       "registros_confirmados": "ADEPARÁ: certificado de registro da agroindústria de farinha, venda liberada em todo o estado (nº não divulgado)",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Registro/Selo ADEPARÁ"
       ],
@@ -12923,7 +14487,8 @@
         "https://www.paraterraboa.com/agricultura/produtores-rurais-criam-primeira-agroindustria-mecanizada-sustentavel-de-farinha-de-juruti/",
         "https://www.correiodamanha.com.br/nacional/norte/2024/05/134030-comunidade-recebe-agroindustria-no-pa.html"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
       "id": "MAND-PA-011",
@@ -12932,10 +14497,12 @@
       "cnpj": null,
       "categoria": "Agroindústria Familiar (Pessoa Física com registro ADEPARÁ)",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca (área da IG Bragança; cultivares BRS Mari, Jurará, Manivão)",
+      "selo_ou_validacao": "Selo/registro ADEPARÁ; dentro da área delimitada da IG Farinha de Bragança",
       "registros_confirmados": "ADEPARÁ: Certificado de registro nº 0110 da casa de farinha (validade de 1 ano a partir da emissão; conferir renovação)",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Registro/Selo ADEPARÁ"
       ],
@@ -12953,7 +14520,8 @@
       "fontes_url": [
         "https://www.agenciapara.com.br/noticia/47363/adepara-entrega-certificado-de-registro-para-casa-de-farinha-em-tracuateua"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
       "id": "MAND-PA-012",
@@ -12962,10 +14530,12 @@
       "cnpj": null,
       "categoria": "Agroindústria Familiar (Pessoa Física com registro ADEPARÁ)",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca (área da IG Bragança)",
+      "selo_ou_validacao": "Selo Artesanal ADEPARÁ; dentro da área delimitada da IG Farinha de Bragança",
       "registros_confirmados": "ADEPARÁ: Certificado e Registro Artesanal nº 0079 (Lei estadual 7.565/2011), primeiro do município",
       "situacao_documental_codigo": "registro_confirmado",
-      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Registro/Selo ADEPARÁ"
       ],
@@ -12983,7 +14553,8 @@
       "fontes_url": [
         "https://www.agenciapara.com.br/noticia/39845/adepara-entrega-primeiro-certificado-e-registro-artesanal-para-casa-de-farinha-em-augusto-correa"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
       "id": "MAND-PA-013",
@@ -12992,10 +14563,12 @@
       "cnpj": "05.737.344/0001-00",
       "categoria": "Cooperativa",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Farinha de mandioca, tucupi, goma, maniva cozida e outros produtos das marcas Tipitix (unidade compartilhada)",
+      "selo_ou_validacao": "Projeto Tipitix (Instituto Peabiru, Fundo Hydro, Fundação Mitsui): empreendedorismo agroalimentar com saberes tradicionais",
       "registros_confirmados": null,
-      "situacao_documental_codigo": "sem_registro_localizado",
-      "situacao_documental": "CNPJ ativo; registro setorial não localizado em fontes públicas",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Projeto Tipitix"
       ],
@@ -13015,7 +14588,8 @@
         "https://www.oliberal.com/economia/projeto-tipitix-inaugura-unidade-de-beneficiamento-para-agricultura-familiar-em-barcarena-1.446937",
         "https://peabiru.org.br/wp-content/uploads/2023/08/Catalogo_Tipitix_2023.pdf"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     },
     {
       "id": "MAND-PA-014",
@@ -13024,10 +14598,12 @@
       "cnpj": "01.083.639/0001-40",
       "categoria": "Associação Comunitária / Indígena / Quilombola",
       "cadeia": "mandioca",
+      "cadeia_rotulo": "Mandioca",
       "produtos": "Tucupi preto, farinha, beiju, tarubá, carimã, geleias e molhos (unidade de beneficiamento na comunidade São Pedro)",
+      "selo_ou_validacao": "Agroindústria comunitária agroextrativista e indígena na Resex Tapajós-Arapiuns, apoiada pelo Projeto Saúde e Alegria",
       "registros_confirmados": null,
-      "situacao_documental_codigo": "sem_registro_localizado",
-      "situacao_documental": "CNPJ ativo; registro setorial não localizado em fontes públicas",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Registro ou validação em fonte institucional",
       "selos": [
         "Agroindústria em Resex"
       ],
@@ -13047,7 +14623,8 @@
         "https://saudeealegria.org.br/unidade-de-beneficiamento-vai-potencializar-producao-do-tucupi-preto-em-sao-pedro-resex-tapajos-arapiuns/",
         "https://mapaosc.ipea.gov.br/detalhar/405313"
       ],
-      "data_verificacao": "2026-12-08"
+      "data_verificacao": "2026-12-08",
+      "arquivo_origem": "Bioeconomias_no_para(mandioca)_legalização.xlsx"
     }
   ],
   "em_verificacao": [

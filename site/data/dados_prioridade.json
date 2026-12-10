@@ -3,7 +3,7 @@
     "projeto": "Floresta Viva AI",
     "modulo": "prioridade_territorial",
     "versao_metodologia": "prioridade_territorial_v1_experimental",
-    "gerado_em": "2026-12-10T01:16:48.893077+00:00",
+    "gerado_em": "2026-12-10T02:32:35.548274+00:00",
     "pesos_experimentais": {
       "intensidade_queimadas": 0.4,
       "relevancia_bioeconomia": 0.35,
@@ -12,8 +12,8 @@
     },
     "aviso_metodologico": "Indicador EXPERIMENTAL com pesos configuráveis, não validado cientificamente. Cruzamento feito por código IBGE municipal: não comprova proximidade física entre focos de calor e áreas produtivas. Critérios ausentes são excluídos da média ponderada em vez de receberem zero.",
     "contagem_niveis": {
-      "muito_alta": 34,
-      "alta": 58,
+      "muito_alta": 36,
+      "alta": 56,
       "moderada": 38,
       "baixa": 14,
       "dados_insuficientes": 0
@@ -26,7 +26,7 @@
       "mesorregiao": "Nordeste Paraense",
       "prioridade_codigo": "alta",
       "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.5678,
+      "score_experimental": 0.5958,
       "n_focos": 10,
       "frp_medio": 6.79,
       "risco_fogo_medio": 0.26,
@@ -39,13 +39,13 @@
         "Cacau",
         "Castanha-do-pará"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.2813,
         "recencia_queimadas": 0.7258,
-        "relevancia_bioeconomia": 0.9154,
+        "relevancia_bioeconomia": 0.9954,
         "clima_risco_fogo": 0.26
       },
       "dados_ausentes": [
@@ -54,6 +54,7 @@
       "fatores": [
         "10 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 565,491 mil (Açaí, Mandioca, Cacau)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.26",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -72,9 +73,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891412+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546417+00:00"
     },
     "1500131": {
       "cod_ibge": "1500131",
@@ -128,7 +134,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891441+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546455+00:00"
     },
     "1500206": {
       "cod_ibge": "1500206",
@@ -185,7 +191,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891457+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546473+00:00"
     },
     "1500305": {
       "cod_ibge": "1500305",
@@ -239,7 +245,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891470+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546489+00:00"
     },
     "1500347": {
       "cod_ibge": "1500347",
@@ -295,7 +301,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891482+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546504+00:00"
     },
     "1500404": {
       "cod_ibge": "1500404",
@@ -303,7 +309,7 @@
       "mesorregiao": "Baixo Amazonas",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.7581,
+      "score_experimental": 0.8113,
       "n_focos": 145,
       "frp_medio": 10.43,
       "risco_fogo_medio": -8.875,
@@ -317,13 +323,13 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.5755,
         "recencia_queimadas": 1.0,
-        "relevancia_bioeconomia": 0.8632,
+        "relevancia_bioeconomia": 1.0,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -333,6 +339,7 @@
       "fatores": [
         "145 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 265,732 mil (Mandioca, Açaí, Cacau)",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -350,9 +357,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891493+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546517+00:00"
     },
     "1500503": {
       "cod_ibge": "1500503",
@@ -360,7 +372,7 @@
       "mesorregiao": "Baixo Amazonas",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.7644,
+      "score_experimental": 0.8267,
       "n_focos": 900,
       "frp_medio": 23.54,
       "risco_fogo_medio": -0.555,
@@ -373,13 +385,13 @@
         "Cacau",
         "Castanha-do-pará"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.8088,
         "recencia_queimadas": 0.9316,
-        "relevancia_bioeconomia": 0.6421,
+        "relevancia_bioeconomia": 0.8021,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -389,6 +401,7 @@
       "fatores": [
         "900 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 10,846 mil (Mandioca, Açaí, Cacau)",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -406,9 +419,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891505+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546534+00:00"
     },
     "1500602": {
       "cod_ibge": "1500602",
@@ -416,7 +434,7 @@
       "mesorregiao": "Sudoeste Paraense",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6358,
+      "score_experimental": 0.6573,
       "n_focos": 11,
       "frp_medio": 1.3,
       "risco_fogo_medio": 0.876,
@@ -430,13 +448,13 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 4,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.2772,
         "recencia_queimadas": 0.7258,
-        "relevancia_bioeconomia": 0.9383,
+        "relevancia_bioeconomia": 1.0,
         "clima_risco_fogo": 0.876
       },
       "dados_ausentes": [
@@ -445,7 +463,7 @@
       "fatores": [
         "11 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 247,657 mil (Cacau, Mandioca, Açaí)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "4 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.88",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -467,11 +485,11 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/21550336000106",
-          "referencia": "2026-12-08"
+          "url": "https://ideflorbio.pa.gov.br/floresta-estadual-do-iriri/",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891519+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546548+00:00"
     },
     "1500701": {
       "cod_ibge": "1500701",
@@ -525,7 +543,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891535+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546559+00:00"
     },
     "1500800": {
       "cod_ibge": "1500800",
@@ -533,7 +551,7 @@
       "mesorregiao": "Metropolitana de Belém",
       "prioridade_codigo": "baixa",
       "prioridade_rotulo": "Prioridade baixa",
-      "score_experimental": 0.1775,
+      "score_experimental": 0.2397,
       "n_focos": 0,
       "frp_medio": null,
       "risco_fogo_medio": null,
@@ -544,13 +562,13 @@
         "Açaí",
         "Mandioca"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.0,
         "recencia_queimadas": 0.0,
-        "relevancia_bioeconomia": 0.4565,
+        "relevancia_bioeconomia": 0.6165,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -560,6 +578,7 @@
       "fatores": [
         "Nenhum foco de calor detectado na janela atual (INPE)",
         "Bioeconomia observada: R$ 738 mil (Açaí, Mandioca)",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -572,9 +591,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.agenciapara.com.br/noticia/59095/reutilizacao-do-caroco-de-acai-pela-industria-e-mais-uma-fonte-de-renda-sustentavel-no-para-",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891544+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546573+00:00"
     },
     "1500859": {
       "cod_ibge": "1500859",
@@ -631,7 +655,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891557+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546587+00:00"
     },
     "1500909": {
       "cod_ibge": "1500909",
@@ -665,7 +689,7 @@
       "fatores": [
         "17 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 24,397 mil (Mandioca, Açaí)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.65",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -691,7 +715,7 @@
           "referencia": "2026-12-08"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891569+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546604+00:00"
     },
     "1500958": {
       "cod_ibge": "1500958",
@@ -747,7 +771,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891580+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546615+00:00"
     },
     "1501006": {
       "cod_ibge": "1501006",
@@ -755,7 +779,7 @@
       "mesorregiao": "Sudoeste Paraense",
       "prioridade_codigo": "alta",
       "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.4624,
+      "score_experimental": 0.4904,
       "n_focos": 4,
       "frp_medio": 11.35,
       "risco_fogo_medio": 0.16,
@@ -770,13 +794,13 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.2058,
         "recencia_queimadas": 0.7258,
-        "relevancia_bioeconomia": 0.7292,
+        "relevancia_bioeconomia": 0.8092,
         "clima_risco_fogo": 0.16
       },
       "dados_ausentes": [
@@ -785,6 +809,7 @@
       "fatores": [
         "4 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 38,229 mil (Cacau, Mandioca, Açaí)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.16",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -803,9 +828,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891592+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546628+00:00"
     },
     "1501105": {
       "cod_ibge": "1501105",
@@ -860,7 +890,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891608+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546639+00:00"
     },
     "1501204": {
       "cod_ibge": "1501204",
@@ -916,7 +946,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891621+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546650+00:00"
     },
     "1501253": {
       "cod_ibge": "1501253",
@@ -965,7 +995,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891630+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546659+00:00"
     },
     "1501303": {
       "cod_ibge": "1501303",
@@ -1000,7 +1030,7 @@
       "fatores": [
         "2 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 305,485 mil (Açaí, Cacau, Mandioca)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.15",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -1026,7 +1056,7 @@
           "referencia": "2026-12-08"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891642+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546671+00:00"
     },
     "1501402": {
       "cod_ibge": "1501402",
@@ -1060,7 +1090,7 @@
       "fatores": [
         "Nenhum foco de calor detectado na janela atual (INPE)",
         "Bioeconomia observada: R$ 7,807 mil (Açaí)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -1080,7 +1110,7 @@
           "referencia": "2026-12-08"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891651+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546682+00:00"
     },
     "1501451": {
       "cod_ibge": "1501451",
@@ -1136,7 +1166,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891662+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546693+00:00"
     },
     "1501501": {
       "cod_ibge": "1501501",
@@ -1185,7 +1215,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891670+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546707+00:00"
     },
     "1501576": {
       "cod_ibge": "1501576",
@@ -1240,7 +1270,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891682+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546719+00:00"
     },
     "1501600": {
       "cod_ibge": "1501600",
@@ -1294,7 +1324,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891694+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546732+00:00"
     },
     "1501709": {
       "cod_ibge": "1501709",
@@ -1329,7 +1359,7 @@
       "fatores": [
         "18 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 41,346 mil (Mandioca, Açaí, Cacau)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.87",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -1355,15 +1385,15 @@
           "referencia": "2026-12-08"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891705+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546744+00:00"
     },
     "1501725": {
       "cod_ibge": "1501725",
       "municipio": "Brasil Novo",
       "mesorregiao": "Sudoeste Paraense",
-      "prioridade_codigo": "alta",
-      "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.6046,
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.6357,
       "n_focos": 14,
       "frp_medio": 29.51,
       "risco_fogo_medio": -82.558,
@@ -1378,13 +1408,13 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.3723,
         "recencia_queimadas": 0.5576,
-        "relevancia_bioeconomia": 0.8903,
+        "relevancia_bioeconomia": 0.9703,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -1394,6 +1424,7 @@
       "fatores": [
         "14 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 393,565 mil (Cacau, Mandioca, Açaí)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -1411,9 +1442,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.emater.pa.gov.br/noticia/com-apoio-da-emater-produtores-de-cacau-recebem-selo-nacional-da-agricultura-familiar",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891715+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546755+00:00"
     },
     "1501758": {
       "cod_ibge": "1501758",
@@ -1469,7 +1505,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891726+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546771+00:00"
     },
     "1501782": {
       "cod_ibge": "1501782",
@@ -1524,7 +1560,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891737+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546783+00:00"
     },
     "1501808": {
       "cod_ibge": "1501808",
@@ -1573,7 +1609,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891745+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546792+00:00"
     },
     "1501907": {
       "cod_ibge": "1501907",
@@ -1629,7 +1665,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891756+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546803+00:00"
     },
     "1501956": {
       "cod_ibge": "1501956",
@@ -1684,7 +1720,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891766+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546817+00:00"
     },
     "1502004": {
       "cod_ibge": "1502004",
@@ -1738,7 +1774,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891777+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546827+00:00"
     },
     "1502103": {
       "cod_ibge": "1502103",
@@ -1794,7 +1830,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891787+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546840+00:00"
     },
     "1502152": {
       "cod_ibge": "1502152",
@@ -1845,7 +1881,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891795+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546850+00:00"
     },
     "1502202": {
       "cod_ibge": "1502202",
@@ -1899,7 +1935,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891810+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546861+00:00"
     },
     "1502301": {
       "cod_ibge": "1502301",
@@ -1953,7 +1989,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891823+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546873+00:00"
     },
     "1502400": {
       "cod_ibge": "1502400",
@@ -1989,7 +2025,7 @@
       "fatores": [
         "1 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 145,953 mil (Mandioca, Açaí, Cacau)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.93",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -2015,7 +2051,7 @@
           "referencia": "2026-12-08"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891834+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546884+00:00"
     },
     "1502509": {
       "cod_ibge": "1502509",
@@ -2069,7 +2105,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891844+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546896+00:00"
     },
     "1502608": {
       "cod_ibge": "1502608",
@@ -2123,7 +2159,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891855+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546908+00:00"
     },
     "1502707": {
       "cod_ibge": "1502707",
@@ -2177,7 +2213,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891865+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546919+00:00"
     },
     "1502756": {
       "cod_ibge": "1502756",
@@ -2232,7 +2268,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891876+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546935+00:00"
     },
     "1502764": {
       "cod_ibge": "1502764",
@@ -2282,7 +2318,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891884+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546943+00:00"
     },
     "1502772": {
       "cod_ibge": "1502772",
@@ -2333,7 +2369,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891892+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546952+00:00"
     },
     "1502806": {
       "cod_ibge": "1502806",
@@ -2389,7 +2425,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891902+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546962+00:00"
     },
     "1502855": {
       "cod_ibge": "1502855",
@@ -2445,7 +2481,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891913+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546975+00:00"
     },
     "1502905": {
       "cod_ibge": "1502905",
@@ -2499,7 +2535,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891925+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546985+00:00"
     },
     "1502939": {
       "cod_ibge": "1502939",
@@ -2554,7 +2590,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891936+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.546997+00:00"
     },
     "1502954": {
       "cod_ibge": "1502954",
@@ -2605,7 +2641,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891944+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547005+00:00"
     },
     "1503002": {
       "cod_ibge": "1503002",
@@ -2661,7 +2697,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891955+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547020+00:00"
     },
     "1503044": {
       "cod_ibge": "1503044",
@@ -2715,7 +2751,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891967+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547032+00:00"
     },
     "1503077": {
       "cod_ibge": "1503077",
@@ -2769,7 +2805,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891978+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547048+00:00"
     },
     "1503093": {
       "cod_ibge": "1503093",
@@ -2824,7 +2860,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.891988+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547059+00:00"
     },
     "1503101": {
       "cod_ibge": "1503101",
@@ -2880,7 +2916,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892000+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547075+00:00"
     },
     "1503200": {
       "cod_ibge": "1503200",
@@ -2934,7 +2970,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892010+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547086+00:00"
     },
     "1503309": {
       "cod_ibge": "1503309",
@@ -2989,7 +3025,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892022+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547099+00:00"
     },
     "1503408": {
       "cod_ibge": "1503408",
@@ -3040,7 +3076,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892030+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547108+00:00"
     },
     "1503457": {
       "cod_ibge": "1503457",
@@ -3095,7 +3131,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892041+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547120+00:00"
     },
     "1503507": {
       "cod_ibge": "1503507",
@@ -3103,7 +3139,7 @@
       "mesorregiao": "Nordeste Paraense",
       "prioridade_codigo": "alta",
       "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.5527,
+      "score_experimental": 0.6087,
       "n_focos": 13,
       "frp_medio": 12.02,
       "risco_fogo_medio": 0.369,
@@ -3115,13 +3151,13 @@
         "Mandioca",
         "Cacau"
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 5,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.321,
         "recencia_queimadas": 0.7258,
-        "relevancia_bioeconomia": 0.7959,
+        "relevancia_bioeconomia": 0.9559,
         "clima_risco_fogo": 0.369
       },
       "dados_ausentes": [
@@ -3130,7 +3166,7 @@
       "fatores": [
         "13 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 31,560 mil (Açaí, Mandioca, Cacau)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "5 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.37",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -3152,11 +3188,11 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/14837986000163",
-          "referencia": "2026-12-08"
+          "url": "https://www.emater.pa.gov.br/noticia/governo-do-para-garante-cadastro-ambiental-para-agricultores-de-irituia",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892054+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547130+00:00"
     },
     "1503606": {
       "cod_ibge": "1503606",
@@ -3213,7 +3249,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892063+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547140+00:00"
     },
     "1503705": {
       "cod_ibge": "1503705",
@@ -3269,7 +3305,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892075+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547150+00:00"
     },
     "1503754": {
       "cod_ibge": "1503754",
@@ -3327,7 +3363,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892085+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547161+00:00"
     },
     "1503804": {
       "cod_ibge": "1503804",
@@ -3382,15 +3418,15 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892096+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547171+00:00"
     },
     "1503903": {
       "cod_ibge": "1503903",
       "municipio": "Juruti",
       "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "alta",
-      "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.5941,
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.6431,
       "n_focos": 22,
       "frp_medio": 14.38,
       "risco_fogo_medio": -799.134,
@@ -3403,13 +3439,13 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 3,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.3816,
         "recencia_queimadas": 0.5076,
-        "relevancia_bioeconomia": 0.8741,
+        "relevancia_bioeconomia": 1.0,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -3419,7 +3455,7 @@
       "fatores": [
         "22 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 97,847 mil (Mandioca, Açaí, Castanha-do-pará)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "3 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -3440,11 +3476,11 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/54974818000134",
-          "referencia": "2026-12-08"
+          "url": "https://ideflorbio.pa.gov.br/wp-content/uploads/2025/06/Contrato-de-Concessa-o-Florestal-da-UMF-5-MCS_Assinado.pdf",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892107+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547196+00:00"
     },
     "1504000": {
       "cod_ibge": "1504000",
@@ -3494,7 +3530,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892115+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547204+00:00"
     },
     "1504059": {
       "cod_ibge": "1504059",
@@ -3548,7 +3584,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892126+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547217+00:00"
     },
     "1504109": {
       "cod_ibge": "1504109",
@@ -3602,7 +3638,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892143+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547228+00:00"
     },
     "1504208": {
       "cod_ibge": "1504208",
@@ -3658,7 +3694,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892155+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547238+00:00"
     },
     "1504307": {
       "cod_ibge": "1504307",
@@ -3712,7 +3748,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892166+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547249+00:00"
     },
     "1504406": {
       "cod_ibge": "1504406",
@@ -3766,7 +3802,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892176+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547262+00:00"
     },
     "1504422": {
       "cod_ibge": "1504422",
@@ -3814,7 +3850,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892184+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547271+00:00"
     },
     "1504455": {
       "cod_ibge": "1504455",
@@ -3836,7 +3872,7 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
@@ -3851,6 +3887,7 @@
       "fatores": [
         "107 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 1,924,851 mil (Cacau, Açaí, Mandioca)",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.21",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -3869,9 +3906,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/apoio-federal-impulsiona-arranjo-produtivo-do-cacau-no-para",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892195+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547284+00:00"
     },
     "1504505": {
       "cod_ibge": "1504505",
@@ -3927,7 +3969,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892205+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547294+00:00"
     },
     "1504604": {
       "cod_ibge": "1504604",
@@ -3977,7 +4019,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892212+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547304+00:00"
     },
     "1504703": {
       "cod_ibge": "1504703",
@@ -4033,7 +4075,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892223+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547315+00:00"
     },
     "1504752": {
       "cod_ibge": "1504752",
@@ -4089,7 +4131,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892234+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547326+00:00"
     },
     "1504802": {
       "cod_ibge": "1504802",
@@ -4097,7 +4139,7 @@
       "mesorregiao": "Baixo Amazonas",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6877,
+      "score_experimental": 0.7157,
       "n_focos": 111,
       "frp_medio": 2.21,
       "risco_fogo_medio": 0.573,
@@ -4110,13 +4152,13 @@
         "Açaí",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.5257,
         "recencia_queimadas": 0.9316,
-        "relevancia_bioeconomia": 0.8011,
+        "relevancia_bioeconomia": 0.8811,
         "clima_risco_fogo": 0.573
       },
       "dados_ausentes": [
@@ -4125,6 +4167,7 @@
       "fatores": [
         "111 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 108,269 mil (Mandioca, Cacau, Açaí)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.57",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -4143,9 +4186,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892244+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547337+00:00"
     },
     "1504901": {
       "cod_ibge": "1504901",
@@ -4199,7 +4247,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892253+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547349+00:00"
     },
     "1504950": {
       "cod_ibge": "1504950",
@@ -4253,7 +4301,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892263+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547359+00:00"
     },
     "1504976": {
       "cod_ibge": "1504976",
@@ -4303,7 +4351,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892271+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547370+00:00"
     },
     "1505007": {
       "cod_ibge": "1505007",
@@ -4357,7 +4405,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892282+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547382+00:00"
     },
     "1505031": {
       "cod_ibge": "1505031",
@@ -4408,7 +4456,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892289+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547389+00:00"
     },
     "1505064": {
       "cod_ibge": "1505064",
@@ -4464,7 +4512,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892299+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547399+00:00"
     },
     "1505106": {
       "cod_ibge": "1505106",
@@ -4472,7 +4520,7 @@
       "mesorregiao": "Baixo Amazonas",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6789,
+      "score_experimental": 0.7406,
       "n_focos": 58,
       "frp_medio": 27.83,
       "risco_fogo_medio": -35.417,
@@ -4486,13 +4534,13 @@
         "Cacau",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.5191,
         "recencia_queimadas": 0.7258,
-        "relevancia_bioeconomia": 0.8415,
+        "relevancia_bioeconomia": 1.0,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -4502,6 +4550,7 @@
       "fatores": [
         "58 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 194,278 mil (Mandioca, Castanha-do-pará, Açaí)",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -4519,9 +4568,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892309+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547412+00:00"
     },
     "1505205": {
       "cod_ibge": "1505205",
@@ -4578,7 +4632,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892320+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547422+00:00"
     },
     "1505304": {
       "cod_ibge": "1505304",
@@ -4586,7 +4640,7 @@
       "mesorregiao": "Baixo Amazonas",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6826,
+      "score_experimental": 0.7106,
       "n_focos": 63,
       "frp_medio": 19.47,
       "risco_fogo_medio": 0.563,
@@ -4599,13 +4653,13 @@
         "Açaí",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.5071,
         "recencia_queimadas": 0.9316,
-        "relevancia_bioeconomia": 0.8106,
+        "relevancia_bioeconomia": 0.8906,
         "clima_risco_fogo": 0.563
       },
       "dados_ausentes": [
@@ -4614,6 +4668,7 @@
       "fatores": [
         "63 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 124,270 mil (Mandioca, Castanha-do-pará, Açaí)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.56",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -4632,9 +4687,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://agenciapara.com.br/noticia/53530/producao-de-castanha-do-para-gera-renda-e-fortalece-bioeconomia-em-areas-protegidas",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892331+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547436+00:00"
     },
     "1505403": {
       "cod_ibge": "1505403",
@@ -4688,7 +4748,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892341+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547447+00:00"
     },
     "1505437": {
       "cod_ibge": "1505437",
@@ -4744,7 +4804,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892352+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547458+00:00"
     },
     "1505486": {
       "cod_ibge": "1505486",
@@ -4801,7 +4861,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892364+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547472+00:00"
     },
     "1505494": {
       "cod_ibge": "1505494",
@@ -4850,7 +4910,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892371+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547479+00:00"
     },
     "1505502": {
       "cod_ibge": "1505502",
@@ -4905,7 +4965,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892383+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547491+00:00"
     },
     "1505536": {
       "cod_ibge": "1505536",
@@ -4960,7 +5020,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892394+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547502+00:00"
     },
     "1505551": {
       "cod_ibge": "1505551",
@@ -5009,7 +5069,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892401+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547511+00:00"
     },
     "1505601": {
       "cod_ibge": "1505601",
@@ -5063,7 +5123,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892412+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547525+00:00"
     },
     "1505635": {
       "cod_ibge": "1505635",
@@ -5118,7 +5178,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892423+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547536+00:00"
     },
     "1505650": {
       "cod_ibge": "1505650",
@@ -5175,7 +5235,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892433+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547546+00:00"
     },
     "1505700": {
       "cod_ibge": "1505700",
@@ -5229,7 +5289,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892449+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547557+00:00"
     },
     "1505809": {
       "cod_ibge": "1505809",
@@ -5284,7 +5344,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892460+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547568+00:00"
     },
     "1505908": {
       "cod_ibge": "1505908",
@@ -5339,7 +5399,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892469+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547578+00:00"
     },
     "1506005": {
       "cod_ibge": "1506005",
@@ -5395,7 +5455,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892480+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547589+00:00"
     },
     "1506104": {
       "cod_ibge": "1506104",
@@ -5449,7 +5509,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892490+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547600+00:00"
     },
     "1506112": {
       "cod_ibge": "1506112",
@@ -5498,7 +5558,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892498+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547609+00:00"
     },
     "1506138": {
       "cod_ibge": "1506138",
@@ -5546,7 +5606,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892506+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547617+00:00"
     },
     "1506161": {
       "cod_ibge": "1506161",
@@ -5594,7 +5654,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892513+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547626+00:00"
     },
     "1506187": {
       "cod_ibge": "1506187",
@@ -5649,7 +5709,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892524+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547637+00:00"
     },
     "1506195": {
       "cod_ibge": "1506195",
@@ -5700,7 +5760,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892532+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547645+00:00"
     },
     "1506203": {
       "cod_ibge": "1506203",
@@ -5749,7 +5809,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892540+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547654+00:00"
     },
     "1506302": {
       "cod_ibge": "1506302",
@@ -5757,7 +5817,7 @@
       "mesorregiao": "Marajó",
       "prioridade_codigo": "alta",
       "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.4529,
+      "score_experimental": 0.5369,
       "n_focos": 8,
       "frp_medio": 3.91,
       "risco_fogo_medio": 0.85,
@@ -5768,13 +5828,13 @@
         "Mandioca",
         "Açaí"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 3,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.252,
         "recencia_queimadas": 0.715,
-        "relevancia_bioeconomia": 0.4568,
+        "relevancia_bioeconomia": 0.6968,
         "clima_risco_fogo": 0.85
       },
       "dados_ausentes": [
@@ -5783,6 +5843,7 @@
       "fatores": [
         "8 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 742 mil (Mandioca, Açaí)",
+        "3 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.85",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -5801,9 +5862,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.emater.pa.gov.br/noticia/emater-fortalece-cadeia-produtiva-de-acai-em-salvaterra",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892551+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547668+00:00"
     },
     "1506351": {
       "cod_ibge": "1506351",
@@ -5852,7 +5918,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892558+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547676+00:00"
     },
     "1506401": {
       "cod_ibge": "1506401",
@@ -5900,7 +5966,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892566+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547685+00:00"
     },
     "1506500": {
       "cod_ibge": "1506500",
@@ -5955,7 +6021,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892576+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547697+00:00"
     },
     "1506559": {
       "cod_ibge": "1506559",
@@ -6004,7 +6070,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892584+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547705+00:00"
     },
     "1506583": {
       "cod_ibge": "1506583",
@@ -6054,7 +6120,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892591+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547713+00:00"
     },
     "1506609": {
       "cod_ibge": "1506609",
@@ -6108,7 +6174,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892601+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547724+00:00"
     },
     "1506708": {
       "cod_ibge": "1506708",
@@ -6161,7 +6227,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892613+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547736+00:00"
     },
     "1506807": {
       "cod_ibge": "1506807",
@@ -6169,7 +6235,7 @@
       "mesorregiao": "Baixo Amazonas",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.698,
+      "score_experimental": 0.754,
       "n_focos": 52,
       "frp_medio": 11.34,
       "risco_fogo_medio": 0.783,
@@ -6183,13 +6249,13 @@
         "Castanha-do-pará",
         "Extrativismo (babaçu/copaíba)"
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 10,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.466,
         "recencia_queimadas": 0.9316,
-        "relevancia_bioeconomia": 0.8387,
+        "relevancia_bioeconomia": 0.9987,
         "clima_risco_fogo": 0.783
       },
       "dados_ausentes": [
@@ -6198,7 +6264,7 @@
       "fatores": [
         "52 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 58,648 mil (Mandioca, Cacau, Açaí)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "10 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.78",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -6220,11 +6286,11 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/01083639000140",
-          "referencia": "2026-12-08"
+          "url": "https://santarem.pa.gov.br/noticias/agricultura-e-pesca/7a-feira-do-pirarucu-de-manejo-do-para-comeca-nesta-sexta-feira-em-santarem-f3x2hx",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892625+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547747+00:00"
     },
     "1506906": {
       "cod_ibge": "1506906",
@@ -6278,7 +6344,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892637+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547758+00:00"
     },
     "1507003": {
       "cod_ibge": "1507003",
@@ -6332,7 +6398,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892647+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547767+00:00"
     },
     "1507102": {
       "cod_ibge": "1507102",
@@ -6387,7 +6453,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892656+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547777+00:00"
     },
     "1507151": {
       "cod_ibge": "1507151",
@@ -6444,7 +6510,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892667+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547790+00:00"
     },
     "1507201": {
       "cod_ibge": "1507201",
@@ -6500,7 +6566,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892677+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547801+00:00"
     },
     "1507300": {
       "cod_ibge": "1507300",
@@ -6508,7 +6574,7 @@
       "mesorregiao": "Sudeste Paraense",
       "prioridade_codigo": "alta",
       "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.5799,
+      "score_experimental": 0.6079,
       "n_focos": 52,
       "frp_medio": 6.93,
       "risco_fogo_medio": 0.411,
@@ -6520,13 +6586,13 @@
         "Mandioca",
         "Castanha-do-pará"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.455,
         "recencia_queimadas": 0.4431,
-        "relevancia_bioeconomia": 0.8296,
+        "relevancia_bioeconomia": 0.9096,
         "clima_risco_fogo": 0.411
       },
       "dados_ausentes": [
@@ -6535,6 +6601,7 @@
       "fatores": [
         "52 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 163,482 mil (Cacau, Mandioca, Castanha-do-pará)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.41",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -6553,9 +6620,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://ideflorbio.pa.gov.br/floresta-estadual-do-iriri/",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892688+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547813+00:00"
     },
     "1507409": {
       "cod_ibge": "1507409",
@@ -6609,7 +6681,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892697+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547823+00:00"
     },
     "1507458": {
       "cod_ibge": "1507458",
@@ -6661,7 +6733,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892705+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547832+00:00"
     },
     "1507466": {
       "cod_ibge": "1507466",
@@ -6716,7 +6788,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892716+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547844+00:00"
     },
     "1507474": {
       "cod_ibge": "1507474",
@@ -6770,7 +6842,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892727+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547855+00:00"
     },
     "1507508": {
       "cod_ibge": "1507508",
@@ -6825,7 +6897,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892737+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547865+00:00"
     },
     "1507607": {
       "cod_ibge": "1507607",
@@ -6879,7 +6951,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892747+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547875+00:00"
     },
     "1507706": {
       "cod_ibge": "1507706",
@@ -6887,7 +6959,7 @@
       "mesorregiao": "Marajó",
       "prioridade_codigo": "alta",
       "prioridade_rotulo": "Prioridade alta",
-      "score_experimental": 0.5758,
+      "score_experimental": 0.6069,
       "n_focos": 7,
       "frp_medio": 48.0,
       "risco_fogo_medio": null,
@@ -6898,13 +6970,13 @@
         "Açaí",
         "Mandioca"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 1,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.3492,
         "recencia_queimadas": 0.7258,
-        "relevancia_bioeconomia": 0.7705,
+        "relevancia_bioeconomia": 0.8505,
         "clima_risco_fogo": null
       },
       "dados_ausentes": [
@@ -6914,6 +6986,7 @@
       "fatores": [
         "7 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 69,516 mil (Açaí, Mandioca)",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
       "fontes": [
@@ -6931,9 +7004,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://pmssbv.pa.gov.br/banco-brasil-fomenta-o-beneficiamento-de-acai-na-ilha-marajo/",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892757+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547887+00:00"
     },
     "1507755": {
       "cod_ibge": "1507755",
@@ -6981,7 +7059,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892765+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547896+00:00"
     },
     "1507805": {
       "cod_ibge": "1507805",
@@ -7038,7 +7116,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892776+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547906+00:00"
     },
     "1507904": {
       "cod_ibge": "1507904",
@@ -7089,7 +7167,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892786+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547916+00:00"
     },
     "1507953": {
       "cod_ibge": "1507953",
@@ -7144,7 +7222,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892798+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547928+00:00"
     },
     "1507961": {
       "cod_ibge": "1507961",
@@ -7198,7 +7276,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892808+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547940+00:00"
     },
     "1507979": {
       "cod_ibge": "1507979",
@@ -7253,7 +7331,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892818+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547950+00:00"
     },
     "1508001": {
       "cod_ibge": "1508001",
@@ -7261,7 +7339,7 @@
       "mesorregiao": "Nordeste Paraense",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.7029,
+      "score_experimental": 0.7471,
       "n_focos": 64,
       "frp_medio": 7.27,
       "risco_fogo_medio": 0.687,
@@ -7274,13 +7352,13 @@
         "Mandioca",
         "Castanha-do-pará"
       ],
-      "n_empreendimentos_mapeados": 0,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.4783,
         "recencia_queimadas": 0.914,
-        "relevancia_bioeconomia": 0.8737,
+        "relevancia_bioeconomia": 1.0,
         "clima_risco_fogo": 0.687
       },
       "dados_ausentes": [
@@ -7289,6 +7367,7 @@
       "fatores": [
         "64 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 309,345 mil (Cacau, Açaí, Mandioca)",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.69",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -7307,9 +7386,14 @@
           "nome": "IBGE SIDRA — PAM (Tabela 5457)",
           "url": "https://sidra.ibge.gov.br/tabela/5457",
           "referencia": "2021–2025"
+        },
+        {
+          "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
+          "url": "https://www.camta.com.br/",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892829+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547963+00:00"
     },
     "1508035": {
       "cod_ibge": "1508035",
@@ -7343,7 +7427,7 @@
       "fatores": [
         "3 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 27,348 mil (Mandioca, Açaí)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "1 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.97",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -7369,7 +7453,7 @@
           "referencia": "2026-12-08"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892840+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547976+00:00"
     },
     "1508050": {
       "cod_ibge": "1508050",
@@ -7421,7 +7505,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892848+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547985+00:00"
     },
     "1508084": {
       "cod_ibge": "1508084",
@@ -7472,7 +7556,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892855+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.547993+00:00"
     },
     "1508100": {
       "cod_ibge": "1508100",
@@ -7528,7 +7612,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892866+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548011+00:00"
     },
     "1508126": {
       "cod_ibge": "1508126",
@@ -7583,7 +7667,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892876+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548022+00:00"
     },
     "1508159": {
       "cod_ibge": "1508159",
@@ -7640,7 +7724,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892886+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548033+00:00"
     },
     "1508209": {
       "cod_ibge": "1508209",
@@ -7689,7 +7773,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892893+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548040+00:00"
     },
     "1508308": {
       "cod_ibge": "1508308",
@@ -7697,7 +7781,7 @@
       "mesorregiao": "Nordeste Paraense",
       "prioridade_codigo": "muito_alta",
       "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6864,
+      "score_experimental": 0.7144,
       "n_focos": 54,
       "frp_medio": 18.16,
       "risco_fogo_medio": 0.602,
@@ -7708,13 +7792,13 @@
         "Mandioca",
         "Açaí"
       ],
-      "n_empreendimentos_mapeados": 1,
+      "n_empreendimentos_mapeados": 2,
       "distancia_producao_km": null,
       "tipo_cruzamento": "municipal_cod_ibge",
       "componentes": {
         "intensidade_queimadas": 0.4872,
         "recencia_queimadas": 0.914,
-        "relevancia_bioeconomia": 0.8405,
+        "relevancia_bioeconomia": 0.9205,
         "clima_risco_fogo": 0.602
       },
       "dados_ausentes": [
@@ -7723,7 +7807,7 @@
       "fatores": [
         "54 focos de calor detectados na janela (INPE)",
         "Bioeconomia observada: R$ 60,186 mil (Mandioca, Açaí)",
-        "1 empreendimento(s) mapeado(s) da cadeia da mandioca",
+        "2 iniciativa(s) de bioeconomia mapeada(s)",
         "Risco de fogo médio INPE: 0.60",
         "Cruzamento em nível municipal (código IBGE) — não comprova proximidade física entre foco e área produtiva."
       ],
@@ -7745,11 +7829,11 @@
         },
         {
           "nome": "Base de empreendimentos da mandioca (equipe Floresta Viva AI)",
-          "url": "https://minhareceita.org/19667425000187",
-          "referencia": "2026-12-08"
+          "url": "https://agenciapara.com.br/noticia/75714/governo-do-para-fortalece-bioeconomia-com-apoio-a-cooperativas-de-polpas-por-meio-do-inova-sociobio",
+          "referencia": "2026-12-09"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892904+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548055+00:00"
     },
     "1508357": {
       "cod_ibge": "1508357",
@@ -7806,7 +7890,7 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892914+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548065+00:00"
     },
     "1508407": {
       "cod_ibge": "1508407",
@@ -7861,10 +7945,25 @@
           "referencia": "2021–2025"
         }
       ],
-      "atualizado_em": "2026-12-10T01:16:48.892925+00:00"
+      "atualizado_em": "2026-12-10T02:32:35.548077+00:00"
     }
   },
   "ranking_municipios": [
+    {
+      "cod_ibge": "1500503",
+      "municipio": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.8267,
+      "n_focos": 900,
+      "valor_bioeconomia_mil_reais": 10846.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Açaí",
+        "Cacau"
+      ]
+    },
     {
       "cod_ibge": "1505486",
       "municipio": "Pacajá",
@@ -7878,6 +7977,21 @@
         "Cacau",
         "Mandioca",
         "Açaí"
+      ]
+    },
+    {
+      "cod_ibge": "1500404",
+      "municipio": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.8113,
+      "n_focos": 145,
+      "valor_bioeconomia_mil_reais": 265732.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Açaí",
+        "Cacau"
       ]
     },
     {
@@ -7896,21 +8010,6 @@
       ]
     },
     {
-      "cod_ibge": "1500503",
-      "municipio": "Almeirim",
-      "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.7644,
-      "n_focos": 900,
-      "valor_bioeconomia_mil_reais": 10846.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Açaí",
-        "Cacau"
-      ]
-    },
-    {
       "cod_ibge": "1505064",
       "municipio": "Novo Repartimento",
       "mesorregiao": "Sudeste Paraense",
@@ -7923,21 +8022,6 @@
         "Cacau",
         "Açaí",
         "Mandioca"
-      ]
-    },
-    {
-      "cod_ibge": "1500404",
-      "municipio": "Alenquer",
-      "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.7581,
-      "n_focos": 145,
-      "valor_bioeconomia_mil_reais": 265732.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Açaí",
-        "Cacau"
       ]
     },
     {
@@ -7956,6 +8040,21 @@
       ]
     },
     {
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.754,
+      "n_focos": 52,
+      "valor_bioeconomia_mil_reais": 58648.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Cacau",
+        "Açaí"
+      ]
+    },
+    {
       "cod_ibge": "1504455",
       "municipio": "Medicilândia",
       "mesorregiao": "Sudoeste Paraense",
@@ -7964,6 +8063,21 @@
       "score_experimental": 0.7508,
       "n_focos": 107,
       "valor_bioeconomia_mil_reais": 1924851.0,
+      "principais_atividades": [
+        "Cacau",
+        "Açaí",
+        "Mandioca"
+      ]
+    },
+    {
+      "cod_ibge": "1508001",
+      "municipio": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.7471,
+      "n_focos": 64,
+      "valor_bioeconomia_mil_reais": 309345.0,
       "principais_atividades": [
         "Cacau",
         "Açaí",
@@ -7986,6 +8100,21 @@
       ]
     },
     {
+      "cod_ibge": "1505106",
+      "municipio": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.7406,
+      "n_focos": 58,
+      "valor_bioeconomia_mil_reais": 194278.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Castanha-do-pará",
+        "Açaí"
+      ]
+    },
+    {
       "cod_ibge": "1500206",
       "municipio": "Acará",
       "mesorregiao": "Nordeste Paraense",
@@ -7998,6 +8127,35 @@
         "Mandioca",
         "Açaí",
         "Cacau"
+      ]
+    },
+    {
+      "cod_ibge": "1504802",
+      "municipio": "Monte Alegre",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.7157,
+      "n_focos": 111,
+      "valor_bioeconomia_mil_reais": 108269.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Cacau",
+        "Açaí"
+      ]
+    },
+    {
+      "cod_ibge": "1508308",
+      "municipio": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.7144,
+      "n_focos": 54,
+      "valor_bioeconomia_mil_reais": 60186.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Açaí"
       ]
     },
     {
@@ -8016,6 +8174,21 @@
       ]
     },
     {
+      "cod_ibge": "1505304",
+      "municipio": "Oriximiná",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.7106,
+      "n_focos": 63,
+      "valor_bioeconomia_mil_reais": 124270.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Castanha-do-pará",
+        "Açaí"
+      ]
+    },
+    {
       "cod_ibge": "1507805",
       "municipio": "Senador José Porfírio",
       "mesorregiao": "Sudoeste Paraense",
@@ -8031,21 +8204,6 @@
       ]
     },
     {
-      "cod_ibge": "1508001",
-      "municipio": "Tomé-Açu",
-      "mesorregiao": "Nordeste Paraense",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.7029,
-      "n_focos": 64,
-      "valor_bioeconomia_mil_reais": 309345.0,
-      "principais_atividades": [
-        "Cacau",
-        "Açaí",
-        "Mandioca"
-      ]
-    },
-    {
       "cod_ibge": "1502103",
       "municipio": "Cametá",
       "mesorregiao": "Nordeste Paraense",
@@ -8058,21 +8216,6 @@
         "Açaí",
         "Cacau",
         "Mandioca"
-      ]
-    },
-    {
-      "cod_ibge": "1506807",
-      "municipio": "Santarém",
-      "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.698,
-      "n_focos": 52,
-      "valor_bioeconomia_mil_reais": 58648.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Cacau",
-        "Açaí"
       ]
     },
     {
@@ -8105,21 +8248,6 @@
       ]
     },
     {
-      "cod_ibge": "1504802",
-      "municipio": "Monte Alegre",
-      "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6877,
-      "n_focos": 111,
-      "valor_bioeconomia_mil_reais": 108269.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Cacau",
-        "Açaí"
-      ]
-    },
-    {
       "cod_ibge": "1501956",
       "municipio": "Cachoeira do Piriá",
       "mesorregiao": "Nordeste Paraense",
@@ -8132,50 +8260,6 @@
         "Açaí",
         "Mandioca",
         "Cacau"
-      ]
-    },
-    {
-      "cod_ibge": "1508308",
-      "municipio": "Viseu",
-      "mesorregiao": "Nordeste Paraense",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6864,
-      "n_focos": 54,
-      "valor_bioeconomia_mil_reais": 60186.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Açaí"
-      ]
-    },
-    {
-      "cod_ibge": "1505304",
-      "municipio": "Oriximiná",
-      "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6826,
-      "n_focos": 63,
-      "valor_bioeconomia_mil_reais": 124270.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Castanha-do-pará",
-        "Açaí"
-      ]
-    },
-    {
-      "cod_ibge": "1505106",
-      "municipio": "Óbidos",
-      "mesorregiao": "Baixo Amazonas",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6789,
-      "n_focos": 58,
-      "valor_bioeconomia_mil_reais": 194278.0,
-      "principais_atividades": [
-        "Mandioca",
-        "Castanha-do-pará",
-        "Açaí"
       ]
     },
     {
@@ -8206,6 +8290,21 @@
         "Mandioca",
         "Açaí",
         "Cacau"
+      ]
+    },
+    {
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.6573,
+      "n_focos": 11,
+      "valor_bioeconomia_mil_reais": 247657.0,
+      "principais_atividades": [
+        "Cacau",
+        "Mandioca",
+        "Açaí"
       ]
     },
     {
@@ -8268,6 +8367,21 @@
       ]
     },
     {
+      "cod_ibge": "1503903",
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "prioridade_codigo": "muito_alta",
+      "prioridade_rotulo": "Prioridade muito alta",
+      "score_experimental": 0.6431,
+      "n_focos": 22,
+      "valor_bioeconomia_mil_reais": 97847.0,
+      "principais_atividades": [
+        "Mandioca",
+        "Açaí",
+        "Castanha-do-pará"
+      ]
+    },
+    {
       "cod_ibge": "1505205",
       "municipio": "Oeiras do Pará",
       "mesorregiao": "Nordeste Paraense",
@@ -8276,36 +8390,6 @@
       "score_experimental": 0.6418,
       "n_focos": 30,
       "valor_bioeconomia_mil_reais": 491329.0,
-      "principais_atividades": [
-        "Açaí",
-        "Mandioca",
-        "Cacau"
-      ]
-    },
-    {
-      "cod_ibge": "1504703",
-      "municipio": "Moju",
-      "mesorregiao": "Nordeste Paraense",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6384,
-      "n_focos": 54,
-      "valor_bioeconomia_mil_reais": 222308.0,
-      "principais_atividades": [
-        "Açaí",
-        "Mandioca",
-        "Cacau"
-      ]
-    },
-    {
-      "cod_ibge": "1500958",
-      "municipio": "Aurora do Pará",
-      "mesorregiao": "Nordeste Paraense",
-      "prioridade_codigo": "muito_alta",
-      "prioridade_rotulo": "Prioridade muito alta",
-      "score_experimental": 0.6364,
-      "n_focos": 28,
-      "valor_bioeconomia_mil_reais": 78435.0,
       "principais_atividades": [
         "Açaí",
         "Mandioca",
@@ -8321,9 +8405,9 @@
       "n_municipios": 8,
       "total_focos": 713,
       "valor_bioeconomia_mil_reais": 4665230.0,
-      "score_medio": 0.6702,
-      "n_muito_alta": 5,
-      "n_alta": 3
+      "score_medio": 0.6767,
+      "n_muito_alta": 6,
+      "n_alta": 2
     },
     {
       "id": "baixo_amazonas",
@@ -8332,9 +8416,9 @@
       "n_municipios": 15,
       "total_focos": 2257,
       "valor_bioeconomia_mil_reais": 1662468.0,
-      "score_medio": 0.6216,
-      "n_muito_alta": 9,
-      "n_alta": 4
+      "score_medio": 0.6441,
+      "n_muito_alta": 10,
+      "n_alta": 3
     },
     {
       "id": "baixo_tocantins",
@@ -8343,7 +8427,7 @@
       "n_municipios": 9,
       "total_focos": 193,
       "valor_bioeconomia_mil_reais": 6917543.0,
-      "score_medio": 0.564,
+      "score_medio": 0.5671,
       "n_muito_alta": 4,
       "n_alta": 3
     },
@@ -8354,9 +8438,9 @@
       "n_municipios": 14,
       "total_focos": 802,
       "valor_bioeconomia_mil_reais": 4542357.0,
-      "score_medio": 0.5458,
-      "n_muito_alta": 6,
-      "n_alta": 4
+      "score_medio": 0.5516,
+      "n_muito_alta": 7,
+      "n_alta": 3
     },
     {
       "id": "marajo",
@@ -8365,7 +8449,7 @@
       "n_municipios": 16,
       "total_focos": 437,
       "valor_bioeconomia_mil_reais": 1959408.0,
-      "score_medio": 0.5354,
+      "score_medio": 0.5426,
       "n_muito_alta": 3,
       "n_alta": 11
     },
@@ -8376,7 +8460,7 @@
       "n_municipios": 49,
       "total_focos": 958,
       "valor_bioeconomia_mil_reais": 8723901.0,
-      "score_medio": 0.5149,
+      "score_medio": 0.5181,
       "n_muito_alta": 12,
       "n_alta": 25
     },
@@ -8387,7 +8471,7 @@
       "n_municipios": 8,
       "total_focos": 377,
       "valor_bioeconomia_mil_reais": 408560.0,
-      "score_medio": 0.4647,
+      "score_medio": 0.4753,
       "n_muito_alta": 2,
       "n_alta": 2
     },
@@ -8398,7 +8482,7 @@
       "n_municipios": 39,
       "total_focos": 523,
       "valor_bioeconomia_mil_reais": 1567182.0,
-      "score_medio": 0.394,
+      "score_medio": 0.3947,
       "n_muito_alta": 4,
       "n_alta": 9
     },
@@ -8409,7 +8493,7 @@
       "n_municipios": 11,
       "total_focos": 9,
       "valor_bioeconomia_mil_reais": 1263426.0,
-      "score_medio": 0.3577,
+      "score_medio": 0.3633,
       "n_muito_alta": 0,
       "n_alta": 5
     }

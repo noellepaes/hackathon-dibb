@@ -483,9 +483,13 @@
 
     const emps = (estado.dados.bio.empreendimentos || []).filter((e) => e.cod_ibge === cod);
     const empsHtml = emps.length
-      ? `<p><strong>Empreendimentos mapeados (${emps.length}):</strong> ${emps
-          .map((e) => `${esc(e.nome)} (${esc(e.situacao_documental)})`)
-          .join("; ")}</p>`
+      ? `<p><strong>Iniciativas e empreendimentos mapeados (${emps.length})</strong></p>
+         <ul class="motivos">${emps
+           .map(
+             (e) =>
+               `<li><button type="button" class="link-emp" data-emp-id="${esc(e.id)}">${esc(e.nome)}</button> · ${esc(e.cadeia_rotulo || e.cadeia)}${e.selos && e.selos.length ? ` · ${esc(e.selos.join(", "))}` : ""}</li>`
+           )
+           .join("")}</ul>`
       : "";
 
     const fontesHtml = (m.fontes || [])
@@ -518,6 +522,13 @@
         <p class="disclaimer">Produção econômica observada — não representa estimativa de potencial futuro.</p>
       </div>
     `;
+
+    ficha.querySelectorAll("[data-emp-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const alvo = emps.find((x) => x.id === btn.dataset.empId);
+        if (alvo) renderFichaEmpreendimento(alvo, "empreendimentos");
+      });
+    });
   }
 
   function renderFichaBioRegiao(cods) {
@@ -551,12 +562,15 @@
 
     ficha.classList.remove("vazia");
     ficha.innerHTML = `
+      ${e.cod_ibge ? `<p><button type="button" class="link-emp" data-voltar-mun="${esc(e.cod_ibge)}">← Voltar para ${esc(e.municipio)}</button></p>` : ""}
       <h4>${esc(e.nome)}</h4>
       <dl>
+        ${e.cadeia_rotulo ? `<dt>Cadeia</dt><dd>${esc(e.cadeia_rotulo)}</dd>` : ""}
         <dt>Município</dt><dd>${esc(e.municipio)}${e.cod_ibge ? ` (IBGE ${esc(e.cod_ibge)})` : ""}</dd>
         <dt>Categoria</dt><dd>${esc(e.categoria)}</dd>
         <dt>CNPJ</dt><dd>${esc(e.cnpj || "Não localizado / PF")}</dd>
         ${tipo === "empreendimentos" ? `<dt>Situação documental</dt><dd>${esc(e.situacao_documental)}</dd>` : ""}
+        ${e.selo_ou_validacao ? `<dt>Selo / validação</dt><dd>${esc(e.selo_ou_validacao)}</dd>` : ""}
         ${e.registros_confirmados ? `<dt>Registros</dt><dd>${esc(e.registros_confirmados)}</dd>` : ""}
         ${e.enquadramento_bioeconomico ? `<dt>Enquadramento</dt><dd>${esc(e.enquadramento_bioeconomico)}</dd>` : ""}
         ${e.o_que_falta ? `<dt>Em verificação</dt><dd>${esc(e.o_que_falta)}</dd>` : ""}
@@ -571,6 +585,11 @@
         <p class="disclaimer">${esc(estado.dados.bio.meta.legenda_coordenada_empreendimentos)} Ausência de registro não indica ilegalidade.</p>
       </div>
     `;
+
+    const btnVoltar = ficha.querySelector("[data-voltar-mun]");
+    if (btnVoltar) {
+      btnVoltar.addEventListener("click", () => renderFichaBioMunicipio(btnVoltar.dataset.voltarMun));
+    }
   }
 
   /* ======================== MAPA 3: PRIORIDADE ======================== */

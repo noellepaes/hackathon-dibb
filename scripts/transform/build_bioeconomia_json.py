@@ -60,9 +60,18 @@ def _col_index(ref: str) -> int:
     return idx - 1
 
 
-def _find_xlsx() -> Path | None:
-    files = sorted(FONTES_DIR.glob("*.xlsx"))
-    return files[0] if files else None
+def _find_xlsx_files() -> list[Path]:
+    return sorted(p for p in FONTES_DIR.glob("*.xlsx") if not p.name.startswith("~$"))
+
+
+CADEIA_PLANILHA_MAP = {
+    "acai": ("acai", "Açaí"),
+    "castanha": ("castanha", "Castanha-do-pará"),
+    "cacau": ("cacau", "Cacau"),
+    "mandioca": ("mandioca", "Mandioca"),
+    "pirarucu e pesca": ("pesca_pirarucu", "Pirarucu e pesca"),
+    "madeira sustentavel e manejo florestal": ("madeira_manejo", "Madeira sustentável e manejo florestal"),
+}
 
 
 def read_xlsx_sheets(path: Path) -> dict[str, list[list[str]]]:
@@ -144,14 +153,20 @@ def _split_urls(v: str) -> list[str]:
 
 
 def _normalizar_situacao(row: dict[str, str]) -> tuple[str, str, list[str]]:
-    selo_txt = f"{row.get('selo_ou_validacao', '')} {row.get('registros_legalizacao', '')}".lower()
+    reg_txt = (row.get("registros_legalizacao") or row.get("registros_confirmados") or "").strip()
+    selo_raw = (row.get("selo_ou_validacao") or "").strip()
+    selo_txt = f"{selo_raw} {reg_txt}".lower()
     selos: list[str] = []
-    if "ig inpi" in selo_txt or "indicação de procedência" in selo_txt:
+    if "ig inpi" in selo_txt or "indicação de procedência" in selo_txt or "indicação geográfica" in selo_txt:
         selos.append("IG INPI")
     if "adepará" in selo_txt or "adepara" in selo_txt:
         selos.append("Registro/Selo ADEPARÁ")
-    if "orgânico" in selo_txt or "ocs" in selo_txt:
-        selos.append("Orgânico MAPA (OCS)")
+    if "orgânico" in selo_txt or "organica" in selo_txt or "orgânica" in selo_txt or "ocs" in selo_txt:
+        selos.append("Produção Orgânica")
+    if "fair for life" in selo_txt or "fairtrade" in selo_txt:
+        selos.append("Fair for Life / Fairtrade")
+    if "selo nacional da agricultura familiar" in selo_txt:
+        selos.append("Selo Nacional da Agricultura Familiar")
     if "empresa b" in selo_txt or "b lab" in selo_txt:
         selos.append("Empresa B (B Corp)")
     if "ocb/pa" in selo_txt:
@@ -160,12 +175,20 @@ def _normalizar_situacao(row: dict[str, str]) -> tuple[str, str, list[str]]:
         selos.append("Projeto Tipitix")
     if "resex" in selo_txt or "saúde e alegria" in selo_txt:
         selos.append("Agroindústria em Resex")
+    if "concessão florestal" in selo_txt or "concessao florestal" in selo_txt:
+        selos.append("Concessão Florestal (IDEFLOR-Bio)")
+    if "acordo de pesca" in selo_txt or "acordo comunitário de pesca" in selo_txt:
+        selos.append("Acordo de Pesca")
+    if "ideflor-bio" in selo_txt and "Concessão Florestal (IDEFLOR-Bio)" not in selos:
+        selos.append("Autorização/Gestão IDEFLOR-Bio")
+    if "imaflora" in selo_txt:
+        selos.append("Auditoria Imaflora")
 
-    if row.get("registros_legalizacao", "").strip():
-        return "registro_confirmado", "Certificação ou registro setorial confirmado", selos
+    if reg_txt or selos:
+        return "registro_confirmado", "Registro ou validação em fonte institucional", selos
     if "Empresa B (B Corp)" in selos:
         return "certificacao_privada", "Certificação socioambiental (registro sanitário não localizado)", selos
-    return "sem_registro_localizado", "CNPJ ativo; registro setorial não localizado em fontes públicas", selos
+    return "sem_registro_localizado", "Sem registro setorial confirmado em fontes públicas", selos
 
 
 def _limpar_categoria(cat: str) -> str:
@@ -232,26 +255,47 @@ def build() -> dict:
 
     sidra_mun, ano_ref = parse_sidra(mun_info)
 
-    xlsx = _find_xlsx()
+    xlsx_files = _find_xlsx_files()
     empreendimentos: list[dict] = []
     em_verificacao: list[dict] = []
     apoio_governanca: list[dict] = []
     emp_por_ibge: dict[str, list[dict]] = {}
+    seen_ids: set[str] = set()
 
-    if xlsx:
+    for xlsx in xlsx_files:
         sheets = read_xlsx_sheets(xlsx)
-        for r in sheet_to_dicts(sheets.get("Empreendimentos", [])):
-            cod = nome_para_ibge.get(_norm(r.get("municipio", "")))
+        # Suporta aba "Empreendimentos" (planilha mandioca) e "empreendimentos" (planilha multi-cadeia revisada)
+        emp_rows = sheet_to_dicts(sheets.get("Empreendimentos", [])) + sheet_to_dicts(
+            sheets.get("empreendimentos", [])
+        )
+        for r in emp_rows:
+            rid_raw = r.get("id", "").strip()
+            rid = rid_raw
+            if rid and rid in seen_ids:
+                rid = f"{rid_raw}-REV"
+            if rid:
+                seen_ids.add(rid)
+
+            cad_raw = _norm(r.get("cadeia", "") or "mandioca")
+            cad_cod, cad_rotulo = CADEIA_PLANILHA_MAP.get(cad_raw, (cad_raw or "outras", r.get("cadeia", "Mandioca") or "Mandioca"))
+
+            mun_raw = r.get("municipio", "").strip()
+            mun_parts = [p.strip() for p in re.split(r"\s*;\s*", mun_raw) if p.strip()] or [""]
+            cods = [nome_para_ibge.get(_norm(mp)) for mp in mun_parts]
+            cod_principal = next((c for c in cods if c), None)
+
             sit_cod, sit_label, selos = _normalizar_situacao(r)
             item = {
-                "id": r.get("id", ""),
+                "id": rid,
                 "nome": r.get("nome_empreendimento", ""),
                 "razao_social": r.get("razao_social", ""),
                 "cnpj": r.get("cnpj", "") or None,
                 "categoria": _limpar_categoria(r.get("categoria_perfil", "")),
-                "cadeia": "mandioca",
+                "cadeia": cad_cod,
+                "cadeia_rotulo": cad_rotulo,
                 "produtos": r.get("produtos_bioeconomicos", ""),
-                "registros_confirmados": r.get("registros_legalizacao", "") or None,
+                "selo_ou_validacao": r.get("selo_ou_validacao", "") or None,
+                "registros_confirmados": (r.get("registros_legalizacao") or r.get("registros_confirmados") or "").strip() or None,
                 "situacao_documental_codigo": sit_cod,
                 "situacao_documental": sit_label,
                 "selos": selos,
@@ -259,19 +303,20 @@ def build() -> dict:
                 "ressalva_enquadramento": r.get("ressalva_enquadramento", "") or None,
                 "num_cooperados": _safe_int(r.get("num_cooperados", "")),
                 "num_colaboradores": _safe_int(r.get("num_colaboradores", "")),
-                "cod_ibge": cod,
-                "municipio": r.get("municipio", ""),
-                "mesorregiao": r.get("mesorregiao_pa", ""),
+                "cod_ibge": cod_principal,
+                "municipio": mun_raw,
+                "mesorregiao": r.get("mesorregiao_pa", "") or (mun_info[cod_principal]["mesorregiao"] if cod_principal else ""),
                 "latitude": _safe_float(r.get("latitude", "")),
                 "longitude": _safe_float(r.get("longitude", "")),
                 "precisao_coordenada": r.get("precisao_coordenada", ""),
                 "legenda_coordenada": r.get("legenda_coordenada", ""),
                 "fontes_url": _split_urls(r.get("fonte_dado_url", "")),
                 "data_verificacao": r.get("data_verificacao", ""),
+                "arquivo_origem": xlsx.name,
             }
             empreendimentos.append(item)
-            if cod:
-                emp_por_ibge.setdefault(cod, []).append(item)
+            for c in {c for c in cods if c}:
+                emp_por_ibge.setdefault(c, []).append(item)
 
         for r in sheet_to_dicts(sheets.get("Em verificação", [])):
             cod = nome_para_ibge.get(_norm(r.get("municipio", "")))

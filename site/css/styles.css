@@ -1487,3 +1487,19 @@ a:hover { color: var(--floresta); }
   word-break: break-all;
 }
 
+.link-emp {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #123D2B;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  text-align: left;
+}
+
+.link-emp:hover {
+  color: #0b291c;
+}
+

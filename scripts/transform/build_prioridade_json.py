@@ -101,7 +101,7 @@ def build() -> dict:
             ativs = ", ".join((b.get("principais_atividades") or [])[:3])
             fatores.append(f"Bioeconomia observada: R$ {valor_bio:,.0f} mil ({ativs})")
             if n_emp > 0:
-                fatores.append(f"{n_emp} empreendimento(s) mapeado(s) da cadeia da mandioca")
+                fatores.append(f"{n_emp} iniciativa(s) de bioeconomia mapeada(s)")
         else:
             componentes["relevancia_bioeconomia"] = None
             dados_ausentes.append("producao_bioeconomia_ibge")

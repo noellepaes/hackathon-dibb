@@ -1,0 +1,35 @@
+{
+  "versao_metodologia": "prioridade_territorial_v2_experimental",
+  "status": "experimental — não validado cientificamente",
+  "aviso": "Indicador EXPERIMENTAL com pesos configuráveis, não validado cientificamente. Cruzamento feito por código IBGE municipal: não comprova proximidade física entre focos de calor e áreas produtivas. Critérios ausentes são excluídos da média ponderada em vez de receberem zero.",
+  "pesos": {
+    "intensidade_queimadas": 0.40,
+    "relevancia_bioeconomia": 0.35,
+    "recencia_queimadas": 0.15,
+    "clima_risco_fogo": 0.10
+  },
+  "justificativa_pesos": "Julgamento de especialista da equipe, sem calibração estatística. Devem ser testados pela análise de sensibilidade e, quando possível, pelo backtest descrito em docs/metodologia_prioridade.md.",
+  "escalas": {
+    "focos_ref": 200,
+    "frp_ref_mw": 100,
+    "intensidade_mistura_frp": 0.25,
+    "risco_fogo_ref": 1.0,
+    "valor_bio_ref": "max_observado_estado"
+  },
+  "recencia": {
+    "decaimento_horas": 48
+  },
+  "limiares": {
+    "cobertura_minima": 0.5,
+    "muito_alta_score": 0.62,
+    "alta_com_fogo_score": 0.44,
+    "alta_score": 0.52,
+    "moderada_score": 0.25
+  },
+  "sensibilidade": {
+    "n_simulacoes": 1000,
+    "concentracao_dirichlet": 50,
+    "seed": 42,
+    "top_n": 10
+  }
+}
