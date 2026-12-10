@@ -1,0 +1,1268 @@
+{
+  "meta": {
+    "gerado_em": "2026-12-10T01:16:48.755302+00:00",
+    "fonte": "IBGE — Malhas Territoriais v3 e Localidades v1 + agrupamentos territoriais documentados",
+    "total_municipios": 144
+  },
+  "regioes": [
+    {
+      "id": "para_inteiro",
+      "nome": "Pará inteiro",
+      "tipo": "uf",
+      "criterio": "Todos os 144 municípios do Estado do Pará (IBGE).",
+      "municipios_ibge": [
+        "1500107",
+        "1500131",
+        "1500206",
+        "1500305",
+        "1500347",
+        "1500404",
+        "1500503",
+        "1500602",
+        "1500701",
+        "1500800",
+        "1500859",
+        "1500909",
+        "1500958",
+        "1501006",
+        "1501105",
+        "1501204",
+        "1501253",
+        "1501303",
+        "1501402",
+        "1501451",
+        "1501501",
+        "1501576",
+        "1501600",
+        "1501709",
+        "1501725",
+        "1501758",
+        "1501782",
+        "1501808",
+        "1501907",
+        "1501956",
+        "1502004",
+        "1502103",
+        "1502152",
+        "1502202",
+        "1502301",
+        "1502400",
+        "1502509",
+        "1502608",
+        "1502707",
+        "1502756",
+        "1502764",
+        "1502772",
+        "1502806",
+        "1502855",
+        "1502905",
+        "1502939",
+        "1502954",
+        "1503002",
+        "1503044",
+        "1503077",
+        "1503093",
+        "1503101",
+        "1503200",
+        "1503309",
+        "1503408",
+        "1503457",
+        "1503507",
+        "1503606",
+        "1503705",
+        "1503754",
+        "1503804",
+        "1503903",
+        "1504000",
+        "1504059",
+        "1504109",
+        "1504208",
+        "1504307",
+        "1504406",
+        "1504422",
+        "1504455",
+        "1504505",
+        "1504604",
+        "1504703",
+        "1504752",
+        "1504802",
+        "1504901",
+        "1504950",
+        "1504976",
+        "1505007",
+        "1505031",
+        "1505064",
+        "1505106",
+        "1505205",
+        "1505304",
+        "1505403",
+        "1505437",
+        "1505486",
+        "1505494",
+        "1505502",
+        "1505536",
+        "1505551",
+        "1505601",
+        "1505635",
+        "1505650",
+        "1505700",
+        "1505809",
+        "1505908",
+        "1506005",
+        "1506104",
+        "1506112",
+        "1506138",
+        "1506161",
+        "1506187",
+        "1506195",
+        "1506203",
+        "1506302",
+        "1506351",
+        "1506401",
+        "1506500",
+        "1506559",
+        "1506583",
+        "1506609",
+        "1506708",
+        "1506807",
+        "1506906",
+        "1507003",
+        "1507102",
+        "1507151",
+        "1507201",
+        "1507300",
+        "1507409",
+        "1507458",
+        "1507466",
+        "1507474",
+        "1507508",
+        "1507607",
+        "1507706",
+        "1507755",
+        "1507805",
+        "1507904",
+        "1507953",
+        "1507961",
+        "1507979",
+        "1508001",
+        "1508035",
+        "1508050",
+        "1508084",
+        "1508100",
+        "1508126",
+        "1508159",
+        "1508209",
+        "1508308",
+        "1508357",
+        "1508407"
+      ]
+    },
+    {
+      "id": "baixo_amazonas",
+      "nome": "Baixo Amazonas",
+      "tipo": "mesorregiao_ibge",
+      "criterio": "Mesorregião oficial do IBGE: Baixo Amazonas.",
+      "municipios_ibge": [
+        "1500404",
+        "1500503",
+        "1501451",
+        "1502855",
+        "1503002",
+        "1503903",
+        "1504752",
+        "1504802",
+        "1505106",
+        "1505304",
+        "1505650",
+        "1505908",
+        "1506005",
+        "1506807",
+        "1507979"
+      ]
+    },
+    {
+      "id": "marajo",
+      "nome": "Marajó",
+      "tipo": "mesorregiao_ibge",
+      "criterio": "Mesorregião oficial do IBGE: Marajó.",
+      "municipios_ibge": [
+        "1500305",
+        "1500701",
+        "1501105",
+        "1501808",
+        "1502004",
+        "1502509",
+        "1502806",
+        "1503101",
+        "1504505",
+        "1504901",
+        "1505700",
+        "1505809",
+        "1506302",
+        "1506401",
+        "1507706",
+        "1507904"
+      ]
+    },
+    {
+      "id": "metropolitana_de_belem",
+      "nome": "Metropolitana de Belém",
+      "tipo": "mesorregiao_ibge",
+      "criterio": "Mesorregião oficial do IBGE: Metropolitana de Belém.",
+      "municipios_ibge": [
+        "1500800",
+        "1501303",
+        "1501402",
+        "1501501",
+        "1501907",
+        "1502400",
+        "1503408",
+        "1504422",
+        "1506351",
+        "1506500",
+        "1507003"
+      ]
+    },
+    {
+      "id": "nordeste_paraense",
+      "nome": "Nordeste Paraense",
+      "tipo": "mesorregiao_ibge",
+      "criterio": "Mesorregião oficial do IBGE: Nordeste Paraense.",
+      "municipios_ibge": [
+        "1500107",
+        "1500206",
+        "1500909",
+        "1500958",
+        "1501204",
+        "1501600",
+        "1501709",
+        "1501956",
+        "1502103",
+        "1502202",
+        "1502301",
+        "1502608",
+        "1502756",
+        "1502905",
+        "1503077",
+        "1503200",
+        "1503309",
+        "1503457",
+        "1503507",
+        "1504000",
+        "1504059",
+        "1504109",
+        "1504307",
+        "1504406",
+        "1504604",
+        "1504703",
+        "1504950",
+        "1505007",
+        "1505205",
+        "1505403",
+        "1505601",
+        "1506104",
+        "1506112",
+        "1506203",
+        "1506559",
+        "1506609",
+        "1506906",
+        "1507102",
+        "1507201",
+        "1507409",
+        "1507466",
+        "1507474",
+        "1507607",
+        "1507953",
+        "1507961",
+        "1508001",
+        "1508035",
+        "1508209",
+        "1508308"
+      ]
+    },
+    {
+      "id": "sudeste_paraense",
+      "nome": "Sul e Sudeste do Pará",
+      "tipo": "mesorregiao_ibge",
+      "criterio": "Mesorregião oficial do IBGE: Sudeste Paraense.",
+      "municipios_ibge": [
+        "1500131",
+        "1500347",
+        "1501253",
+        "1501576",
+        "1501758",
+        "1501782",
+        "1502152",
+        "1502707",
+        "1502764",
+        "1502772",
+        "1502939",
+        "1502954",
+        "1503044",
+        "1503093",
+        "1503705",
+        "1503804",
+        "1504208",
+        "1504976",
+        "1505064",
+        "1505437",
+        "1505494",
+        "1505502",
+        "1505536",
+        "1505551",
+        "1505635",
+        "1506138",
+        "1506161",
+        "1506187",
+        "1506583",
+        "1506708",
+        "1507151",
+        "1507300",
+        "1507458",
+        "1507508",
+        "1507755",
+        "1508084",
+        "1508100",
+        "1508126",
+        "1508407"
+      ]
+    },
+    {
+      "id": "sudoeste_paraense",
+      "nome": "Sudoeste Paraense",
+      "tipo": "mesorregiao_ibge",
+      "criterio": "Mesorregião oficial do IBGE: Sudoeste Paraense.",
+      "municipios_ibge": [
+        "1500602",
+        "1500859",
+        "1501006",
+        "1501725",
+        "1503606",
+        "1503754",
+        "1504455",
+        "1505031",
+        "1505486",
+        "1506195",
+        "1507805",
+        "1508050",
+        "1508159",
+        "1508357"
+      ]
+    },
+    {
+      "id": "transamazonica",
+      "nome": "Transamazônica",
+      "tipo": "regiao_projeto",
+      "criterio": "Eixo da rodovia BR-230 no Sudoeste Paraense citado na documentação do projeto.",
+      "municipios_ibge": [
+        "1500602",
+        "1500859",
+        "1501725",
+        "1504455",
+        "1505486",
+        "1505650",
+        "1508159",
+        "1508357"
+      ]
+    },
+    {
+      "id": "tapajos",
+      "nome": "Região do Tapajós",
+      "tipo": "regiao_projeto",
+      "criterio": "Municípios da calha do rio Tapajós e eixo BR-163 no Oeste/Sudoeste do Pará.",
+      "municipios_ibge": [
+        "1501006",
+        "1501451",
+        "1503606",
+        "1503754",
+        "1504752",
+        "1505031",
+        "1506195",
+        "1506807"
+      ]
+    },
+    {
+      "id": "baixo_tocantins",
+      "nome": "Baixo Tocantins",
+      "tipo": "regiao_integracao_pa",
+      "criterio": "Região de Integração do Tocantins (Governo do Estado do Pará / FAPESPA).",
+      "municipios_ibge": [
+        "1500107",
+        "1500206",
+        "1501204",
+        "1501303",
+        "1502103",
+        "1503309",
+        "1504000",
+        "1504604",
+        "1504703"
+      ]
+    }
+  ],
+  "municipios": {
+    "1500107": {
+      "cod_ibge": "1500107",
+      "nome": "Abaetetuba",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1500131": {
+      "cod_ibge": "1500131",
+      "nome": "Abel Figueiredo",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1500206": {
+      "cod_ibge": "1500206",
+      "nome": "Acará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Tomé-Açu"
+    },
+    "1500305": {
+      "cod_ibge": "1500305",
+      "nome": "Afuá",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Furos de Breves"
+    },
+    "1500347": {
+      "cod_ibge": "1500347",
+      "nome": "Água Azul do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Parauapebas"
+    },
+    "1500404": {
+      "cod_ibge": "1500404",
+      "nome": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1500503": {
+      "cod_ibge": "1500503",
+      "nome": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Almeirim"
+    },
+    "1500602": {
+      "cod_ibge": "1500602",
+      "nome": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1500701": {
+      "cod_ibge": "1500701",
+      "nome": "Anajás",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Furos de Breves"
+    },
+    "1500800": {
+      "cod_ibge": "1500800",
+      "nome": "Ananindeua",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Belém"
+    },
+    "1500859": {
+      "cod_ibge": "1500859",
+      "nome": "Anapu",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1500909": {
+      "cod_ibge": "1500909",
+      "nome": "Augusto Corrêa",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1500958": {
+      "cod_ibge": "1500958",
+      "nome": "Aurora do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1501006": {
+      "cod_ibge": "1501006",
+      "nome": "Aveiro",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Itaituba"
+    },
+    "1501105": {
+      "cod_ibge": "1501105",
+      "nome": "Bagre",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Portel"
+    },
+    "1501204": {
+      "cod_ibge": "1501204",
+      "nome": "Baião",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1501253": {
+      "cod_ibge": "1501253",
+      "nome": "Bannach",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "São Félix do Xingu"
+    },
+    "1501303": {
+      "cod_ibge": "1501303",
+      "nome": "Barcarena",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Belém"
+    },
+    "1501402": {
+      "cod_ibge": "1501402",
+      "nome": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Belém"
+    },
+    "1501451": {
+      "cod_ibge": "1501451",
+      "nome": "Belterra",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1501501": {
+      "cod_ibge": "1501501",
+      "nome": "Benevides",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Belém"
+    },
+    "1501576": {
+      "cod_ibge": "1501576",
+      "nome": "Bom Jesus do Tocantins",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1501600": {
+      "cod_ibge": "1501600",
+      "nome": "Bonito",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1501709": {
+      "cod_ibge": "1501709",
+      "nome": "Bragança",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1501725": {
+      "cod_ibge": "1501725",
+      "nome": "Brasil Novo",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1501758": {
+      "cod_ibge": "1501758",
+      "nome": "Brejo Grande do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Marabá"
+    },
+    "1501782": {
+      "cod_ibge": "1501782",
+      "nome": "Breu Branco",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Tucuruí"
+    },
+    "1501808": {
+      "cod_ibge": "1501808",
+      "nome": "Breves",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Furos de Breves"
+    },
+    "1501907": {
+      "cod_ibge": "1501907",
+      "nome": "Bujaru",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Castanhal"
+    },
+    "1501956": {
+      "cod_ibge": "1501956",
+      "nome": "Cachoeira do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1502004": {
+      "cod_ibge": "1502004",
+      "nome": "Cachoeira do Arari",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1502103": {
+      "cod_ibge": "1502103",
+      "nome": "Cametá",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1502152": {
+      "cod_ibge": "1502152",
+      "nome": "Canaã dos Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Parauapebas"
+    },
+    "1502202": {
+      "cod_ibge": "1502202",
+      "nome": "Capanema",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1502301": {
+      "cod_ibge": "1502301",
+      "nome": "Capitão Poço",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1502400": {
+      "cod_ibge": "1502400",
+      "nome": "Castanhal",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Castanhal"
+    },
+    "1502509": {
+      "cod_ibge": "1502509",
+      "nome": "Chaves",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1502608": {
+      "cod_ibge": "1502608",
+      "nome": "Colares",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1502707": {
+      "cod_ibge": "1502707",
+      "nome": "Conceição do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Conceição do Araguaia"
+    },
+    "1502756": {
+      "cod_ibge": "1502756",
+      "nome": "Concórdia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Tomé-Açu"
+    },
+    "1502764": {
+      "cod_ibge": "1502764",
+      "nome": "Cumaru do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "São Félix do Xingu"
+    },
+    "1502772": {
+      "cod_ibge": "1502772",
+      "nome": "Curionópolis",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Parauapebas"
+    },
+    "1502806": {
+      "cod_ibge": "1502806",
+      "nome": "Curralinho",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Furos de Breves"
+    },
+    "1502855": {
+      "cod_ibge": "1502855",
+      "nome": "Curuá",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1502905": {
+      "cod_ibge": "1502905",
+      "nome": "Curuçá",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1502939": {
+      "cod_ibge": "1502939",
+      "nome": "Dom Eliseu",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1502954": {
+      "cod_ibge": "1502954",
+      "nome": "Eldorado do Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Parauapebas"
+    },
+    "1503002": {
+      "cod_ibge": "1503002",
+      "nome": "Faro",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Óbidos"
+    },
+    "1503044": {
+      "cod_ibge": "1503044",
+      "nome": "Floresta do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Conceição do Araguaia"
+    },
+    "1503077": {
+      "cod_ibge": "1503077",
+      "nome": "Garrafão do Norte",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1503093": {
+      "cod_ibge": "1503093",
+      "nome": "Goianésia do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1503101": {
+      "cod_ibge": "1503101",
+      "nome": "Gurupá",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Portel"
+    },
+    "1503200": {
+      "cod_ibge": "1503200",
+      "nome": "Igarapé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1503309": {
+      "cod_ibge": "1503309",
+      "nome": "Igarapé-Miri",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1503408": {
+      "cod_ibge": "1503408",
+      "nome": "Inhangapi",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Castanhal"
+    },
+    "1503457": {
+      "cod_ibge": "1503457",
+      "nome": "Ipixuna do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1503507": {
+      "cod_ibge": "1503507",
+      "nome": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1503606": {
+      "cod_ibge": "1503606",
+      "nome": "Itaituba",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Itaituba"
+    },
+    "1503705": {
+      "cod_ibge": "1503705",
+      "nome": "Itupiranga",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Tucuruí"
+    },
+    "1503754": {
+      "cod_ibge": "1503754",
+      "nome": "Jacareacanga",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Itaituba"
+    },
+    "1503804": {
+      "cod_ibge": "1503804",
+      "nome": "Jacundá",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Tucuruí"
+    },
+    "1503903": {
+      "cod_ibge": "1503903",
+      "nome": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Óbidos"
+    },
+    "1504000": {
+      "cod_ibge": "1504000",
+      "nome": "Limoeiro do Ajuru",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1504059": {
+      "cod_ibge": "1504059",
+      "nome": "Mãe do Rio",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1504109": {
+      "cod_ibge": "1504109",
+      "nome": "Magalhães Barata",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1504208": {
+      "cod_ibge": "1504208",
+      "nome": "Marabá",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Marabá"
+    },
+    "1504307": {
+      "cod_ibge": "1504307",
+      "nome": "Maracanã",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1504406": {
+      "cod_ibge": "1504406",
+      "nome": "Marapanim",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1504422": {
+      "cod_ibge": "1504422",
+      "nome": "Marituba",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Belém"
+    },
+    "1504455": {
+      "cod_ibge": "1504455",
+      "nome": "Medicilândia",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1504505": {
+      "cod_ibge": "1504505",
+      "nome": "Melgaço",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Portel"
+    },
+    "1504604": {
+      "cod_ibge": "1504604",
+      "nome": "Mocajuba",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1504703": {
+      "cod_ibge": "1504703",
+      "nome": "Moju",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Tomé-Açu"
+    },
+    "1504752": {
+      "cod_ibge": "1504752",
+      "nome": "Mojuí dos Campos",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1504802": {
+      "cod_ibge": "1504802",
+      "nome": "Monte Alegre",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1504901": {
+      "cod_ibge": "1504901",
+      "nome": "Muaná",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1504950": {
+      "cod_ibge": "1504950",
+      "nome": "Nova Esperança do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1504976": {
+      "cod_ibge": "1504976",
+      "nome": "Nova Ipixuna",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Tucuruí"
+    },
+    "1505007": {
+      "cod_ibge": "1505007",
+      "nome": "Nova Timboteua",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1505031": {
+      "cod_ibge": "1505031",
+      "nome": "Novo Progresso",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Itaituba"
+    },
+    "1505064": {
+      "cod_ibge": "1505064",
+      "nome": "Novo Repartimento",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Tucuruí"
+    },
+    "1505106": {
+      "cod_ibge": "1505106",
+      "nome": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Óbidos"
+    },
+    "1505205": {
+      "cod_ibge": "1505205",
+      "nome": "Oeiras do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Cametá"
+    },
+    "1505304": {
+      "cod_ibge": "1505304",
+      "nome": "Oriximiná",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Óbidos"
+    },
+    "1505403": {
+      "cod_ibge": "1505403",
+      "nome": "Ourém",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1505437": {
+      "cod_ibge": "1505437",
+      "nome": "Ourilândia do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "São Félix do Xingu"
+    },
+    "1505486": {
+      "cod_ibge": "1505486",
+      "nome": "Pacajá",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1505494": {
+      "cod_ibge": "1505494",
+      "nome": "Palestina do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Marabá"
+    },
+    "1505502": {
+      "cod_ibge": "1505502",
+      "nome": "Paragominas",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1505536": {
+      "cod_ibge": "1505536",
+      "nome": "Parauapebas",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Parauapebas"
+    },
+    "1505551": {
+      "cod_ibge": "1505551",
+      "nome": "Pau D'Arco",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    },
+    "1505601": {
+      "cod_ibge": "1505601",
+      "nome": "Peixe-Boi",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1505635": {
+      "cod_ibge": "1505635",
+      "nome": "Piçarra",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    },
+    "1505650": {
+      "cod_ibge": "1505650",
+      "nome": "Placas",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1505700": {
+      "cod_ibge": "1505700",
+      "nome": "Ponta de Pedras",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1505809": {
+      "cod_ibge": "1505809",
+      "nome": "Portel",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Portel"
+    },
+    "1505908": {
+      "cod_ibge": "1505908",
+      "nome": "Porto de Moz",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Almeirim"
+    },
+    "1506005": {
+      "cod_ibge": "1506005",
+      "nome": "Prainha",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1506104": {
+      "cod_ibge": "1506104",
+      "nome": "Primavera",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1506112": {
+      "cod_ibge": "1506112",
+      "nome": "Quatipuru",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1506138": {
+      "cod_ibge": "1506138",
+      "nome": "Redenção",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    },
+    "1506161": {
+      "cod_ibge": "1506161",
+      "nome": "Rio Maria",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    },
+    "1506187": {
+      "cod_ibge": "1506187",
+      "nome": "Rondon do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1506195": {
+      "cod_ibge": "1506195",
+      "nome": "Rurópolis",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Itaituba"
+    },
+    "1506203": {
+      "cod_ibge": "1506203",
+      "nome": "Salinópolis",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1506302": {
+      "cod_ibge": "1506302",
+      "nome": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1506351": {
+      "cod_ibge": "1506351",
+      "nome": "Santa Bárbara do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Belém"
+    },
+    "1506401": {
+      "cod_ibge": "1506401",
+      "nome": "Santa Cruz do Arari",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1506500": {
+      "cod_ibge": "1506500",
+      "nome": "Santa Izabel do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Castanhal"
+    },
+    "1506559": {
+      "cod_ibge": "1506559",
+      "nome": "Santa Luzia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1506583": {
+      "cod_ibge": "1506583",
+      "nome": "Santa Maria das Barreiras",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Conceição do Araguaia"
+    },
+    "1506609": {
+      "cod_ibge": "1506609",
+      "nome": "Santa Maria do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1506708": {
+      "cod_ibge": "1506708",
+      "nome": "Santana do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Conceição do Araguaia"
+    },
+    "1506807": {
+      "cod_ibge": "1506807",
+      "nome": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Santarém"
+    },
+    "1506906": {
+      "cod_ibge": "1506906",
+      "nome": "Santarém Novo",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1507003": {
+      "cod_ibge": "1507003",
+      "nome": "Santo Antônio do Tauá",
+      "mesorregiao": "Metropolitana de Belém",
+      "microrregiao": "Castanhal"
+    },
+    "1507102": {
+      "cod_ibge": "1507102",
+      "nome": "São Caetano de Odivelas",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1507151": {
+      "cod_ibge": "1507151",
+      "nome": "São Domingos do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Marabá"
+    },
+    "1507201": {
+      "cod_ibge": "1507201",
+      "nome": "São Domingos do Capim",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1507300": {
+      "cod_ibge": "1507300",
+      "nome": "São Félix do Xingu",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "São Félix do Xingu"
+    },
+    "1507409": {
+      "cod_ibge": "1507409",
+      "nome": "São Francisco do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1507458": {
+      "cod_ibge": "1507458",
+      "nome": "São Geraldo do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    },
+    "1507466": {
+      "cod_ibge": "1507466",
+      "nome": "São João da Ponta",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1507474": {
+      "cod_ibge": "1507474",
+      "nome": "São João de Pirabas",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1507508": {
+      "cod_ibge": "1507508",
+      "nome": "São João do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Marabá"
+    },
+    "1507607": {
+      "cod_ibge": "1507607",
+      "nome": "São Miguel do Guamá",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1507706": {
+      "cod_ibge": "1507706",
+      "nome": "São Sebastião da Boa Vista",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Furos de Breves"
+    },
+    "1507755": {
+      "cod_ibge": "1507755",
+      "nome": "Sapucaia",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    },
+    "1507805": {
+      "cod_ibge": "1507805",
+      "nome": "Senador José Porfírio",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1507904": {
+      "cod_ibge": "1507904",
+      "nome": "Soure",
+      "mesorregiao": "Marajó",
+      "microrregiao": "Arari"
+    },
+    "1507953": {
+      "cod_ibge": "1507953",
+      "nome": "Tailândia",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Tomé-Açu"
+    },
+    "1507961": {
+      "cod_ibge": "1507961",
+      "nome": "Terra Alta",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1507979": {
+      "cod_ibge": "1507979",
+      "nome": "Terra Santa",
+      "mesorregiao": "Baixo Amazonas",
+      "microrregiao": "Óbidos"
+    },
+    "1508001": {
+      "cod_ibge": "1508001",
+      "nome": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Tomé-Açu"
+    },
+    "1508035": {
+      "cod_ibge": "1508035",
+      "nome": "Tracuateua",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Bragantina"
+    },
+    "1508050": {
+      "cod_ibge": "1508050",
+      "nome": "Trairão",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Itaituba"
+    },
+    "1508084": {
+      "cod_ibge": "1508084",
+      "nome": "Tucumã",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "São Félix do Xingu"
+    },
+    "1508100": {
+      "cod_ibge": "1508100",
+      "nome": "Tucuruí",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Tucuruí"
+    },
+    "1508126": {
+      "cod_ibge": "1508126",
+      "nome": "Ulianópolis",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Paragominas"
+    },
+    "1508159": {
+      "cod_ibge": "1508159",
+      "nome": "Uruará",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1508209": {
+      "cod_ibge": "1508209",
+      "nome": "Vigia",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Salgado"
+    },
+    "1508308": {
+      "cod_ibge": "1508308",
+      "nome": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "microrregiao": "Guamá"
+    },
+    "1508357": {
+      "cod_ibge": "1508357",
+      "nome": "Vitória do Xingu",
+      "mesorregiao": "Sudoeste Paraense",
+      "microrregiao": "Altamira"
+    },
+    "1508407": {
+      "cod_ibge": "1508407",
+      "nome": "Xinguara",
+      "mesorregiao": "Sudeste Paraense",
+      "microrregiao": "Redenção"
+    }
+  }
+}

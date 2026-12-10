@@ -1310,327 +1310,180 @@ a:hover { color: var(--floresta); }
 }
 
 /* ==========================================================================
-   Base verificada de Bioeconomia (empreendimentos e situação documental)
+   Plataforma de 3 Mapas Integrados (Bioeconomia, Queimadas, Prioridade)
    ========================================================================== */
-.bio-base {
-  margin-top: 2.5rem;
-  padding: 1.75rem;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
-  border-radius: 1rem;
-}
-
-.bio-base-topo {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-}
-
-.bio-base-topo h3 {
-  margin: 0.25rem 0 0;
-  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
-}
-
-.bio-abas {
+.mapas-abas {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.bio-abas button {
+.mapas-abas button,
+.rank-toggle button {
   font: inherit;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 600;
-  padding: 0.5rem 0.9rem;
+  padding: 0.55rem 1rem;
   border-radius: 999px;
-  border: 1px solid var(--line, rgba(18, 61, 43, 0.2));
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.22));
   background: #fff;
   color: inherit;
   cursor: pointer;
 }
 
-.bio-abas button.ativo {
+.mapas-abas button.ativo,
+.rank-toggle button.ativo {
   background: #123D2B;
   color: #fff;
   border-color: #123D2B;
 }
 
-.bio-resumo {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 0.75rem;
-  margin-bottom: 1.25rem;
-}
-
-.bio-stat {
-  background: #fff;
-  border: 1px solid var(--line, rgba(18, 61, 43, 0.12));
-  border-radius: 0.75rem;
-  padding: 0.85rem 1rem;
-}
-
-.bio-stat strong {
-  display: block;
-  font-size: 1.5rem;
-  line-height: 1.1;
-  color: #123D2B;
-}
-
-.bio-stat span {
-  font-size: 0.85rem;
-  opacity: 0.8;
-}
-
-.bio-filtros {
+.filtros-globais {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
+  border-radius: 0.75rem;
 }
 
-.bio-filtros label {
+.filtros-globais label {
   display: grid;
-  gap: 0.25rem;
-  font-size: 0.82rem;
+  gap: 0.2rem;
+  font-size: 0.8rem;
   font-weight: 600;
 }
 
-.bio-filtros select {
+.filtros-globais select {
   font: inherit;
   font-weight: 400;
   padding: 0.45rem 0.7rem;
-  border-radius: 0.5rem;
-  border: 1px solid var(--line, rgba(18, 61, 43, 0.2));
+  border-radius: 0.45rem;
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.22));
   background: #fff;
   min-width: 14rem;
 }
 
-.bio-lista {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-  gap: 1rem;
-}
-
-.bio-item {
-  background: #fff;
-  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
-  border-radius: 0.85rem;
-  padding: 1rem 1.1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
-.bio-item-topo {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 0.6rem;
-}
-
-.bio-item h4 {
-  margin: 0;
-  font-size: 1.05rem;
-}
-
-.bio-local {
-  margin: 0.2rem 0 0;
-  font-size: 0.84rem;
-  opacity: 0.75;
-}
-
-.bio-badge {
-  font-size: 0.74rem;
-  font-weight: 700;
-  padding: 0.2rem 0.55rem;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-.bio-badge-ok { background: #e3f2e8; color: #123D2B; }
-.bio-badge-info { background: #e6eff8; color: #1d4e89; }
-.bio-badge-neutro { background: #f1eee7; color: #5b584f; }
-
-.bio-prod,
-.bio-reg,
-.bio-ressalva {
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.45;
-}
-
-.bio-ressalva { opacity: 0.82; }
-
-.bio-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  margin-top: 0.2rem;
-}
-
-.bio-tag {
-  font-size: 0.76rem;
-  padding: 0.15rem 0.5rem;
-  border-radius: 0.35rem;
-  background: #f4f6f2;
-  border: 1px solid rgba(18, 61, 43, 0.12);
-}
-
-.bio-tag-enq { background: #fbf6e8; }
-
-.bio-item-rodape {
-  margin-top: auto;
-  padding-top: 0.5rem;
-  border-top: 1px solid rgba(18, 61, 43, 0.08);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.8rem;
-  opacity: 0.8;
-}
-
-.bio-fonte-link {
-  color: #123D2B;
-  font-weight: 600;
-  text-decoration: underline;
-}
-
-.bio-aviso-base {
-  margin: 1.15rem 0 0;
-  font-size: 0.84rem;
-  opacity: 0.78;
-  border-left: 3px solid #57945B;
-  padding-left: 0.75rem;
-}
-
-.bio-vazio {
-  margin: 0;
-  opacity: 0.75;
-}
-
-.bio-mapa-bloco {
-  margin-bottom: 1.25rem;
-}
-
-.bio-mapa-cabeca {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  margin-bottom: 0.6rem;
-}
-
-.bio-mapa-cabeca h4 {
-  margin: 0;
-  font-size: 1rem;
-}
-
-.bio-legenda {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.9rem;
-  font-size: 0.82rem;
-}
-
-.bio-legenda span {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-}
-
-.bio-legenda .dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  display: inline-block;
-}
-
-.dot-ok { background: #1f7a4c; }
-.dot-info { background: #2563eb; }
-.dot-neutro { background: #6b7280; }
-.dot-ver { background: #d08a2e; }
-.dot-apoio { background: #6a4c9c; }
-.dot-sobre { background: #b91c1c; }
-.dot-foco { background: #d97706; }
-
-.mapa-extra {
+.mapa-canvas {
   width: 100%;
-  height: 380px;
-  border-radius: 0.85rem;
-  border: 1px solid var(--line, rgba(18, 61, 43, 0.16));
-  overflow: hidden;
+  min-height: 540px;
+  height: 62vh;
   z-index: 1;
 }
 
-.mapa-cruz { height: 460px; }
-
-.cruzamento {
-  background: #f5f2ea;
+.resumo-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+  font-size: 0.88rem;
+  margin-left: auto;
 }
 
-.cruz-grid {
-  display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  gap: 1.25rem;
-  align-items: start;
+.resumo-inline strong {
+  color: #123D2B;
 }
 
-.cruz-painel {
-  background: #fff;
+.rank-toggle {
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-end;
+}
+
+.painel-lateral {
+  background: rgba(255, 255, 255, 0.9);
   border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
   border-radius: 0.85rem;
-  padding: 1.25rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 74vh;
 }
 
-.cruz-painel h3 { margin: 0 0 0.85rem; }
-.cruz-painel h4 { margin: 1rem 0 0.45rem; font-size: 0.95rem; }
-
-.cruz-kpis {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.6rem;
-  margin-bottom: 0.9rem;
-}
-
-.cruz-kpis div {
-  background: #f8f6f0;
-  border-radius: 0.6rem;
-  padding: 0.65rem 0.75rem;
-}
-
-.cruz-kpis strong {
-  display: block;
-  font-size: 1.35rem;
-  color: #b91c1c;
-}
-
-.cruz-kpis span {
-  font-size: 0.78rem;
-  opacity: 0.8;
-}
-
-.cruz-texto {
+.lista-lateral {
+  list-style: none;
   margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.5;
-}
-
-.cruz-lista {
-  margin: 0;
-  padding-left: 1.1rem;
-  font-size: 0.88rem;
-  line-height: 1.5;
+  padding: 0;
+  overflow: auto;
+  max-height: 26vh;
   display: grid;
   gap: 0.35rem;
 }
 
-@media (max-width: 900px) {
-  .cruz-grid { grid-template-columns: 1fr; }
-  .cruz-kpis { grid-template-columns: 1fr; }
+.lista-lateral button {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  font-size: 0.88rem;
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
+  background: #fff;
+  border-radius: 0.45rem;
+  padding: 0.5rem 0.65rem;
+  cursor: pointer;
 }
 
+.lista-lateral button:hover,
+.lista-lateral button.ativo {
+  border-color: #123D2B;
+  background: #f4faf6;
+}
+
+.ficha-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ficha-topo h4 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.ficha-ibge {
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.prio-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 0.45rem;
+}
+
+.prio-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #fff;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.serie-linha {
+  font-size: 0.82rem;
+  opacity: 0.82;
+}
+
+.ficha-fontes {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line, rgba(18, 61, 43, 0.12));
+  font-size: 0.82rem;
+}
+
+.ficha-fontes ul {
+  margin: 0.3rem 0 0.5rem;
+  padding-left: 1.1rem;
+}
+
+.ficha-fontes a {
+  color: #123D2B;
+  text-decoration: underline;
+  word-break: break-all;
+}
 
