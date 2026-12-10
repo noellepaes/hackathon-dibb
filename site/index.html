@@ -28,6 +28,7 @@
           crossorigin=""></script>
   <script defer src="js/secoes.js"></script>
   <script defer src="js/app.js"></script>
+  <script defer src="js/bioeconomia.js"></script>
 </head>
 
 <body>
@@ -310,9 +311,49 @@
           </li>
         </ul>
         <p class="bio-nota">
-          Não mostramos dados de produção porque eles ainda não foram validados pela equipe. Quando aparece,
-          a contagem de alertas vem do campo “atividade exposta” do arquivo de dados.
+          Os dados abaixo trazem empreendimentos mapeados da cadeia da mandioca no Pará, organizados por
+          situação documental e certificações (sem classificar ausência de registro como ilegalidade).
         </p>
+
+        <div class="bio-base" id="bio-base">
+          <div class="bio-base-topo">
+            <div>
+              <p class="kicker">Base verificada · Cadeia da mandioca</p>
+              <h3>Empreendimentos, certificações e situação documental</h3>
+            </div>
+            <div class="bio-abas" role="tablist" aria-label="Camadas da bioeconomia">
+              <button type="button" role="tab" aria-selected="true" class="ativo" data-bio-aba="empreendimentos">Empreendimentos</button>
+              <button type="button" role="tab" aria-selected="false" data-bio-aba="em_verificacao">Em verificação</button>
+              <button type="button" role="tab" aria-selected="false" data-bio-aba="apoio_governanca">Apoio e governança</button>
+            </div>
+          </div>
+
+          <div class="bio-resumo" id="bio-resumo" aria-live="polite"></div>
+
+          <div class="bio-filtros" id="bio-filtros-emp">
+            <label>
+              Situação documental
+              <select id="bio-filtro-situacao">
+                <option value="todos">Todas</option>
+                <option value="registro_confirmado">Certificação ou registro setorial confirmado</option>
+                <option value="certificacao_privada">Certificação socioambiental (Empresa B)</option>
+                <option value="sem_registro_localizado">CNPJ ativo (registro setorial não localizado)</option>
+              </select>
+            </label>
+            <label>
+              Enquadramento bioeconômico
+              <select id="bio-filtro-enquadramento">
+                <option value="todos">Todos</option>
+                <option value="forte">Forte</option>
+                <option value="com ressalva">Com ressalva</option>
+                <option value="fraco">Fraco</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="bio-lista" id="bio-lista" aria-live="polite"></div>
+          <p class="bio-aviso-base" id="bio-aviso-base"></p>
+        </div>
       </div>
     </section>
 

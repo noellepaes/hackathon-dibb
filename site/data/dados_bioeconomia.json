@@ -1,0 +1,951 @@
+{
+  "meta": {
+    "projeto": "Floresta Viva AI",
+    "modulo": "bioeconomia_mandioca",
+    "gerado_em": "2026-12-10T00:22:09.825232+00:00",
+    "arquivo_origem": "data/fontes/Bioeconomias_no_para(mandioca)_legalizacao.xlsx",
+    "data_verificacao_base": "2026-12-08",
+    "conferencia_adicional_web": {
+      "data": "2026-12-09",
+      "confirmados": [
+        "Manioca: Empresa B certificada desde ago/2022 (B Impact Score 83,4 — bcorporation.net).",
+        "COOMAC: Requerente da IG INPI Bragança (BR402019000001-1, concedida em 18/05/2021).",
+        "Associação Indígena Juruna Tubyá: Selo Artesanal ADEPARÁ concedido em 06/11/2025 (Agência Pará)."
+      ]
+    },
+    "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (IBGE), não o endereço exato do empreendimento.",
+    "disclaimer": "Ausência de registro setorial nas fontes públicas consultadas não indica irregularidade ou ilegalidade. Esta base apresenta situação documental e certificações localizadas.",
+    "totais": {
+      "empreendimentos": 11,
+      "com_registro_confirmado": 7,
+      "com_certificacao_socioambiental": 1,
+      "sem_registro_localizado": 3,
+      "em_verificacao": 13,
+      "apoio_governanca": 3
+    }
+  },
+  "empreendimentos": [
+    {
+      "id": "MAND-PA-001",
+      "nome": "COOMAC",
+      "razao_social": "COOPERATIVA MISTA DOS AGRICULTORES FAMILIARES E EXTRATIVISTAS DOS CAETES - COOMAC",
+      "cnpj": "12.330.741/0001-10",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha d'água IG Bragança; óleos vegetais (CNAE principal)",
+      "selo_ou_validacao": "IG INPI - Indicação de Procedência Bragança (BR402019000001-1, 18/05/2021): requerente",
+      "registros_confirmados": "IG INPI: Indicação de Procedência 'Bragança' (farinha de mandioca), registro BR402019000001-1, concedida em 18/05/2021; COOMAC é a requerente",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "IG INPI"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "Requerente da IG Farinha de Bragança (INPI).",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "fonte_escala": null,
+      "municipio": "Bragança",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Rod. Bragança-Viseu BR-308, km 12, nº 131, Comunidade do Cearazinho, Zona Rural, Bragança/PA, CEP 68600-000",
+      "latitude": -1.06126,
+      "longitude": -46.7826,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (Receita, situação desde 16/07/2010). Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. A sede real fica no km 12 da BR-308 (Cearazinho), a cerca de 12 km da cidade.",
+      "fontes_url": [
+        "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/Bragana.pdf",
+        "https://minhareceita.org/12330741000110",
+        "https://bancodeleis.alepa.pa.gov.br/arquivos/lei9948_2023_27774.pdf"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-002",
+      "nome": "Coopaviseu",
+      "razao_social": "COOPERATIVA AMAZONIA AGROINDUSTRIAL VISEU PARA",
+      "cnpj": "19.667.425/0001-87",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Fécula/amido; farinha de mandioca (área da IG Bragança)",
+      "selo_ou_validacao": "Organização de produtores citada no processo da IG Farinha de Bragança (Sebrae/DOL)",
+      "registros_confirmados": null,
+      "situacao_documental_codigo": "sem_registro_localizado",
+      "situacao_documental": "CNPJ ativo; registro setorial não localizado em fontes públicas",
+      "selos": [],
+      "enquadramento_bioeconomico": "fraco",
+      "ressalva_enquadramento": "Citada no processo da IG, mas a atividade principal é fécula industrial e o uso do selo não está confirmado.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "fonte_escala": null,
+      "municipio": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Rua Nova, 152, Centro, Viseu/PA, CEP 68620-000",
+      "latitude": -1.19124,
+      "longitude": -46.1399,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (situação desde 18/04/2022). Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. Endereço urbano (Centro), então o erro deve ser pequeno. Uso efetivo do selo IG pela cooperativa não confirmado.",
+      "fontes_url": [
+        "https://minhareceita.org/19667425000187",
+        "https://cnpja.com/office/19667425000187",
+        "https://agenciasebrae.com.br/?p=3470",
+        "https://dol.com.br/noticias/para/653727/farinha-de-braganca-agora-e-iguaria-brasileira-unica"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-003",
+      "nome": "COAFRA",
+      "razao_social": "COOPERATIVA AGROINDUSTRIAL FRUTOS DA AMAZONIA - COAFRA",
+      "cnpj": "43.003.212/0001-35",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca; goma de tapioca; macaxeira a vácuo",
+      "selo_ou_validacao": "Sistema OCB/PA; registro ADEPARÁ dos produtos",
+      "registros_confirmados": "ADEPARÁ: Selo Artesanal, certificado de registro nº 117 da cooperativa (jan/2024; nº 118 e 120 para produtores associados); registro também de goma de tapioca e macaxeira a vácuo",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "Registro/Selo ADEPARÁ",
+        "Sistema OCB/PA"
+      ],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "Filiada à OCB/PA, mas a atividade principal registrada na Receita é comércio de insumos, não beneficiamento.",
+      "num_cooperados": 360,
+      "num_colaboradores": null,
+      "fonte_escala": "360 cooperados; eram 283 em jan/2024 (Agência Pará) (MundoCoop/OCB-PA, 27/02/2026): https://mundocoop.com.br/?p=223924",
+      "municipio": "Castanhal",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Rua Maria Ana, S/N, Agrovila Nazaré, Castanhal/PA, CEP 68746-899",
+      "latitude": -1.29797,
+      "longitude": -47.9167,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (desde 05/08/2021). Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. A sede fica na Agrovila Nazaré, zona rural de Castanhal. A CNAE principal da Receita é comércio de insumos, apesar da atuação com mandioca.",
+      "fontes_url": [
+        "https://minhareceita.org/43003212000135",
+        "https://portalamazonia.com/economia/farinha-cooperativa-para/",
+        "https://mundocoop.com.br/agronegocio/cooperativa-coafra-consolida-crescimento-e-gera-renda-para-a-agricultores-paraenses/"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-004",
+      "nome": "Manioca",
+      "razao_social": "MANIOCA COMERCIO DE ALIMENTOS DA AMAZONIA LTDA",
+      "cnpj": "10.904.618/0001-30",
+      "categoria": "Agroindústria/Foodtech",
+      "cadeia": "mandioca",
+      "produtos": "Tucupi; farinhas; farofas; molhos; programa Raízes de compra de agricultores",
+      "selo_ou_validacao": "Empresa B certificada (B Lab / Sistema B)",
+      "registros_confirmados": null,
+      "situacao_documental_codigo": "certificacao_privada",
+      "situacao_documental": "Certificação socioambiental (registro sanitário não localizado)",
+      "selos": [
+        "Empresa B (B Corp)"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "Inovação/beneficiamento de produtos da sociobiodiversidade (tucupi, farinhas) e certificação Empresa B.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "fonte_escala": null,
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Rua João Balbi, 254, Nazaré, Belém/PA, CEP 66055-280",
+      "latitude": -1.4554,
+      "longitude": -48.4898,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (desde 11/05/2009). Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. Endereço urbano em Belém. A página da B Lab não abriu na conferência; a certificação vem da listagem do diretório B Corp, conferir validade.",
+      "fontes_url": [
+        "https://minhareceita.org/10904618000130",
+        "https://www.bcorporation.net/en-us/find-a-b-corp/company/manioca-com-de-alimentos-da-amazonia-ltda/",
+        "https://diariodopara.com.br/para/produto-chave-da-sociobioeconomia-paraense-mandioca-reune-tradicao-e-inovacao/"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-005",
+      "nome": "D'Irituia",
+      "razao_social": "COOPERATIVA AGROPECUARIA DOS PRODUTORES FAMILIARES IRITUIENSES-D'IRITUIA",
+      "cnpj": "14.837.986/0001-63",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca (inclui farinha diferenciada com UFRA); farinha de tapioca; goma; tucupi; maniva; produtos de SAF",
+      "selo_ou_validacao": "Orgânico MAPA via OCS (22 cooperados com Declaração de Produtor Orgânico); sistemas agroflorestais",
+      "registros_confirmados": "MAPA orgânico (OCS): 22 cooperados com Declaração de Produtor Orgânico; a cooperativa em si não é certificada (nº não divulgado)",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "Orgânico MAPA (OCS)"
+      ],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "O orgânico MAPA (OCS) é dos cooperados, não da cooperativa, e a informação vem de artigo acadêmico.",
+      "num_cooperados": 32,
+      "num_colaboradores": null,
+      "fonte_escala": "32 cooperados ativos (artigo UFSM): https://periodicos.ufsm.br/rgc/article/view/41007",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Travessa José Leonidas de Oliveira, 29, Centro, Irituia/PA, CEP 68655-000",
+      "latitude": -1.76984,
+      "longitude": -47.446,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (desde 16/12/2011). Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. A cooperativa em si não tem certificação orgânica; os cooperados têm DPO por OCS (dado do artigo, conferir no CNPO atual).",
+      "fontes_url": [
+        "https://minhareceita.org/14837986000163",
+        "https://periodicos.ufsm.br/rgc/article/view/41007"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-006",
+      "nome": "Associação Juruna Tubyá",
+      "razao_social": "ASSOCIACAO JURUNA TUBYA",
+      "cnpj": "21.550.336/0001-06",
+      "categoria": "Associação Comunitária / Indígena / Quilombola",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca indígena 'Sasa tiha'",
+      "selo_ou_validacao": "Selo Artesanal ADEPARÁ (primeiro registro de estabelecimento indígena no Pará)",
+      "registros_confirmados": "ADEPARÁ: Selo Artesanal (Lei estadual 7.565/2011) para a farinha 'Sasa tiha', primeiro estabelecimento indígena registrado no PA (nº não divulgado)",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "Registro/Selo ADEPARÁ"
+      ],
+      "enquadramento_bioeconomico": "forte",
+      "ressalva_enquadramento": "Beneficiamento de farinha tradicional indígena, com Selo Artesanal ADEPARÁ.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "fonte_escala": null,
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "endereco": "Rua Juruna 02, S/N, Jardim Independente II, Altamira/PA, CEP 68371-000",
+      "latitude": -3.20407,
+      "longitude": -52.21,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (desde 15/10/2014). Associação indígena (Juruna). Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. A agroindústria fica a 115 km da sede municipal (estrada do Picadinho); a coordenada NÃO representa a casa de farinha.",
+      "fontes_url": [
+        "https://minhareceita.org/21550336000106",
+        "https://agenciapara.com.br/news/72275/assessorias",
+        "https://mapaosc.ipea.gov.br/detalhar/406173/associacao-juruna-tubya"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-010",
+      "nome": "COOPAFASP",
+      "razao_social": "COOPERATIVA DE AGRICULTORES FAMILIARES DA COMUNIDADE SAO PEDRO COOPAFASP",
+      "cnpj": "54.974.818/0001-34",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca (agroindústria mecanizada comunitária)",
+      "selo_ou_validacao": "Registro ADEPARÁ (venda em todo o estado); agroindústria comunitária apoiada pela Prefeitura e Instituto Alcoa",
+      "registros_confirmados": "ADEPARÁ: certificado de registro da agroindústria de farinha, venda liberada em todo o estado (nº não divulgado)",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "Registro/Selo ADEPARÁ"
+      ],
+      "enquadramento_bioeconomico": "fraco",
+      "ressalva_enquadramento": "Só registro sanitário ADEPARÁ; farinha comum, sem selo, certificação ou manejo sustentável comprovado.",
+      "num_cooperados": 14,
+      "num_colaboradores": null,
+      "fonte_escala": "14 cooperados (Para Terra Boa, 21/05/2024)",
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "endereco": "Rodovia Translago PA-257, S/N (fábrica no km 10), Comunidade São Pedro, Zona Rural, Juruti/PA, CEP 68170-000",
+      "latitude": -2.16347,
+      "longitude": -56.0889,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (desde 02/05/2024); CNAE principal fabricação de farinha de mandioca. Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. Ajustar no mapa se tiver o ponto exato. A fábrica fica no km 10 da PA-257, Comunidade São Pedro. O enquadramento bioeconômico é o mais fraco da lista (registro sanitário + agroindústria familiar), sem selo de sustentabilidade.",
+      "fontes_url": [
+        "https://minhareceita.org/54974818000134",
+        "https://www.paraterraboa.com/agricultura/produtores-rurais-criam-primeira-agroindustria-mecanizada-sustentavel-de-farinha-de-juruti/",
+        "https://www.correiodamanha.com.br/nacional/norte/2024/05/134030-comunidade-recebe-agroindustria-no-pa.html"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-011",
+      "nome": "Casa de farinha Produtos Lima",
+      "razao_social": "Produtor rural pessoa física (sem CNPJ localizado)",
+      "cnpj": null,
+      "categoria": "Agroindústria Familiar (Pessoa Física com registro ADEPARÁ)",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca (área da IG Bragança; cultivares BRS Mari, Jurará, Manivão)",
+      "selo_ou_validacao": "Selo/registro ADEPARÁ; dentro da área delimitada da IG Farinha de Bragança",
+      "registros_confirmados": "ADEPARÁ: Certificado de registro nº 0110 da casa de farinha (validade de 1 ano a partir da emissão; conferir renovação)",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "Registro/Selo ADEPARÁ"
+      ],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "Fica na área da IG Farinha de Bragança e tem registro ADEPARÁ, mas o uso do selo da IG não está confirmado.",
+      "num_cooperados": null,
+      "num_colaboradores": 20,
+      "fonte_escala": "20 pessoas trabalhando na casa (Agência Pará)",
+      "municipio": "Tracuateua",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Vila Fátima, zona rural, Tracuateua/PA",
+      "latitude": -1.07653,
+      "longitude": -46.9031,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "Sem CNPJ: incluída pela regra de agroindústria familiar com registro ADEPARÁ, a pedido. Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. A casa fica na Vila Fátima (zona rural). Nome do titular omitido.",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/47363/adepara-entrega-certificado-de-registro-para-casa-de-farinha-em-tracuateua"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-012",
+      "nome": "Casa de farinha do Sítio Três Lagoas",
+      "razao_social": "Produtor rural pessoa física (sem CNPJ localizado)",
+      "cnpj": null,
+      "categoria": "Agroindústria Familiar (Pessoa Física com registro ADEPARÁ)",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca (área da IG Bragança)",
+      "selo_ou_validacao": "Selo Artesanal ADEPARÁ; dentro da área delimitada da IG Farinha de Bragança",
+      "registros_confirmados": "ADEPARÁ: Certificado e Registro Artesanal nº 0079 (Lei estadual 7.565/2011), primeiro do município",
+      "situacao_documental_codigo": "registro_confirmado",
+      "situacao_documental": "Certificação ou registro setorial confirmado",
+      "selos": [
+        "Registro/Selo ADEPARÁ"
+      ],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "Fica na área da IG Farinha de Bragança e tem registro ADEPARÁ, mas o uso do selo da IG não está confirmado.",
+      "num_cooperados": null,
+      "num_colaboradores": 22,
+      "fonte_escala": "22 agricultores familiares trabalhando (Agência Pará)",
+      "municipio": "Augusto Corrêa",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Sítio Três Lagoas, Vila Verde, zona rural, Augusto Corrêa/PA",
+      "latitude": -1.05109,
+      "longitude": -46.6147,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "Sem CNPJ: incluída pela regra de agroindústria familiar com registro ADEPARÁ, a pedido. Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. A casa fica na Vila Verde (zona rural). Nome do titular omitido.",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/39845/adepara-entrega-primeiro-certificado-e-registro-artesanal-para-casa-de-farinha-em-augusto-correa"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-013",
+      "nome": "CEDAB (unidade de beneficiamento Tipitix)",
+      "razao_social": "COOPERATIVA DE EXTRACAO E DESENVOLVIMENTO AGRICOLA DE BARCARENA",
+      "cnpj": "05.737.344/0001-00",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca, tucupi, goma, maniva cozida e outros produtos das marcas Tipitix (unidade compartilhada)",
+      "selo_ou_validacao": "Projeto Tipitix (Instituto Peabiru, Fundo Hydro, Fundação Mitsui): empreendedorismo agroalimentar com saberes tradicionais",
+      "registros_confirmados": null,
+      "situacao_documental_codigo": "sem_registro_localizado",
+      "situacao_documental": "CNPJ ativo; registro setorial não localizado em fontes públicas",
+      "selos": [
+        "Projeto Tipitix"
+      ],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "O vínculo com a bioeconomia vem do projeto Tipitix; a cooperativa só abriga a unidade de beneficiamento.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "fonte_escala": null,
+      "municipio": "Barcarena",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Rodovia Moura Carvalho, km 01, Vila São Sebastião, Barcarena/PA, CEP 68445-000",
+      "latitude": -1.51187,
+      "longitude": -48.6195,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (desde 26/05/2003). A unidade Tipitix (inaugurada em 08/10/2021) funciona na CEDAB e atende cerca de 200 famílias de 20 comunidades; esse número é de beneficiários, não de cooperados. As marcas do catálogo (Mandioqueiras, Raiz da Mata, Guajará etc.) não têm CNPJ localizado. Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço.",
+      "fontes_url": [
+        "https://minhareceita.org/05737344000100",
+        "https://www.oliberal.com/economia/projeto-tipitix-inaugura-unidade-de-beneficiamento-para-agricultura-familiar-em-barcarena-1.446937",
+        "https://peabiru.org.br/wp-content/uploads/2023/08/Catalogo_Tipitix_2023.pdf"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-014",
+      "nome": "AMPRAVAT",
+      "razao_social": "ASSOCIACAO DE MORADORES AGROEXTRATIVISTAS E INDIGENAS DO TAPAJOS",
+      "cnpj": "01.083.639/0001-40",
+      "categoria": "Associação Comunitária / Indígena / Quilombola",
+      "cadeia": "mandioca",
+      "produtos": "Tucupi preto, farinha, beiju, tarubá, carimã, geleias e molhos (unidade de beneficiamento na comunidade São Pedro)",
+      "selo_ou_validacao": "Agroindústria comunitária agroextrativista e indígena na Resex Tapajós-Arapiuns, apoiada pelo Projeto Saúde e Alegria",
+      "registros_confirmados": null,
+      "situacao_documental_codigo": "sem_registro_localizado",
+      "situacao_documental": "CNPJ ativo; registro setorial não localizado em fontes públicas",
+      "selos": [
+        "Agroindústria em Resex"
+      ],
+      "enquadramento_bioeconomico": "com ressalva",
+      "ressalva_enquadramento": "Agroindústria agroextrativista e indígena em Resex, com produtos da sociobiodiversidade (tucupi preto), mas o selo ADEPARÁ era meta em 2022 e não foi confirmado; sem selo ou certificação localizados.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "fonte_escala": null,
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "endereco": "Surucuá, margem esquerda do Rio Tapajós, S/N, Interior, Santarém/PA, CEP 68030-650 (Resex Tapajós-Arapiuns)",
+      "latitude": -2.43849,
+      "longitude": -54.6996,
+      "precisao_coordenada": "sede_municipal",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "observacao": "CNPJ ATIVA (aberto em 07/03/1996; situação ativa desde 21/03/2019). Razão social e endereço da Receita conferidos: é a própria AMPRAVAT, sediada em Surucuá, e não uma associação-mãe da Resex (como a Tapajoara). Associação intercomunitária fundada em 1994, de moradores agroextrativistas e indígenas. Coordenada da SEDE MUNICIPAL (IBGE, via base kelvins/municipios-brasileiros), não do endereço. A sede real fica em Surucuá, na Resex, longe da cidade de Santarém.",
+      "fontes_url": [
+        "https://minhareceita.org/01083639000140",
+        "https://saudeealegria.org.br/unidade-de-beneficiamento-vai-potencializar-producao-do-tucupi-preto-em-sao-pedro-resex-tapajos-arapiuns/",
+        "https://mapaosc.ipea.gov.br/detalhar/405313"
+      ],
+      "data_verificacao": "2026-12-08"
+    }
+  ],
+  "em_verificacao": [
+    {
+      "id": "VER-PA-001",
+      "nome": "AMAZONCOOP",
+      "razao_social": "COOPERATIVA AMAZONIA AGROINDUSTRIAL",
+      "cnpj": "14.359.146/0001-32",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca e derivados (CNAE secundária); hortifrúti",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Selo ou registro bioeconômico. Indícios: DAP jurídica vencida em 2021; notícia no site do Sistema OCB/PA ('AmazonCoop faz entrega de produtos em Castanhal') que não abriu para confirmar a filiação.",
+      "num_cooperados": 310,
+      "num_colaboradores": null,
+      "municipio": "Castanhal",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Alameda Tenente Norberto Magalhães, 2723-B, Saudade I, Castanhal/PA, CEP 68741-430",
+      "latitude": -1.30297,
+      "longitude": -47.9167,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://minhareceita.org/14359146000132",
+        "https://paracooperativo.coop.br/noticias/1017-amazoncoop-faz-entrega-de-produtos-em-castanhal"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-002",
+      "nome": "COAMB",
+      "razao_social": "COOPERATIVA DA AMAZONIA BRASILEIRA - COAMB",
+      "cnpj": "43.349.532/0001-41",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca; cultivo de mandioca (CNAEs)",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Selo ou registro. Está dentro da área da IG Farinha de Bragança, mas não há prova de uso do selo.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Bragança",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Ramal do Simão, S/N, Comunidade Fazendinha, Zona Rural, Bragança/PA, CEP 68600-000",
+      "latitude": -1.06626,
+      "longitude": -46.7826,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://cnpja.com/office/43349532000141"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-003",
+      "nome": "Coopaurora",
+      "razao_social": "COOPERATIVA DE PRODUCAO E COMERCIALIZACAO DA AGRICULTURA FAMILIAR DE AURORA DO PARA",
+      "cnpj": "42.055.412/0001-79",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca; cultivo de mandioca e açaí (CNAEs)",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Selo ou registro bioeconômico: nenhum encontrado na busca.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Aurora do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Vila Colônia Nova, S/N, Zona Rural, Aurora do Pará/PA, CEP 68658-970",
+      "latitude": -2.15398,
+      "longitude": -47.5677,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://cnpja.com/office/42055412000179"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-004",
+      "nome": "COOPERMJAF-163",
+      "razao_social": "COOPERATIVA MISTA DE JOVENS, MULHERES E AGRICULTORES FAMILIARES DO TERRITÓRIO DA BR-163 ESTADO DO PARÁ",
+      "cnpj": "29.493.604/0001-07",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Cultivo de mandioca (CNAE principal); farinha; cacau; açaí",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Selo ou registro bioeconômico: nenhum encontrado.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Aveiro",
+      "mesorregiao": "Sudoeste Paraense",
+      "endereco": "Estrada Comunidade Santa Inez, PA Cristalino II, S/N, Aveiro/PA, CEP 68150-000",
+      "latitude": -3.61341,
+      "longitude": -55.3199,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://cnpja.com/office/29493604000107"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-005",
+      "nome": "Coafi-G",
+      "razao_social": "COOPERATIVA AGRO FAMILIAR INDUSTRIAL GUAMAENSE",
+      "cnpj": "33.255.187/0001-23",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca; fécula (CNAEs)",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Selo ou registro bioeconômico: nenhum encontrado.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "São Miguel do Guamá",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Avenida Palmeiras, S/N, Jardim América, São Miguel do Guamá/PA, CEP 68660-000",
+      "latitude": -1.61807,
+      "longitude": -47.4784,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://cnpja.com/office/33255187000123"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-006",
+      "nome": "COARA Amazônica",
+      "razao_social": "COOPERATIVA DE PRODUCAO AGROPECUARIA E SERVICOS - COARA AMAZONICA",
+      "cnpj": "19.803.243/0001-96",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca e fécula (CNAEs secundárias); atividade principal leite",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Prova de que trabalha com mandioca. Aprovada no edital Amazônia Viva (Conab/Fundo Amazônia, 2026) e no Fundo Casa (práticas agroecológicas em reforma agrária), mas nenhuma fonte cita mandioca.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Marabá",
+      "mesorregiao": "Sudeste Paraense",
+      "endereco": "BR-155, km 32, lote 121, Zona Rural, Marabá/PA, CEP 68513-899",
+      "latitude": -5.38575,
+      "longitude": -49.1327,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://minhareceita.org/19803243000196",
+        "https://www.gov.br/conab/pt-br/atuacao/paa/amazonia-viva/edital-amazonia-viva/resultado-final-de-analise-das-propostas-03-07-26.pdf",
+        "https://casa.org.br/divulgacao-dos-projetos-selecionados-chamada-sistemas-produtivos-resilientes/"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-007",
+      "nome": "AMPRUVI",
+      "razao_social": "ASSOCIACAO DOS MORADORES E PRODUTORES RURAIS DA VILA ISABEL KM 75 E ADJACENCIA NA TRANSAMAZONICA TRECHO ALTAMIRA/MARABA, MUNICIPIO DE ANAPU/PA",
+      "cnpj": "13.234.529/0001-11",
+      "categoria": "Associação Comunitária / Indígena / Quilombola",
+      "cadeia": "mandioca",
+      "produtos": "Casas comunitárias de farinha",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Selo ou registro. Tem projeto aprovado no Fundo Casa ('Casas Comunitárias de Farinha: soberania alimentar para pescadores e ribeirinhos da Volta Grande do Xingu'), que é apoio, não selo.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Anapu",
+      "mesorregiao": "Sudoeste Paraense",
+      "endereco": "Rodovia Transamazônica, km 75, Vila Isabel, Zona Rural, Anapu/PA, CEP 68365-000",
+      "latitude": -3.47485,
+      "longitude": -51.2003,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://minhareceita.org/13234529000111",
+        "https://casa.org.br/divulgacao-dos-projetos-selecionados-chamada-sistemas-produtivos-resilientes/"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-008",
+      "nome": "COOAFAJUR",
+      "razao_social": "Cooperativa da Agricultura Familiar de Juruti",
+      "cnpj": null,
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Hortaliças e derivados de mandioca",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "CNPJ e selo/registro.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "endereco": "Juruti/PA (endereço não localizado)",
+      "latitude": -2.16847,
+      "longitude": -56.0889,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://ibram.org.br/?p=46101"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-009",
+      "nome": "Marcas Tipitix (Mandioqueiras, Raiz da Mata, Guajará, Dona Chica etc.)",
+      "razao_social": "Empreendedores familiares de Barcarena (sem razão social localizada)",
+      "cnpj": null,
+      "categoria": "Agroindústria Familiar (Pessoa Física com registro ADEPARÁ)",
+      "cadeia": "mandioca",
+      "produtos": "Farinha, tucupi, goma, maniva cozida, macaxeira",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "CNPJ ou registro ADEPARÁ de cada marca. Produzem na unidade da CEDAB (MAND-PA-013).",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Barcarena",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Comunidades rurais de Barcarena/PA (ex.: Comunidade do Cupuaçu, marca Mandioqueiras)",
+      "latitude": -1.51687,
+      "longitude": -48.6195,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://peabiru.org.br/wp-content/uploads/2023/08/Catalogo_Tipitix_2023.pdf",
+        "https://www.hydro.com/br/global/imprensa/noticias/2021/eleita-o-alimento-do-seculo-21-pela-onu-mandioca-esta-transformando-a-realidade-de-comunidades-do-para/"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-010",
+      "nome": "Amazon Flavors",
+      "razao_social": "não localizada",
+      "cnpj": null,
+      "categoria": "Agroindústria/Foodtech",
+      "cadeia": "mandioca",
+      "produtos": "Farinha, tucupi, molhos e chutneys (exportação)",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "CNPJ, endereço e selo.",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Belém/PA (endereço não localizado; município não confirmado)",
+      "latitude": -1.4604,
+      "longitude": -48.4898,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://diariodopara.com.br/para/produto-chave-da-sociobioeconomia-paraense-mandioca-reune-tradicao-e-inovacao/"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-011",
+      "nome": "Embrapa Amazônia Oriental",
+      "razao_social": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA - EMBRAPA (unidade Belém)",
+      "cnpj": null,
+      "categoria": "Instituição de Apoio",
+      "cadeia": "mandioca",
+      "produtos": "Pesquisa em mandioca (cultivares BRS), apoio técnico à IG Bragança",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "CNPJ da filial de Belém (só a matriz 00.348.003/0001-10, em Brasília, foi confirmada).",
+      "num_cooperados": null,
+      "num_colaboradores": null,
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Belém/PA (endereço não conferido)",
+      "latitude": -1.4554,
+      "longitude": -48.4948,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_oeste",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://embrapa.br/en/dados-cadastrais"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-012",
+      "nome": "COOFAB (casa de farinha da Comunidade Castanheiro)",
+      "razao_social": "Cooperativa dos Agricultores Familiares de Bujaru",
+      "cnpj": null,
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca; farinha de tapioca",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "CNPJ. Já tem Certificado Artesanal ADEPARÁ nº 0174 (05/12/2025) e entraria na base principal assim que o CNPJ for confirmado. A lista recebida dizia Óbidos; a fonte oficial diz Bujaru.",
+      "num_cooperados": 43,
+      "num_colaboradores": null,
+      "municipio": "Bujaru",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Comunidade Castanheiro, PA-140 km 20 (entre Bujaru e Concórdia do Pará), Bujaru/PA",
+      "latitude": -1.52262,
+      "longitude": -48.0381,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_sul",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://www.agenciapara.com.br/noticia/77078/comunidade-de-castanheiro-tem-moderna-casa-de-farinha-com-apoio-da-adepara"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "VER-PA-013",
+      "nome": "COOPASMIG",
+      "razao_social": "COOPERATIVA DE PRODUCAO DOS AGRICULTORES FAMILIARES DO MUNICIPIO DE SAO MIGUEL DO GUAMA - COOPASMIG",
+      "cnpj": "29.359.372/0001-90",
+      "categoria": "Cooperativa",
+      "cadeia": "mandioca",
+      "produtos": "Farinha de mandioca, goma, farinha de tapioca, farofa",
+      "situacao_documental_codigo": "em_verificacao",
+      "situacao_documental": "Em verificação documental",
+      "o_que_falta": "Certificação orgânica: o projeto estadual de agroindústria coletiva com energia solar (financiamento aprovado em jul/2025) tem a certificação 100% orgânica como META; não há certificado confirmado nem registro ADEPARÁ localizado. Também recebeu empréstimo de impacto da Sitawi.",
+      "num_cooperados": 43,
+      "num_colaboradores": null,
+      "municipio": "São Miguel do Guamá",
+      "mesorregiao": "Nordeste Paraense",
+      "endereco": "Menino Deus, S/N, andar 1, Zona Rural, São Miguel do Guamá/PA, CEP 68660-000",
+      "latitude": -1.61307,
+      "longitude": -47.4834,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m_oeste",
+      "legenda_coordenada": "As coordenadas representam o centroide da sede municipal (com leve deslocamento visual entre camadas).",
+      "fontes_url": [
+        "https://minhareceita.org/29359372000190",
+        "https://agenciapara.com.br/news/68535/government-of-para-advances-in-sustainable-economic-development-with-support-for-family-farming",
+        "https://sitawi.net/en/investimento_impacto/coopasmig/"
+      ],
+      "data_verificacao": "2026-12-08"
+    }
+  ],
+  "apoio_governanca": [
+    {
+      "id": "MAND-PA-007",
+      "nome": "ADEPARÁ",
+      "razao_social": "AGENCIA ESTADUAL DE DEFESA AGROPECUARIA DO ESTADO DO PARA",
+      "cnpj": "05.470.347/0001-11",
+      "categoria": "Instituição de Apoio",
+      "papel": "Registro e Selo Artesanal/Industrial de farinha, tucupi, goma e maniva (Lei estadual 7.565/2011)",
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Travessa Mariz e Barros, 1200, Pedreira, Belém/PA, CEP 66080-008",
+      "latitude": -1.4554,
+      "longitude": -48.4898,
+      "precisao_coordenada": "sede_municipal",
+      "fontes_url": [
+        "https://minhareceita.org/05470347000111",
+        "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/convenios-e-ted/acordos-de-cooperacao/2026/acordo-de-cooperacao-tecnica-no-15-2026-dipoa_sda-mapa-agencia-estadual-de-defesa-agropecuaria-do-estado-do-para-adepara"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-008",
+      "nome": "EMATER-PA",
+      "razao_social": "EMPRESA DE ASSIST TECNICA E EXT RURAL DO ESTADO DO PARA",
+      "cnpj": "05.402.797/0001-77",
+      "categoria": "Instituição de Apoio",
+      "papel": "Assistência técnica a casas de farinha e agroindústrias familiares; emissão de CAF",
+      "municipio": "Marituba",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Rodovia BR-316, km 12, S/N, Centro, Marituba/PA, CEP 67201-045",
+      "latitude": -1.36002,
+      "longitude": -48.3421,
+      "precisao_coordenada": "sede_municipal",
+      "fontes_url": [
+        "https://minhareceita.org/05402797000177",
+        "https://www.emater.pa.gov.br/storage/app/media/Carta%20Anual%202023%20Emater.pdf"
+      ],
+      "data_verificacao": "2026-12-08"
+    },
+    {
+      "id": "MAND-PA-009",
+      "nome": "Sistema OCB/PA",
+      "razao_social": "O SINDICATO E ORGANIZACAO DAS COOPERATIVAS BRASILEIRAS DO ESTADO DO PARA",
+      "cnpj": "15.330.418/0001-34",
+      "categoria": "Instituição de Apoio",
+      "papel": "Registro e apoio a cooperativas (ex.: COAFRA)",
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "endereco": "Avenida Visconde de Souza Franco, 567, Umarizal, Belém/PA, CEP 66055-005",
+      "latitude": -1.4504,
+      "longitude": -48.4898,
+      "precisao_coordenada": "sede_municipal_deslocada_~550m",
+      "fontes_url": [
+        "https://minhareceita.org/15330418000134",
+        "https://www.paracooperativo.coop.br/media/attachments/2023/04/25/ne-ocb-2022-assinado.pdf"
+      ],
+      "data_verificacao": "2026-12-08"
+    }
+  ],
+  "selos": [
+    {
+      "nome": "CNPJ ativo",
+      "tipo": "Existência jurídica (não é selo)",
+      "quem_emite": "Receita Federal",
+      "base_legal": "Instrução Normativa RFB do CNPJ",
+      "o_que_e": "Inscrição da pessoa jurídica; situação ATIVA indica que a entidade existe e está regular no cadastro.",
+      "validade": "Enquanto a situação for ATIVA",
+      "grau_de_conferencia": "Conferido para cada CNPJ em 08/12/2026",
+      "fontes_url": [
+        "https://minhareceita.org"
+      ]
+    },
+    {
+      "nome": "Registro e Selo Artesanal ADEPARÁ",
+      "tipo": "Legaliza a atividade (sanitária)",
+      "quem_emite": "ADEPARÁ (Agência de Defesa Agropecuária do Pará)",
+      "base_legal": "Lei estadual 7.565/2011 (produtos artesanais)",
+      "o_que_e": "Registro do estabelecimento e de cada fórmula/produto, com rótulo e selo de inspeção estadual. Permite vender fora do município em todo o Pará.",
+      "validade": "Certificado com validade de 1 ano (renovação anual), segundo a notícia do certificado nº 0110",
+      "grau_de_conferencia": "Lei e notícias conferidas; validade de 1 ano vem de uma notícia, não do texto da lei",
+      "fontes_url": [
+        "https://www.legisweb.com.br/legislacao/?id=148089",
+        "https://www.agenciapara.com.br/noticia/47363/adepara-entrega-certificado-de-registro-para-casa-de-farinha-em-tracuateua"
+      ]
+    },
+    {
+      "nome": "Selo Industrial ADEPARÁ (inspeção estadual)",
+      "tipo": "Legaliza a atividade (sanitária)",
+      "quem_emite": "ADEPARÁ",
+      "base_legal": "Serviço de inspeção estadual",
+      "o_que_e": "Registro de agroindústria de escala industrial para venda em todo o estado.",
+      "validade": "Não conferido",
+      "grau_de_conferencia": "A existência dos dois selos (Industrial e Artesanal) foi conferida; os requisitos do industrial não foram",
+      "fontes_url": [
+        "https://diariodopara.com.br/para/certificacao-garante-maior-visibilidade-e-aceitacao-de-produtos-locais"
+      ]
+    },
+    {
+      "nome": "Indicação Geográfica (IG) INPI: Indicação de Procedência Bragança",
+      "tipo": "Validação bioeconômica (origem e saber tradicional); não legaliza",
+      "quem_emite": "INPI",
+      "base_legal": "Lei 9.279/1996 (Propriedade Industrial); Portaria INPI PR 04/2022",
+      "o_que_e": "Reconhece a farinha d'água de Bragança como produto de origem. Registro BR402019000001-1, concedido em 18/05/2021.",
+      "validade": "O registro da IG não vence; o direito de uso depende do controle do Conselho Regulador",
+      "grau_de_conferencia": "Ficha técnica e portaria conferidas; artigos da Lei 9.279 citados de memória",
+      "fontes_url": [
+        "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/Bragana.pdf",
+        "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/legislacao-ig/PORT_INPI_PR_04_2022_consolidada_fevereiro_2026.pdf"
+      ]
+    },
+    {
+      "nome": "Orgânico MAPA: OCS (Organização de Controle Social)",
+      "tipo": "Validação bioeconômica e regularidade comercial do orgânico",
+      "quem_emite": "MAPA (cadastro no CNPO)",
+      "base_legal": "Lei 10.831/2003; IN MAPA 19/2009 (mecanismos de garantia)",
+      "o_que_e": "Agricultor familiar vinculado a uma OCS recebe Declaração de Cadastro de Produtor Orgânico e pode vender orgânico só em venda direta ao consumidor (feiras, PAA, PNAE), sem selo SisOrg.",
+      "validade": "Enquanto o produtor e a OCS estiverem ativos no CNPO",
+      "grau_de_conferencia": "IN 19/2009 localizada; regras resumidas de memória, conferir no texto",
+      "fontes_url": [
+        "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-organicos/IN_19_28052009_MECANISMOS.pdf/@@download/file",
+        "https://periodicos.ufsm.br/rgc/article/view/41007"
+      ]
+    },
+    {
+      "nome": "Orgânico MAPA: SPG/OPAC ou certificação por auditoria (selo SisOrg)",
+      "tipo": "Validação bioeconômica e regularidade comercial do orgânico",
+      "quem_emite": "OPAC credenciado no MAPA (participativo) ou certificadora acreditada (auditoria)",
+      "base_legal": "Lei 10.831/2003; IN MAPA 19/2009",
+      "o_que_e": "Dá direito ao selo federal SisOrg e à venda de orgânico em qualquer canal, inclusive varejo e exportação.",
+      "validade": "Conforme o organismo (auditorias periódicas)",
+      "grau_de_conferencia": "Regras resumidas de memória, conferir no texto",
+      "fontes_url": [
+        "https://www.gov.br/agricultura/pt-br/assuntos/sustentabilidade/organicos/arquivos-organicos/IN_19_28052009_MECANISMOS.pdf/@@download/file"
+      ]
+    },
+    {
+      "nome": "Empresa B (B Corp)",
+      "tipo": "Validação bioeconômica (impacto socioambiental); sem efeito legal",
+      "quem_emite": "B Lab / Sistema B",
+      "base_legal": "Sem base legal (certificação privada)",
+      "o_que_e": "Certifica empresas que atingem desempenho mínimo em impacto social e ambiental, transparência e governança.",
+      "validade": "Recertificação periódica (a cada 3 anos, conferir)",
+      "grau_de_conferencia": "Requisitos e validade citados de memória; a página da Manioca não abriu",
+      "fontes_url": [
+        "https://www.bcorporation.net/en-us/find-a-b-corp/company/manioca-com-de-alimentos-da-amazonia-ltda/"
+      ]
+    },
+    {
+      "nome": "Registro na OCB/PA",
+      "tipo": "Representação do cooperativismo; não legaliza a atividade",
+      "quem_emite": "Sistema OCB/PA",
+      "base_legal": "Lei 5.764/1971 (cooperativas)",
+      "o_que_e": "Registro e filiação da cooperativa ao sistema estadual de representação, com acesso a capacitação (Sescoop).",
+      "validade": "Enquanto filiada",
+      "grau_de_conferencia": "Base legal citada de memória",
+      "fontes_url": [
+        "https://mundocoop.com.br/agronegocio/cooperativa-coafra-consolida-crescimento-e-gera-renda-para-a-agricultores-paraenses/"
+      ]
+    },
+    {
+      "nome": "CAF (Cadastro Nacional da Agricultura Familiar, ex-DAP), físico ou jurídico",
+      "tipo": "Enquadramento na agricultura familiar; não legaliza a atividade",
+      "quem_emite": "MDA, emitido por entidades credenciadas (ex.: EMATER-PA)",
+      "base_legal": "Lei 11.326/2006",
+      "o_que_e": "Identifica o agricultor familiar e suas organizações; dá acesso a Pronaf, PAA e PNAE.",
+      "validade": "Prazo de validade a conferir no MDA",
+      "grau_de_conferencia": "Regras de validade e proporção não conferidas",
+      "fontes_url": [
+        "https://www.gov.br/agricultura/pt-br/assuntos/mda/caf/como-obter-o-caf/CartilhaCAF.pdf"
+      ]
+    },
+    {
+      "nome": "Classificação oficial MAPA da farinha de mandioca",
+      "tipo": "Legaliza a comercialização (padrão de qualidade)",
+      "quem_emite": "MAPA (classificadores credenciados)",
+      "base_legal": "IN MAPA 52/2011; Lei 9.972/2000",
+      "o_que_e": "Classifica a farinha por grupo, classe e tipo.",
+      "validade": "Por lote",
+      "grau_de_conferencia": "Normas conferidas na pesquisa anterior do projeto",
+      "fontes_url": [
+        "https://www.normasbrasil.com.br/norma/instrucao-normativa-52-2011_78295.html"
+      ]
+    },
+    {
+      "nome": "SisGen (patrimônio genético e conhecimento tradicional)",
+      "tipo": "Legaliza P&D com biodiversidade",
+      "quem_emite": "CGen / MMA",
+      "base_legal": "Lei 13.123/2015",
+      "o_que_e": "Cadastro obrigatório antes de vender produto desenvolvido com acesso a patrimônio genético ou conhecimento tradicional associado. Vender farinha ou tucupi comum não exige.",
+      "validade": "Por acesso cadastrado",
+      "grau_de_conferencia": "Lei conferida na pesquisa anterior",
+      "fontes_url": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/L13123.htm"
+      ]
+    },
+    {
+      "nome": "CAR e licença ou dispensa ambiental (SEMAS ou município)",
+      "tipo": "Legaliza a atividade (ambiental)",
+      "quem_emite": "SEMAS-PA ou secretaria municipal de meio ambiente",
+      "base_legal": "Lei 12.651/2012 (CAR); Resolução COEMA 162/2021",
+      "o_que_e": "CAR do imóvel; casa de farinha familiar tem dispensa (Anexo III), e as de maior porte precisam de licença municipal. A manipueira não pode ir para rio ou solo sem tratamento.",
+      "validade": "Conforme a licença",
+      "grau_de_conferencia": "Normas conferidas na pesquisa anterior; não foi feita busca por imóvel no SICAR",
+      "fontes_url": [
+        "https://semma.castanhal.pa.gov.br/empreendedor/resources/uploads/documentos_castanhal/legislacao/COEMA%20162_2021_texto%20semas.pdf"
+      ]
+    }
+  ]
+}
