@@ -19,21 +19,21 @@ SITE_DATA = ROOT / "site" / "data"
 
 # Uruará, Placas, Medicilândia, Óbidos, Oriximiná, Santarém
 REGION_BY_IBGE = {
-    "1508153": {"polo": "Transamazônica", "prioridade_regiao": 1},
+    "1508159": {"polo": "Transamazônica", "prioridade_regiao": 1},
     "1505650": {"polo": "Transamazônica", "prioridade_regiao": 1},
     "1504455": {"polo": "Transamazônica", "prioridade_regiao": 1},
-    "1505108": {"polo": "Baixo Amazonas", "prioridade_regiao": 2},
-    "1505306": {"polo": "Baixo Amazonas", "prioridade_regiao": 2},
+    "1505106": {"polo": "Baixo Amazonas", "prioridade_regiao": 2},
+    "1505304": {"polo": "Baixo Amazonas", "prioridade_regiao": 2},
     "1506807": {"polo": "Santarém e Tapará", "prioridade_regiao": 3},
 }
 
 # Cadeias do relatório (proxy municipal — sem polígono de produção ainda)
 CADEIAS_PROXY = {
-    "1508153": ["cacau"],
+    "1508159": ["cacau"],
     "1505650": ["cacau"],
     "1504455": ["cacau"],
-    "1505108": ["castanha"],
-    "1505306": ["castanha"],
+    "1505106": ["castanha"],
+    "1505304": ["castanha"],
     "1506807": ["pirarucu", "castanha"],
 }
 

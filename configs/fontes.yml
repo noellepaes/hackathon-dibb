@@ -5,11 +5,11 @@ regioes_prioritarias:
   - id: transamazonica
     nome: Transamazônica
     prioridade_regiao: 1
-    municipios_ibge: ["1508153", "1505650", "1504455"]  # Uruará, Placas, Medicilândia
+    municipios_ibge: ["1508159", "1505650", "1504455"]  # Uruará, Placas, Medicilândia
   - id: baixo_amazonas
     nome: Baixo Amazonas
     prioridade_regiao: 2
-    municipios_ibge: ["1505108", "1505306"]  # Óbidos, Oriximiná
+    municipios_ibge: ["1505106", "1505304"]  # Óbidos, Oriximiná
   - id: santarem_tapara
     nome: Santarém e Tapará
     prioridade_regiao: 3

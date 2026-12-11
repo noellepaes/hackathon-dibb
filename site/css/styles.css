@@ -1308,3 +1308,198 @@ a:hover { color: var(--floresta); }
   .hero-anim { opacity: 1; animation: none !important; }
   .hero h1.dividido .palavra > span { transform: none; animation: none !important; }
 }
+
+/* ==========================================================================
+   Plataforma de 3 Mapas Integrados (Bioeconomia, Queimadas, Prioridade)
+   ========================================================================== */
+.mapas-abas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.mapas-abas button,
+.rank-toggle button {
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.22));
+  background: #fff;
+  color: inherit;
+  cursor: pointer;
+}
+
+.mapas-abas button.ativo,
+.rank-toggle button.ativo {
+  background: #123D2B;
+  color: #fff;
+  border-color: #123D2B;
+}
+
+.filtros-globais {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
+  border-radius: 0.75rem;
+}
+
+.filtros-globais label {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.filtros-globais select {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.45rem;
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.22));
+  background: #fff;
+  min-width: 14rem;
+}
+
+.mapa-canvas {
+  width: 100%;
+  min-height: 540px;
+  height: 62vh;
+  z-index: 1;
+}
+
+.resumo-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+  font-size: 0.88rem;
+  margin-left: auto;
+}
+
+.resumo-inline strong {
+  color: #123D2B;
+}
+
+.rank-toggle {
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-end;
+}
+
+.painel-lateral {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
+  border-radius: 0.85rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 74vh;
+}
+
+.lista-lateral {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  max-height: 26vh;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.lista-lateral button {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  font-size: 0.88rem;
+  border: 1px solid var(--line, rgba(18, 61, 43, 0.14));
+  background: #fff;
+  border-radius: 0.45rem;
+  padding: 0.5rem 0.65rem;
+  cursor: pointer;
+}
+
+.lista-lateral button:hover,
+.lista-lateral button.ativo {
+  border-color: #123D2B;
+  background: #f4faf6;
+}
+
+.ficha-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ficha-topo h4 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.ficha-ibge {
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.prio-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 0.45rem;
+}
+
+.prio-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #fff;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+.serie-linha {
+  font-size: 0.82rem;
+  opacity: 0.82;
+}
+
+.ficha-fontes {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line, rgba(18, 61, 43, 0.12));
+  font-size: 0.82rem;
+}
+
+.ficha-fontes ul {
+  margin: 0.3rem 0 0.5rem;
+  padding-left: 1.1rem;
+}
+
+.ficha-fontes a {
+  color: #123D2B;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.link-emp {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #123D2B;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  text-align: left;
+}
+
+.link-emp:hover {
+  color: #0b291c;
+}
+

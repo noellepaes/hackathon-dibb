@@ -155,6 +155,12 @@
     const q = normalizar(els.busca.value.trim());
 
     return estado.dados.alertas.filter((a) => {
+      if (estado.codigosRegiao && estado.codigosRegiao.size > 0 && !estado.codigosRegiao.has(String(a.cod_ibge))) {
+        return false;
+      }
+      if (estado.codIbgeGlobal && estado.codIbgeGlobal !== "todos" && String(a.cod_ibge) !== estado.codIbgeGlobal) {
+        return false;
+      }
       if (p !== "todas" && a.prioridade !== p) return false;
       if (mun !== "todos" && a.municipio !== mun) return false;
       if (q && !normalizar(`${a.municipio} ${a.polo || ""}`).includes(q)) return false;
@@ -255,6 +261,9 @@
     }
 
     renderFicha(a);
+    document.dispatchEvent(
+      new CustomEvent("floresta:municipio-selecionado", { detail: { cod_ibge: String(a.cod_ibge) } })
+    );
   }
 
   function renderFicha(a) {
@@ -304,6 +313,13 @@
   els.filtroP.addEventListener("change", render);
   els.filtroM.addEventListener("change", render);
   els.busca.addEventListener("input", debounce(render, CONFIG.atrasoBuscaMs));
+
+  document.addEventListener("floresta:filtro-territorial", (ev) => {
+    const d = ev.detail || {};
+    estado.codigosRegiao = Array.isArray(d.codigosRegiao) ? new Set(d.codigosRegiao.map(String)) : null;
+    estado.codIbgeGlobal = d.codIbge ? String(d.codIbge) : "todos";
+    if (estado.dados) render();
+  });
 
   if (els.ano) els.ano.textContent = new Date().getFullYear();
 

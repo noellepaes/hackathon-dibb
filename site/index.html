@@ -28,6 +28,7 @@
           crossorigin=""></script>
   <script defer src="js/secoes.js"></script>
   <script defer src="js/app.js"></script>
+  <script defer src="js/territorio_mapas.js"></script>
 </head>
 
 <body>
@@ -137,82 +138,186 @@
     </section>
 
     <section class="secao monitoramento" id="monitoramento" aria-labelledby="mon-titulo">
-      <div class="container-largo">
+      <div class="container-largo" id="plataforma-mapas">
         <div class="secao-cabeca revelar">
           <div>
-            <p class="kicker">Monitoramento</p>
-            <h2 id="mon-titulo">Focos de calor no Pará, município por município</h2>
+            <p class="kicker">Inteligência territorial · Pará</p>
+            <h2 id="mon-titulo">Bioeconomia, Queimadas e Prioridade de Atenção</h2>
           </div>
-          <p class="secao-intro">
-            Cada ponto é uma detecção de fogo ativo feita por satélite. Escolha um alerta na lista ou
-            clique em um ponto do mapa para abrir a ficha completa.
-          </p>
+          <div class="mapas-abas" role="tablist" aria-label="Módulos de mapa">
+            <button type="button" role="tab" aria-selected="true" class="ativo" data-mapa-aba="bioeconomia">1. Bioeconomia</button>
+            <button type="button" role="tab" aria-selected="false" data-mapa-aba="queimadas">2. Queimadas</button>
+            <button type="button" role="tab" aria-selected="false" data-mapa-aba="prioridade">3. Prioridade de Atenção</button>
+          </div>
         </div>
 
-        <div class="aviso-foco" role="note">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 0 2 1 3 2 3 0-3 0-5 1-8z"/></svg>
-          <p><strong>Foco de calor não é área queimada.</strong> Um foco indica fogo ativo no momento da passagem do satélite. Ele não mede o tamanho da área atingida, e vários focos podem pertencer ao mesmo incêndio.</p>
+        <div class="filtros-globais" aria-label="Filtros territoriais compartilhados">
+          <label for="filtro-regiao-global">
+            Região do Pará
+            <select id="filtro-regiao-global"></select>
+          </label>
+          <label for="filtro-mun-global">
+            Município (IBGE)
+            <select id="filtro-mun-global"><option value="todos">Todos da região</option></select>
+          </label>
         </div>
 
-        <section class="toolbar" aria-labelledby="titulo-filtros">
-          <h3 id="titulo-filtros" class="sr-only">Filtros</h3>
+        <!-- ==================== MAPA 1: BIOECONOMIA ==================== -->
+        <div id="painel-mapa-bioeconomia" class="painel-modulo">
+          <section class="toolbar">
+            <label for="bio-indicador">
+              Visualização
+              <select id="bio-indicador">
+                <option value="valor_producao_mil_reais">Valor da produção observada (R$ mil)</option>
+                <option value="quantidade_produzida_t">Quantidade produzida (t)</option>
+                <option value="area_colhida_ha">Área colhida — lavouras (ha)</option>
+                <option value="cadeia_principal">Distribuição por cadeia principal</option>
+                <option value="evolucao_valor_pct">Evolução da produção (2021–2025)</option>
+              </select>
+            </label>
+            <label for="bio-camada-emp">
+              Registros mapeados (mandioca)
+              <select id="bio-camada-emp">
+                <option value="empreendimentos">Empreendimentos (11)</option>
+                <option value="em_verificacao">Em verificação (13)</option>
+                <option value="apoio_governanca">Apoio e governança (3)</option>
+                <option value="nenhum">Ocultar pontos</option>
+              </select>
+            </label>
+            <div class="resumo-inline" id="resumo-bio" aria-live="polite"></div>
+          </section>
 
-          <label for="filtro-prioridade">
-            Prioridade
-            <select id="filtro-prioridade" name="prioridade">
-              <option value="todas">Todas</option>
-              <option value="P1">P1 — Crítica</option>
-              <option value="P2">P2 — Alta</option>
-              <option value="P3">P3 — Média</option>
-              <option value="P4">P4 — Baixa</option>
-            </select>
-          </label>
+          <div class="layout">
+            <div class="mapa-moldura">
+              <div id="mapa-bioeconomia" class="mapa-canvas" role="region" aria-label="Mapa coroplético da bioeconomia do Pará"></div>
+              <div class="legenda" id="legenda-bio" aria-label="Legenda da bioeconomia"></div>
+            </div>
 
-          <label for="filtro-municipio">
-            Município
-            <select id="filtro-municipio" name="municipio">
-              <option value="todos">Todos</option>
-            </select>
-          </label>
+            <aside class="painel-lateral" aria-label="Municípios e ficha da bioeconomia">
+              <div class="painel-cabeca">
+                <h3>Municípios (produção observada)</h3>
+                <span class="painel-contagem" id="contagem-bio"></span>
+              </div>
+              <ol id="lista-bio" class="lista-lateral"></ol>
+              <article id="ficha-bio" class="ficha vazia" aria-live="polite">
+                <p>Clique em um município ou ponto no mapa para ver detalhes e fontes.</p>
+              </article>
+            </aside>
+          </div>
+        </div>
 
-          <label for="busca">
-            Buscar
-            <input id="busca" name="busca" type="search"
-                   placeholder="Ex.: Uruará" autocomplete="off" />
-          </label>
+        <!-- ==================== MAPA 2: QUEIMADAS (PRESERVADO) ==================== -->
+        <div id="painel-mapa-queimadas" class="painel-modulo" hidden>
+          <div class="aviso-foco" role="note">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 0 2 1 3 2 3 0-3 0-5 1-8z"/></svg>
+            <p><strong>Foco de calor não é área queimada.</strong> Um foco indica fogo ativo no momento da passagem do satélite.</p>
+          </div>
 
-          <p class="toolbar-note" id="meta-linha" aria-live="polite"></p>
-        </section>
+          <section class="toolbar" aria-labelledby="titulo-filtros">
+            <h3 id="titulo-filtros" class="sr-only">Filtros</h3>
 
-        <div class="layout">
-          <div class="mapa-moldura">
-            <div id="mapa" role="region" aria-label="Mapa interativo de focos de calor no Pará">
-              <div class="mapa-carregando" id="mapa-carregando">
-                <span class="spinner" aria-hidden="true"></span>
-                Carregando focos de calor…
+            <label for="filtro-prioridade">
+              Prioridade
+              <select id="filtro-prioridade" name="prioridade">
+                <option value="todas">Todas</option>
+                <option value="P1">P1 — Crítica</option>
+                <option value="P2">P2 — Alta</option>
+                <option value="P3">P3 — Média</option>
+                <option value="P4">P4 — Baixa</option>
+              </select>
+            </label>
+
+            <label for="filtro-municipio">
+              Município
+              <select id="filtro-municipio" name="municipio">
+                <option value="todos">Todos</option>
+              </select>
+            </label>
+
+            <label for="busca">
+              Buscar
+              <input id="busca" name="busca" type="search"
+                     placeholder="Ex.: Uruará" autocomplete="off" />
+            </label>
+
+            <p class="toolbar-note" id="meta-linha" aria-live="polite"></p>
+          </section>
+
+          <div class="layout">
+            <div class="mapa-moldura">
+              <div id="mapa" role="region" aria-label="Mapa interativo de focos de calor no Pará">
+                <div class="mapa-carregando" id="mapa-carregando">
+                  <span class="spinner" aria-hidden="true"></span>
+                  Carregando focos de calor…
+                </div>
+              </div>
+              <div class="legenda" aria-label="Legenda de prioridade">
+                <span class="legenda-titulo">Prioridade do alerta</span>
+                <span><i class="bola P1"></i>P1 Crítica</span>
+                <span><i class="bola P2"></i>P2 Alta</span>
+                <span><i class="bola P3"></i>P3 Média</span>
+                <span><i class="bola P4"></i>P4 Baixa</span>
               </div>
             </div>
-            <div class="legenda" aria-label="Legenda de prioridade">
-              <span class="legenda-titulo">Prioridade do alerta</span>
-              <span><i class="bola P1"></i>P1 Crítica</span>
-              <span><i class="bola P2"></i>P2 Alta</span>
-              <span><i class="bola P3"></i>P3 Média</span>
-              <span><i class="bola P4"></i>P4 Baixa</span>
-            </div>
+
+            <aside id="painel" aria-labelledby="titulo-alertas">
+              <div class="painel-cabeca">
+                <h3 id="titulo-alertas">Alertas municipais</h3>
+                <span class="painel-contagem" id="contagem-alertas" aria-live="polite"></span>
+              </div>
+
+              <ol id="lista-alertas" aria-live="polite"></ol>
+
+              <article id="ficha" class="ficha vazia" aria-live="polite">
+                <p>Selecione um alerta na lista ou um foco no mapa para ver os detalhes.</p>
+              </article>
+            </aside>
           </div>
+        </div>
 
-          <aside id="painel" aria-labelledby="titulo-alertas">
-            <div class="painel-cabeca">
-              <h3 id="titulo-alertas">Alertas municipais</h3>
-              <span class="painel-contagem" id="contagem-alertas" aria-live="polite"></span>
+        <!-- ==================== MAPA 3: PRIORIDADE TERRITORIAL ==================== -->
+        <div id="painel-mapa-prioridade" class="painel-modulo" hidden>
+          <section class="toolbar">
+            <label for="prio-nivel-filtro">
+              Nível de prioridade (experimental)
+              <select id="prio-nivel-filtro">
+                <option value="todos">Todos os níveis</option>
+                <option value="muito_alta">Prioridade muito alta</option>
+                <option value="alta">Prioridade alta</option>
+                <option value="moderada">Prioridade moderada</option>
+                <option value="baixa">Prioridade baixa</option>
+              </select>
+            </label>
+            <div class="rank-toggle" role="group" aria-label="Modo de ranking">
+              <button type="button" class="ativo" data-prio-rank="municipios">Ranking municípios</button>
+              <button type="button" data-prio-rank="regioes">Ranking regiões</button>
+            </div>
+            <div class="resumo-inline" id="resumo-prio" aria-live="polite"></div>
+          </section>
+
+          <div class="layout">
+            <div class="mapa-moldura">
+              <div id="mapa-prioridade" class="mapa-canvas" role="region" aria-label="Mapa de prioridade de atenção territorial"></div>
+              <div class="legenda" aria-label="Legenda de prioridade territorial">
+                <span class="legenda-titulo">Prioridade territorial (experimental)</span>
+                <span><i class="bola" style="background:#9b2226"></i>Muito alta</span>
+                <span><i class="bola" style="background:#ca6702"></i>Alta</span>
+                <span><i class="bola" style="background:#e9c46a"></i>Moderada</span>
+                <span><i class="bola" style="background:#52b788"></i>Baixa</span>
+                <span><i class="bola" style="background:#cbd5e1"></i>Sem dados</span>
+              </div>
             </div>
 
-            <ol id="lista-alertas" aria-live="polite"></ol>
-
-            <article id="ficha" class="ficha vazia" aria-live="polite">
-              <p>Selecione um alerta na lista ou um foco no mapa para ver os detalhes.</p>
-            </article>
-          </aside>
+            <aside class="painel-lateral" aria-label="Ranking e ficha de prioridade">
+              <div class="painel-cabeca">
+                <h3>Ranking prioritário</h3>
+              </div>
+              <ol id="lista-prio" class="lista-lateral"></ol>
+              <article id="ficha-prio" class="ficha vazia" aria-live="polite">
+                <p>Clique em um município no mapa ou no ranking para ver o cruzamento e as fontes.</p>
+              </article>
+            </aside>
+          </div>
         </div>
       </div>
     </section>
@@ -310,8 +415,7 @@
           </li>
         </ul>
         <p class="bio-nota">
-          Não mostramos dados de produção porque eles ainda não foram validados pela equipe. Quando aparece,
-          a contagem de alertas vem do campo “atividade exposta” do arquivo de dados.
+          Os dados municipais e empreendimentos da bioeconomia estão interativos no <a href="#monitoramento">Mapa 1 (Bioeconomia)</a>.
         </p>
       </div>
     </section>
