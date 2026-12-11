@@ -29,6 +29,28 @@ inpe_queimadas:
   estado_id: 15
   janela_dias_padrao: 3
 
+inpe_deter:
+  nome: INPE DETER Amazônia (TerraBrasilis)
+  tipo_dado: alerta_deter
+  disclaimer: "Alerta de apoio à fiscalização; não é a taxa oficial de desmatamento (PRODES)."
+  wfs: "https://terrabrasilis.dpi.inpe.br/geoserver/deter-amz/ows"
+  camada: "deter-amz:deter_amz"
+  camada_atualizacao: "deter-amz:updated_date"
+  portal: "https://terrabrasilis.dpi.inpe.br/app/dashboard/alerts/legal/amazon/aggregated/"
+  filtro_uf: PA
+  vinculo_municipal: mun_geocod
+  janela_dias_padrao: 365
+  classes_desmatamento:
+    - DESMATAMENTO_CR
+    - DESMATAMENTO_VEG
+    - MINERACAO
+  saidas:
+    - site/data/dados_deter.json
+    - site/data/deter_poligonos.json
+  simplificacao_poligonos:
+    tolerancia_graus: 0.0005
+    casas_decimais: 4
+
 prioridade_v0_experimental:
   aviso: "Pesos experimentais — não validados cientificamente."
   pesos:

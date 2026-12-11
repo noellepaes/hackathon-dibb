@@ -545,6 +545,22 @@
             </dd>
           </div>
           <div>
+            <dt>Alertas de desmatamento</dt>
+            <dd>
+              INPE, DETER Amazônia (TerraBrasilis), camada pública via WFS filtrada para o Pará e associada ao município
+              pelo código IBGE informado pelo próprio DETER. São alertas de apoio à fiscalização, não a taxa oficial de
+              desmatamento (PRODES), e cada alerta mantém sua classe (desmatamento, degradação, cicatriz de incêndio,
+              mineração, corte seletivo). A janela é de 12 meses até a última atualização do DETER. A camada do mapa de
+              queimadas e a linha de desmatamento das fichas usam só corte raso e mineração, com polígonos simplificados
+              para desenho; cicatriz de incêndio e degradação ficam fora desse recorte. Esse recorte entra no score de
+              prioridade como critério próprio, pela área em hectares, com peso 0,12 e separado do critério de queimadas;
+              ausência de alerta na janela é zero observado, não dado ausente.
+              <a href="https://terrabrasilis.dpi.inpe.br/app/dashboard/alerts/legal/amazon/aggregated/" target="_blank" rel="noopener noreferrer">
+                Acessar TerraBrasilis<span class="sr-only"> (abre em nova aba)</span>
+              </a>
+            </dd>
+          </div>
+          <div>
             <dt>Tipo de dado</dt>
             <dd>Foco de calor (fogo ativo) detectado por satélite. <em>Não</em> representa área queimada medida.</dd>
           </div>

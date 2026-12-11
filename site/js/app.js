@@ -3,6 +3,8 @@
 
   const CONFIG = {
     urlDados: "data/dados_queimadas.json",
+    urlDeter: "data/dados_deter.json",
+    urlDeterPoligonos: "data/deter_poligonos.json",
     centroInicial: [-3.8, -52.5],
     zoomInicial: 6,
     zoomAlerta: 8,
@@ -18,6 +20,7 @@
       P2: ler("--p2", "#c05621"),
       P3: ler("--p3", "#a36b14"),
       P4: ler("--p4", "#64748b"),
+      deter: ler("--grafite", "#202820"),
     };
   })();
 
@@ -37,6 +40,8 @@
   const estado = {
     dados: null,
     alertaAtivo: null,
+    deter: null,
+    deterPoligonosCarregados: false,
   };
 
   function esc(valor) {
@@ -90,6 +95,7 @@
   }).addTo(mapa);
 
   const camadaFocos = L.layerGroup().addTo(mapa);
+  const camadaDeter = L.layerGroup();
 
   mapa.on("click focus", () => mapa.scrollWheelZoom.enable());
   mapa.on("mouseout blur", () => mapa.scrollWheelZoom.disable());
@@ -111,9 +117,13 @@
     }
 
     estado.dados = await resp.json();
+    estado.deter = await fetch(CONFIG.urlDeter, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
     renderStats();
     popularMunicipios();
     render();
+    prepararCamadaDeter();
     fimCarregamento();
 
     document.dispatchEvent(new CustomEvent("floresta:dados", { detail: estado.dados }));
@@ -251,6 +261,63 @@
     }
   }
 
+  function rotuloJanelaDeter() {
+    const dias = estado.deter?.meta?.janela?.dias;
+    if (!dias) return "DETER";
+    const meses = Math.round(dias / 30);
+    return meses >= 2 ? `DETER, ${meses} meses` : `DETER, ${dias} dias`;
+  }
+
+  function textoDesmatamentoDeter(cod) {
+    const d = estado.deter?.municipios?.[String(cod)]?.desmatamento;
+    if (!d) return "Sem dado";
+    if (!d.n_alertas) return "Nenhum alerta na janela";
+    return `${fmtNum(d.n_alertas)} alertas · ${fmtNum(Math.round(d.area_ha))} ha`;
+  }
+
+  function prepararCamadaDeter() {
+    if (!estado.deter) return;
+    L.control
+      .layers(null, { [`Desmatamento ${rotuloJanelaDeter()}`]: camadaDeter }, { collapsed: true })
+      .addTo(mapa);
+    mapa.on("overlayadd", (ev) => {
+      if (ev.layer === camadaDeter) carregarPoligonosDeter();
+    });
+  }
+
+  async function carregarPoligonosDeter() {
+    if (estado.deterPoligonosCarregados) return;
+    estado.deterPoligonosCarregados = true;
+    try {
+      const resp = await fetch(CONFIG.urlDeterPoligonos, { cache: "no-store" });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const gj = await resp.json();
+      const classes = estado.deter?.meta?.classes || {};
+      const muns = estado.deter?.municipios || {};
+      L.geoJSON(gj, {
+        renderer: L.canvas(),
+        style: () => ({
+          color: CORES.deter,
+          weight: 1,
+          fillColor: CORES.deter,
+          fillOpacity: 0.35,
+        }),
+        onEachFeature: (feat, layer) => {
+          const p = feat.properties || {};
+          const nome = muns[p.m]?.municipio || "";
+          const classe = classes[p.c]?.rotulo || p.c;
+          layer.bindTooltip(
+            `<strong>${esc(nome)}</strong><br>${esc(classe)}<br>` +
+            `${esc(p.d || "")} · ${esc(fmtNum(p.a))} km²`
+          );
+        },
+      }).addTo(camadaDeter);
+    } catch (err) {
+      console.error("[Floresta Viva AI] polígonos DETER", err);
+      estado.deterPoligonosCarregados = false;
+    }
+  }
+
   function selecionarAlerta(a, centralizar = true) {
     estado.alertaAtivo = a.alerta_id;
     render();
@@ -275,6 +342,7 @@
       ["Polo", ouTraco(a.polo)],
       ["Período", `${fmtData(a.periodo?.inicio)} → ${fmtData(a.periodo?.fim)}`],
       ["Focos", fmtNum(a.n_focos)],
+      [`Desmatamento (${rotuloJanelaDeter()})`, textoDesmatamentoDeter(a.cod_ibge)],
       ["Fonte", ouTraco(a.fonte_principal)],
       ["Satélites", lista(a.satelites)],
       ["FRP médio", ouTraco(a.frp_medio)],

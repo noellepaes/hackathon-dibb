@@ -10,6 +10,8 @@ from __future__ import annotations
 
 import json
 import math
+import re
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -19,11 +21,39 @@ SITE_DATA = ROOT / "site" / "data"
 
 # Pesos experimentais configuráveis (não validados cientificamente)
 PESOS_CONFIG = {
-    "intensidade_queimadas": 0.40,   # focos + FRP (INPE)
-    "relevancia_bioeconomia": 0.35,  # valor observado da produção (IBGE) + empreendimentos
-    "recencia_queimadas": 0.15,      # recência dos focos na janela
-    "clima_risco_fogo": 0.10,        # risco de fogo médio INPE
+    "intensidade_queimadas": 0.352,   # focos + FRP (INPE)
+    "relevancia_bioeconomia": 0.308,  # valor observado da produção (IBGE) + empreendimentos
+    "recencia_queimadas": 0.132,      # recência dos focos na janela
+    "clima_risco_fogo": 0.088,        # risco de fogo médio INPE
+    "desmatamento_deter": 0.12,
 }
+
+
+MESMO_REGISTRO = {"MAND-PA-002": "MAND-PA-005-REV"}
+
+
+def _normalizar(txt) -> str:
+    sem_acento = "".join(
+        c for c in unicodedata.normalize("NFD", str(txt or "")) if not unicodedata.combining(c)
+    )
+    return re.sub(r"\s+", " ", sem_acento.lower()).strip()
+
+
+def _contar_iniciativas(ids: list[str], por_id: dict[str, dict]) -> int:
+    unicos: set[str] = set()
+    for rid in ids:
+        r = por_id.get(rid)
+        if r is None:
+            continue
+        canonico = por_id.get(MESMO_REGISTRO.get(rid)) or r
+        unicos.add(
+            f"{_normalizar(canonico.get('nome'))}|{canonico.get('cod_ibge') or _normalizar(canonico.get('municipio'))}"
+        )
+    return len(unicos)
+
+
+def _milhar(v: float) -> str:
+    return f"{v:,.0f}".replace(",", ".")
 
 
 def _norm_log(v: float, max_v: float) -> float:
@@ -37,9 +67,21 @@ def build() -> dict:
     queim = json.loads((PROCESSED / "dados_queimadas.json").read_text(encoding="utf-8"))
     reg = json.loads((PROCESSED / "regioes_para.json").read_text(encoding="utf-8"))
 
+    deter_path = PROCESSED / "dados_deter.json"
+    if not deter_path.exists():
+        raise FileNotFoundError(
+            f"{deter_path} não encontrado. Gere os alertas DETER antes da prioridade:\n"
+            "  python scripts/collect/inpe_deter.py\n"
+            "  python scripts/transform/build_deter_json.py"
+        )
+    deter = json.loads(deter_path.read_text(encoding="utf-8"))
+
     mun_info: dict[str, dict] = reg["municipios"]
     bio_mun: dict[str, dict] = bio["municipios"]
     queim_por_ibge: dict[str, dict] = {a["cod_ibge"]: a for a in queim.get("alertas", [])}
+    empreendimentos_por_id = {e.get("id"): e for e in bio.get("empreendimentos", [])}
+    deter_mun: dict[str, dict] = deter["municipios"]
+    janela_deter = deter["meta"]["janela"]
 
     # Escalas de referência (máximos observados no estado para normalização log)
     max_focos = max((a.get("n_focos", 0) for a in queim_por_ibge.values()), default=1)
@@ -47,10 +89,19 @@ def build() -> dict:
         ((m.get("valor_producao_mil_reais") or 0.0) for m in bio_mun.values()),
         default=1.0,
     )
+    max_area_deter = max(
+        ((deter_mun.get(c, {}).get("desmatamento", {}).get("area_ha") or 0.0) for c in mun_info),
+        default=0.0,
+    )
 
     # Data mais recente dos focos para recência
     datas_fim = [a.get("periodo", {}).get("fim") for a in queim_por_ibge.values() if a.get("periodo", {}).get("fim")]
     ref_ts = max(datetime.fromisoformat(d.replace("Z", "+00:00")) for d in datas_fim) if datas_fim else datetime.now(timezone.utc)
+
+    meses_deter = round((janela_deter.get("dias") or 0) / 30)
+    rotulo_janela_deter = (
+        f"{meses_deter} meses" if meses_deter >= 2 else f"{janela_deter.get('dias')} dias"
+    )
 
     municipios_out: dict[str, dict] = {}
     ranking: list[dict] = []
@@ -65,7 +116,7 @@ def build() -> dict:
         tem_bio = bool(b.get("tem_dados_producao"))
         valor_bio = b.get("valor_producao_mil_reais")
         qtd_bio = b.get("quantidade_produzida_t")
-        n_emp = int(b.get("n_empreendimentos_mapeados", 0))
+        n_emp = _contar_iniciativas(b.get("empreendimentos_ids", []), empreendimentos_por_id)
 
         componentes: dict[str, float | None] = {}
         dados_ausentes: list[str] = []
@@ -114,6 +165,20 @@ def build() -> dict:
             componentes["clima_risco_fogo"] = None
             dados_ausentes.append("risco_fogo_meteorologico")
 
+        det = deter_mun.get(cod, {}).get("desmatamento") or {}
+        n_alertas_det = int(det.get("n_alertas") or 0)
+        area_det_ha = float(det.get("area_ha") or 0.0)
+        componentes["desmatamento_deter"] = round(_norm_log(area_det_ha, max_area_deter), 4)
+        if n_alertas_det > 0:
+            fatores.append(
+                f"{n_alertas_det} alertas de desmatamento DETER em {rotulo_janela_deter} "
+                f"({_milhar(area_det_ha)} ha, corte raso e mineração)"
+            )
+        else:
+            fatores.append(
+                f"Nenhum alerta de desmatamento DETER na janela de {rotulo_janela_deter}"
+            )
+
         # Nota explícita sobre proximidade espacial
         dados_ausentes.append("poligonos_areas_produtivas")
 
@@ -155,6 +220,13 @@ def build() -> dict:
                     "referencia": queim["meta"].get("gerado_em"),
                 }
             )
+        fontes.append(
+            {
+                "nome": "INPE DETER Amazônia (alertas de desmatamento)",
+                "url": deter["meta"].get("portal"),
+                "referencia": deter["meta"].get("data_atualizacao_deter"),
+            }
+        )
         for f in b.get("fontes", []):
             fontes.append(f)
 
@@ -173,6 +245,8 @@ def build() -> dict:
             "quantidade_bioeconomia_t": qtd_bio,
             "principais_atividades": b.get("principais_atividades", []),
             "n_empreendimentos_mapeados": n_emp,
+            "n_alertas_desmatamento_deter": n_alertas_det,
+            "area_desmatamento_deter_ha": round(area_det_ha, 2),
             "distancia_producao_km": None,
             "tipo_cruzamento": "municipal_cod_ibge",
             "componentes": componentes,
@@ -239,11 +313,20 @@ def build() -> dict:
             "versao_metodologia": "prioridade_territorial_v1_experimental",
             "gerado_em": datetime.now(timezone.utc).isoformat(),
             "pesos_experimentais": PESOS_CONFIG,
+            "janela_desmatamento_deter": {
+                "inicio": janela_deter.get("inicio"),
+                "fim": janela_deter.get("fim"),
+                "dias": janela_deter.get("dias"),
+                "classes": deter["meta"]["desmatamento"]["classes"],
+                "medida": "area_ha",
+                "area_ha_maxima_estado": round(max_area_deter, 2),
+            },
             "aviso_metodologico": (
                 "Indicador EXPERIMENTAL com pesos configuráveis, não validado cientificamente. "
                 "Cruzamento feito por código IBGE municipal: não comprova proximidade física entre "
                 "focos de calor e áreas produtivas. Critérios ausentes são excluídos da média ponderada "
-                "em vez de receberem zero."
+                "em vez de receberem zero. O desmatamento DETER usa apenas corte raso e mineração; "
+                "ausência de alerta na janela é zero observado, não dado ausente."
             ),
             "contagem_niveis": contagem,
         },

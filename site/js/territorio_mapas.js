@@ -9,6 +9,7 @@
     bio: "data/dados_bioeconomia.json",
     prio: "data/dados_prioridade.json",
     queim: "data/dados_queimadas.json",
+    deter: "data/dados_deter.json",
   };
 
   const $ = (id) => document.getElementById(id);
@@ -70,7 +71,7 @@
     bioCamadaEmp: "empreendimentos",
     prioFiltro: "todos",
     prioRankingModo: "municipios",
-    dados: { malha: null, regioes: null, bio: null, prio: null, queim: null },
+    dados: { malha: null, regioes: null, bio: null, prio: null, queim: null, deter: null },
     mapas: { bio: null, prio: null },
     camadas: { bioGeo: null, bioEmp: null, prioGeo: null },
   };
@@ -79,14 +80,15 @@
     if (!$("plataforma-mapas")) return;
 
     try {
-      const [malha, regioes, bio, prio, queim] = await Promise.all([
+      const [malha, regioes, bio, prio, queim, deter] = await Promise.all([
         fetch(URLS.malha).then((r) => r.json()),
         fetch(URLS.regioes).then((r) => r.json()),
         fetch(URLS.bio).then((r) => r.json()),
         fetch(URLS.prio).then((r) => r.json()),
         fetch(URLS.queim).then((r) => r.json()),
+        fetch(URLS.deter).then((r) => (r.ok ? r.json() : null)).catch(() => null),
       ]);
-      estado.dados = { malha, regioes, bio, prio, queim };
+      estado.dados = { malha, regioes, bio, prio, queim, deter };
       estado.consolidado = consolidar(null);
 
       popularFiltrosCompartilhados();
@@ -115,6 +117,20 @@
     const total = Object.keys(estado.dados.regioes?.municipios || {}).length;
     const filtro = cods && cods.size < total ? cods : null;
     return window.FlorestaConsolidacao.consolidarProdutos(estado.dados.bio, estado.dados.queim?.alertas, filtro);
+  }
+
+  function rotuloJanelaDeter() {
+    const dias = estado.dados.deter?.meta?.janela?.dias;
+    if (!dias) return "DETER";
+    const meses = Math.round(dias / 30);
+    return meses >= 2 ? `DETER, ${meses} meses` : `DETER, ${dias} dias`;
+  }
+
+  function textoDesmatamentoDeter(cod) {
+    const d = estado.dados.deter?.municipios?.[cod]?.desmatamento;
+    if (!d) return "Sem dado";
+    if (!d.n_alertas) return "Nenhum alerta na janela";
+    return `${fmtNum(d.n_alertas)} alertas · ${fmtNum(d.area_ha, 0)} ha`;
   }
 
   function rotularCamadasBio() {
@@ -749,6 +765,7 @@
       <dl>
         <dt>Código IBGE</dt><dd>${esc(d.cod_ibge)} · ${esc(d.mesorregiao)}</dd>
         <dt>Focos de calor (INPE)</dt><dd>${fmtNum(d.n_focos)}</dd>
+        <dt>Desmatamento (${esc(rotuloJanelaDeter())})</dt><dd>${esc(textoDesmatamentoDeter(cod))}</dd>
         <dt>Bioeconomia (valor)</dt><dd>${fmtMoedaMil(d.valor_bioeconomia_mil_reais)}</dd>
         <dt>Quantidade produzida</dt><dd>${fmtNum(d.quantidade_bioeconomia_t, 0)} t</dd>
         <dt>Principais atividades</dt><dd>${esc((d.principais_atividades || []).join(", ") || "Sem dado")}</dd>

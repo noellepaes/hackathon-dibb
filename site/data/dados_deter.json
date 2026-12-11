@@ -1,0 +1,5581 @@
+{
+  "meta": {
+    "projeto": "Floresta Viva AI",
+    "modulo": "deter",
+    "gerado_em": "2026-12-11T15:41:58.217351+00:00",
+    "fonte_principal": "INPE DETER Amazônia (TerraBrasilis)",
+    "portal": "https://terrabrasilis.dpi.inpe.br/app/dashboard/alerts/legal/amazon/aggregated/",
+    "servico": "https://terrabrasilis.dpi.inpe.br/geoserver/deter-amz/ows",
+    "camada": "deter-amz:deter_amz",
+    "filtro": "uf = 'PA'",
+    "baixado_em": "2026-12-11T15:40:15.037206+00:00",
+    "data_atualizacao_deter": "2026-12-04",
+    "janela": {
+      "inicio": "2025-12-05",
+      "fim": "2026-12-04",
+      "dias": 365,
+      "campo_data": "view_date (data da imagem de satélite)"
+    },
+    "n_alertas": 15922,
+    "n_alertas_sem_municipio": 0,
+    "n_municipios_com_alerta": 123,
+    "area_total_km2": 8083.1145,
+    "classes": {
+      "CICATRIZ_DE_QUEIMADA": {
+        "rotulo": "Cicatriz de incêndio florestal",
+        "n_alertas": 6715,
+        "area_km2": 4331.1417
+      },
+      "DESMATAMENTO_CR": {
+        "rotulo": "Desmatamento com solo exposto",
+        "n_alertas": 6590,
+        "area_km2": 1208.2431
+      },
+      "DEGRADACAO": {
+        "rotulo": "Degradação",
+        "n_alertas": 1204,
+        "area_km2": 1072.1793
+      },
+      "MINERACAO": {
+        "rotulo": "Mineração",
+        "n_alertas": 615,
+        "area_km2": 49.8825
+      },
+      "CS_DESORDENADO": {
+        "rotulo": "Corte seletivo desordenado",
+        "n_alertas": 413,
+        "area_km2": 797.8167
+      },
+      "CS_GEOMETRICO": {
+        "rotulo": "Corte seletivo geométrico",
+        "n_alertas": 267,
+        "area_km2": 598.8797
+      },
+      "DESMATAMENTO_VEG": {
+        "rotulo": "Desmatamento com vegetação",
+        "n_alertas": 118,
+        "area_km2": 24.9715
+      }
+    },
+    "desmatamento": {
+      "classes": [
+        "DESMATAMENTO_CR",
+        "DESMATAMENTO_VEG",
+        "MINERACAO"
+      ],
+      "rotulos": [
+        "Desmatamento com solo exposto",
+        "Desmatamento com vegetação",
+        "Mineração"
+      ],
+      "n_alertas": 7323,
+      "area_ha": 128309.71,
+      "n_municipios": 115,
+      "criterio": "Subconjunto usado como medida de desmatamento: corte raso com solo exposto, corte raso com vegetação e mineração. Cicatriz de incêndio, degradação e corte seletivo ficam fora desse subconjunto e aparecem apenas em por_classe."
+    },
+    "vinculo_municipal": "Código IBGE informado pelo próprio DETER (campo mun_geocod).",
+    "poligonos": {
+      "arquivo": "deter_poligonos.json",
+      "classes": [
+        "DESMATAMENTO_CR",
+        "DESMATAMENTO_VEG",
+        "MINERACAO"
+      ],
+      "n_feicoes": 7323,
+      "tolerancia_graus": 0.0005,
+      "casas_decimais": 4,
+      "propriedades": {
+        "g": "gid do alerta no DETER",
+        "m": "codigo IBGE do municipio",
+        "c": "classe do DETER",
+        "d": "data da imagem (view_date)",
+        "a": "area do alerta no municipio em km2"
+      },
+      "aviso": "Polígonos simplificados (Douglas-Peucker) apenas para desenho em mapa. As áreas vêm do atributo original do INPE, não da geometria simplificada."
+    },
+    "disclaimer": "O DETER é um sistema de alerta para apoio à fiscalização e não é a taxa oficial anual de desmatamento (PRODES). Cada alerta mantém a classe atribuída pelo INPE; cicatriz de incêndio e degradação não equivalem a desmatamento com solo exposto. Cobertura de nuvens pode atrasar detecções."
+  },
+  "municipios": {
+    "1500107": {
+      "cod_ibge": "1500107",
+      "municipio": "Abaetetuba",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1500131": {
+      "cod_ibge": "1500131",
+      "municipio": "Abel Figueiredo",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 0.4447,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 3,
+          "area_km2": 0.2001
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 2,
+          "area_km2": 0.2446
+        }
+      },
+      "ultima_data": "2026-11-21",
+      "desmatamento": {
+        "n_alertas": 3,
+        "area_km2": 0.2001,
+        "area_ha": 20.01,
+        "ultima_data": "2026-09-29"
+      }
+    },
+    "1500206": {
+      "cod_ibge": "1500206",
+      "municipio": "Acará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 52,
+      "area_km2": 8.7138,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 13,
+          "area_km2": 4.4169
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 39,
+          "area_km2": 4.2969
+        }
+      },
+      "ultima_data": "2026-11-23",
+      "desmatamento": {
+        "n_alertas": 39,
+        "area_km2": 4.2969,
+        "area_ha": 429.69,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1500305": {
+      "cod_ibge": "1500305",
+      "municipio": "Afuá",
+      "mesorregiao": "Marajó",
+      "n_alertas": 7,
+      "area_km2": 1.2637,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 7,
+          "area_km2": 1.2637
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1500347": {
+      "cod_ibge": "1500347",
+      "municipio": "Água Azul do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 28,
+      "area_km2": 14.3423,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 10,
+          "area_km2": 1.4537
+        },
+        "DEGRADACAO": {
+          "n_alertas": 3,
+          "area_km2": 0.9338
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 15,
+          "area_km2": 11.9549
+        }
+      },
+      "ultima_data": "2026-10-29",
+      "desmatamento": {
+        "n_alertas": 10,
+        "area_km2": 1.4537,
+        "area_ha": 145.37,
+        "ultima_data": "2026-10-24"
+      }
+    },
+    "1500404": {
+      "cod_ibge": "1500404",
+      "municipio": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 429,
+      "area_km2": 241.8748,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 114,
+          "area_km2": 13.4262
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 5.0995
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.1291
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 304,
+          "area_km2": 220.0954
+        },
+        "DEGRADACAO": {
+          "n_alertas": 8,
+          "area_km2": 3.1246
+        }
+      },
+      "ultima_data": "2026-12-02",
+      "desmatamento": {
+        "n_alertas": 115,
+        "area_km2": 13.5553,
+        "area_ha": 1355.53,
+        "ultima_data": "2026-12-02"
+      }
+    },
+    "1500503": {
+      "cod_ibge": "1500503",
+      "municipio": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 748,
+      "area_km2": 332.8351,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 176,
+          "area_km2": 34.2599
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 458,
+          "area_km2": 226.0909
+        },
+        "DEGRADACAO": {
+          "n_alertas": 54,
+          "area_km2": 45.8634
+        },
+        "MINERACAO": {
+          "n_alertas": 52,
+          "area_km2": 5.208
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 12.6196
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 5,
+          "area_km2": 8.3701
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.4232
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 229,
+        "area_km2": 39.8911,
+        "area_ha": 3989.11,
+        "ultima_data": "2026-11-15"
+      }
+    },
+    "1500602": {
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 1407,
+      "area_km2": 598.5795,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 541,
+          "area_km2": 187.5196
+        },
+        "DEGRADACAO": {
+          "n_alertas": 85,
+          "area_km2": 36.9907
+        },
+        "MINERACAO": {
+          "n_alertas": 41,
+          "area_km2": 3.6637
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 7,
+          "area_km2": 1.6518
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 716,
+          "area_km2": 322.1076
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 17,
+          "area_km2": 46.6461
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 589,
+        "area_km2": 192.8351,
+        "area_ha": 19283.51,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1500701": {
+      "cod_ibge": "1500701",
+      "municipio": "Anajás",
+      "mesorregiao": "Marajó",
+      "n_alertas": 22,
+      "area_km2": 13.3963,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.1929
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 21,
+          "area_km2": 13.2034
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.1929,
+        "area_ha": 19.29,
+        "ultima_data": "2026-10-15"
+      }
+    },
+    "1500800": {
+      "cod_ibge": "1500800",
+      "municipio": "Ananindeua",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1500859": {
+      "cod_ibge": "1500859",
+      "municipio": "Anapu",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 209,
+      "area_km2": 42.6551,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 185,
+          "area_km2": 26.2978
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 11,
+          "area_km2": 14.4123
+        },
+        "DEGRADACAO": {
+          "n_alertas": 4,
+          "area_km2": 0.5492
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 6,
+          "area_km2": 0.9734
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 3,
+          "area_km2": 0.4225
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 191,
+        "area_km2": 27.2712,
+        "area_ha": 2727.12,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1500909": {
+      "cod_ibge": "1500909",
+      "municipio": "Augusto Corrêa",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1500958": {
+      "cod_ibge": "1500958",
+      "municipio": "Aurora do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 7,
+      "area_km2": 1.773,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 6,
+          "area_km2": 0.8184
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 0.9546
+        }
+      },
+      "ultima_data": "2026-09-02",
+      "desmatamento": {
+        "n_alertas": 6,
+        "area_km2": 0.8184,
+        "area_ha": 81.84,
+        "ultima_data": "2026-08-18"
+      }
+    },
+    "1501006": {
+      "cod_ibge": "1501006",
+      "municipio": "Aveiro",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 522,
+      "area_km2": 352.1661,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 149,
+          "area_km2": 17.7803
+        },
+        "DEGRADACAO": {
+          "n_alertas": 60,
+          "area_km2": 106.3094
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 15,
+          "area_km2": 65.7794
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 298,
+          "area_km2": 162.2969
+        }
+      },
+      "ultima_data": "2026-11-25",
+      "desmatamento": {
+        "n_alertas": 149,
+        "area_km2": 17.7803,
+        "area_ha": 1778.03,
+        "ultima_data": "2026-11-25"
+      }
+    },
+    "1501105": {
+      "cod_ibge": "1501105",
+      "municipio": "Bagre",
+      "mesorregiao": "Marajó",
+      "n_alertas": 102,
+      "area_km2": 39.5677,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 57,
+          "area_km2": 10.6225
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 6,
+          "area_km2": 8.6788
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 4,
+          "area_km2": 4.3578
+        },
+        "DEGRADACAO": {
+          "n_alertas": 4,
+          "area_km2": 1.7977
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 31,
+          "area_km2": 14.1108
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 57,
+        "area_km2": 10.6225,
+        "area_ha": 1062.25,
+        "ultima_data": "2026-12-03"
+      }
+    },
+    "1501204": {
+      "cod_ibge": "1501204",
+      "municipio": "Baião",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 30,
+      "area_km2": 4.836,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 18,
+          "area_km2": 2.5037
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 4,
+          "area_km2": 0.1029
+        },
+        "DEGRADACAO": {
+          "n_alertas": 4,
+          "area_km2": 1.3901
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 4,
+          "area_km2": 0.8394
+        }
+      },
+      "ultima_data": "2026-11-23",
+      "desmatamento": {
+        "n_alertas": 22,
+        "area_km2": 2.6065,
+        "area_ha": 260.65,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1501253": {
+      "cod_ibge": "1501253",
+      "municipio": "Bannach",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 10,
+      "area_km2": 4.1449,
+      "por_classe": {
+        "MINERACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.1808
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 5,
+          "area_km2": 0.8719
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 1.8016
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 1.2905
+        }
+      },
+      "ultima_data": "2026-09-22",
+      "desmatamento": {
+        "n_alertas": 7,
+        "area_km2": 1.0528,
+        "area_ha": 105.28,
+        "ultima_data": "2026-09-22"
+      }
+    },
+    "1501303": {
+      "cod_ibge": "1501303",
+      "municipio": "Barcarena",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_km2": 0.0683,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0683
+        }
+      },
+      "ultima_data": "2026-06-10",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0683,
+        "area_ha": 6.83,
+        "ultima_data": "2026-06-10"
+      }
+    },
+    "1501402": {
+      "cod_ibge": "1501402",
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 4,
+      "area_km2": 1.4465,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.1204
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 3,
+          "area_km2": 1.3261
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.1204,
+        "area_ha": 12.04,
+        "ultima_data": "2026-06-14"
+      }
+    },
+    "1501451": {
+      "cod_ibge": "1501451",
+      "municipio": "Belterra",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 78,
+      "area_km2": 77.5334,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 6,
+          "area_km2": 0.8448
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 1.5487
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 64,
+          "area_km2": 62.3539
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 6,
+          "area_km2": 12.7859
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 6,
+        "area_km2": 0.8448,
+        "area_ha": 84.48,
+        "ultima_data": "2026-10-16"
+      }
+    },
+    "1501501": {
+      "cod_ibge": "1501501",
+      "municipio": "Benevides",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1501576": {
+      "cod_ibge": "1501576",
+      "municipio": "Bom Jesus do Tocantins",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 21,
+      "area_km2": 2.4065,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 18,
+          "area_km2": 1.7994
+        },
+        "MINERACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.0642
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 0.0002
+        },
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.5427
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 19,
+        "area_km2": 1.8635,
+        "area_ha": 186.35,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1501600": {
+      "cod_ibge": "1501600",
+      "municipio": "Bonito",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1063,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.1063
+        }
+      },
+      "ultima_data": "2026-11-06",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.1063,
+        "area_ha": 10.63,
+        "ultima_data": "2026-11-06"
+      }
+    },
+    "1501709": {
+      "cod_ibge": "1501709",
+      "municipio": "Bragança",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1501725": {
+      "cod_ibge": "1501725",
+      "municipio": "Brasil Novo",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 56,
+      "area_km2": 48.4149,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 30,
+          "area_km2": 4.0052
+        },
+        "DEGRADACAO": {
+          "n_alertas": 12,
+          "area_km2": 20.3118
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 7,
+          "area_km2": 18.1525
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 6,
+          "area_km2": 5.7195
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.2259
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 30,
+        "area_km2": 4.0052,
+        "area_ha": 400.52,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1501758": {
+      "cod_ibge": "1501758",
+      "municipio": "Brejo Grande do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.2417,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.2417
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.2417,
+        "area_ha": 24.17,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1501782": {
+      "cod_ibge": "1501782",
+      "municipio": "Breu Branco",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 31,
+      "area_km2": 3.8568,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 24,
+          "area_km2": 2.3455
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.4926
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 5,
+          "area_km2": 1.0188
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 24,
+        "area_km2": 2.3455,
+        "area_ha": 234.55,
+        "ultima_data": "2026-10-19"
+      }
+    },
+    "1501808": {
+      "cod_ibge": "1501808",
+      "municipio": "Breves",
+      "mesorregiao": "Marajó",
+      "n_alertas": 3,
+      "area_km2": 0.8068,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.4452
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.3617
+        }
+      },
+      "ultima_data": "2026-10-24",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.4452,
+        "area_ha": 44.52,
+        "ultima_data": "2026-09-14"
+      }
+    },
+    "1501907": {
+      "cod_ibge": "1501907",
+      "municipio": "Bujaru",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 4,
+      "area_km2": 0.3723,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 4,
+          "area_km2": 0.3723
+        }
+      },
+      "ultima_data": "2026-09-27",
+      "desmatamento": {
+        "n_alertas": 4,
+        "area_km2": 0.3723,
+        "area_ha": 37.23,
+        "ultima_data": "2026-09-27"
+      }
+    },
+    "1501956": {
+      "cod_ibge": "1501956",
+      "municipio": "Cachoeira do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 222,
+      "area_km2": 46.7369,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.4467
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 129,
+          "area_km2": 19.3732
+        },
+        "MINERACAO": {
+          "n_alertas": 13,
+          "area_km2": 1.188
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 78,
+          "area_km2": 25.7291
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 142,
+        "area_km2": 20.5612,
+        "area_ha": 2056.12,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1502004": {
+      "cod_ibge": "1502004",
+      "municipio": "Cachoeira do Arari",
+      "mesorregiao": "Marajó",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1502103": {
+      "cod_ibge": "1502103",
+      "municipio": "Cametá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 0.7941,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.2647
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 4,
+          "area_km2": 0.5294
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.2647,
+        "area_ha": 26.47,
+        "ultima_data": "2025-12-30"
+      }
+    },
+    "1502152": {
+      "cod_ibge": "1502152",
+      "municipio": "Canaã dos Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 6,
+      "area_km2": 1.0467,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.1567
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 4,
+          "area_km2": 0.89
+        }
+      },
+      "ultima_data": "2026-10-24",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.1567,
+        "area_ha": 15.67,
+        "ultima_data": "2026-05-27"
+      }
+    },
+    "1502202": {
+      "cod_ibge": "1502202",
+      "municipio": "Capanema",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1589,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.1589
+        }
+      },
+      "ultima_data": "2026-01-25",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.1589,
+        "area_ha": 15.89,
+        "ultima_data": "2026-01-25"
+      }
+    },
+    "1502301": {
+      "cod_ibge": "1502301",
+      "municipio": "Capitão Poço",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 22,
+      "area_km2": 9.0709,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 8,
+          "area_km2": 0.8897
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 7,
+          "area_km2": 5.0704
+        },
+        "DEGRADACAO": {
+          "n_alertas": 4,
+          "area_km2": 2.4716
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 3,
+          "area_km2": 0.6392
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 8,
+        "area_km2": 0.8897,
+        "area_ha": 88.97,
+        "ultima_data": "2026-11-06"
+      }
+    },
+    "1502400": {
+      "cod_ibge": "1502400",
+      "municipio": "Castanhal",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1502509": {
+      "cod_ibge": "1502509",
+      "municipio": "Chaves",
+      "mesorregiao": "Marajó",
+      "n_alertas": 57,
+      "area_km2": 33.3684,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 55,
+          "area_km2": 33.027
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.3414
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.3414,
+        "area_ha": 34.14,
+        "ultima_data": "2026-10-19"
+      }
+    },
+    "1502608": {
+      "cod_ibge": "1502608",
+      "municipio": "Colares",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1502707": {
+      "cod_ibge": "1502707",
+      "municipio": "Conceição do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 47,
+      "area_km2": 7.2022,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 41,
+          "area_km2": 5.1363
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.1965
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 4,
+          "area_km2": 1.8695
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 41,
+        "area_km2": 5.1363,
+        "area_ha": 513.63,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1502756": {
+      "cod_ibge": "1502756",
+      "municipio": "Concórdia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 0.5332,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 5,
+          "area_km2": 0.5332
+        }
+      },
+      "ultima_data": "2026-11-11",
+      "desmatamento": {
+        "n_alertas": 5,
+        "area_km2": 0.5332,
+        "area_ha": 53.32,
+        "ultima_data": "2026-11-11"
+      }
+    },
+    "1502764": {
+      "cod_ibge": "1502764",
+      "municipio": "Cumaru do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 146,
+      "area_km2": 30.3798,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 72,
+          "area_km2": 13.3355
+        },
+        "DEGRADACAO": {
+          "n_alertas": 8,
+          "area_km2": 1.4427
+        },
+        "MINERACAO": {
+          "n_alertas": 7,
+          "area_km2": 0.7115
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.6263
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 58,
+          "area_km2": 14.2638
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 80,
+        "area_km2": 14.6732,
+        "area_ha": 1467.32,
+        "ultima_data": "2026-12-03"
+      }
+    },
+    "1502772": {
+      "cod_ibge": "1502772",
+      "municipio": "Curionópolis",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1502806": {
+      "cod_ibge": "1502806",
+      "municipio": "Curralinho",
+      "mesorregiao": "Marajó",
+      "n_alertas": 31,
+      "area_km2": 13.8299,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 31,
+          "area_km2": 13.8299
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1502855": {
+      "cod_ibge": "1502855",
+      "municipio": "Curuá",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 60,
+      "area_km2": 8.5047,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 44,
+          "area_km2": 5.3509
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.0625
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 15,
+          "area_km2": 3.0914
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 45,
+        "area_km2": 5.4134,
+        "area_ha": 541.34,
+        "ultima_data": "2026-11-15"
+      }
+    },
+    "1502905": {
+      "cod_ibge": "1502905",
+      "municipio": "Curuçá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 4,
+      "area_km2": 1.5606,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 4,
+          "area_km2": 1.5606
+        }
+      },
+      "ultima_data": "2026-10-27",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1502939": {
+      "cod_ibge": "1502939",
+      "municipio": "Dom Eliseu",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 152,
+      "area_km2": 107.0545,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 44,
+          "area_km2": 8.8821
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 11,
+          "area_km2": 6.0014
+        },
+        "DEGRADACAO": {
+          "n_alertas": 36,
+          "area_km2": 16.2165
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 57,
+          "area_km2": 72.3576
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 4,
+          "area_km2": 3.5968
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 44,
+        "area_km2": 8.8821,
+        "area_ha": 888.21,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1502954": {
+      "cod_ibge": "1502954",
+      "municipio": "Eldorado do Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 12,
+      "area_km2": 1.3263,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 11,
+          "area_km2": 1.077
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.2493
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 12,
+        "area_km2": 1.3263,
+        "area_ha": 132.63,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1503002": {
+      "cod_ibge": "1503002",
+      "municipio": "Faro",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 84,
+      "area_km2": 58.1274,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 24,
+          "area_km2": 2.3739
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 19,
+          "area_km2": 32.8978
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.0841
+        },
+        "DEGRADACAO": {
+          "n_alertas": 6,
+          "area_km2": 4.0817
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 34,
+          "area_km2": 18.6899
+        }
+      },
+      "ultima_data": "2026-12-02",
+      "desmatamento": {
+        "n_alertas": 25,
+        "area_km2": 2.458,
+        "area_ha": 245.8,
+        "ultima_data": "2026-12-02"
+      }
+    },
+    "1503044": {
+      "cod_ibge": "1503044",
+      "municipio": "Floresta do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 7,
+      "area_km2": 0.5759,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 6,
+          "area_km2": 0.5378
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.0381
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 6,
+        "area_km2": 0.5378,
+        "area_ha": 53.78,
+        "ultima_data": "2026-10-24"
+      }
+    },
+    "1503077": {
+      "cod_ibge": "1503077",
+      "municipio": "Garrafão do Norte",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 38,
+      "area_km2": 5.8282,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 38,
+          "area_km2": 5.8282
+        }
+      },
+      "ultima_data": "2026-11-13",
+      "desmatamento": {
+        "n_alertas": 38,
+        "area_km2": 5.8282,
+        "area_ha": 582.82,
+        "ultima_data": "2026-11-13"
+      }
+    },
+    "1503093": {
+      "cod_ibge": "1503093",
+      "municipio": "Goianésia do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 148,
+      "area_km2": 60.8882,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 56,
+          "area_km2": 7.8137
+        },
+        "DEGRADACAO": {
+          "n_alertas": 43,
+          "area_km2": 25.4078
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 10,
+          "area_km2": 15.8221
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 2,
+          "area_km2": 4.2306
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.0764
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 36,
+          "area_km2": 7.5376
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 57,
+        "area_km2": 7.8901,
+        "area_ha": 789.01,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1503101": {
+      "cod_ibge": "1503101",
+      "municipio": "Gurupá",
+      "mesorregiao": "Marajó",
+      "n_alertas": 117,
+      "area_km2": 93.776,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 3,
+          "area_km2": 0.3171
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 114,
+          "area_km2": 93.4589
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 3,
+        "area_km2": 0.3171,
+        "area_ha": 31.71,
+        "ultima_data": "2026-09-09"
+      }
+    },
+    "1503200": {
+      "cod_ibge": "1503200",
+      "municipio": "Igarapé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0684,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0684
+        }
+      },
+      "ultima_data": "2026-08-08",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0684,
+        "area_ha": 6.84,
+        "ultima_data": "2026-08-08"
+      }
+    },
+    "1503309": {
+      "cod_ibge": "1503309",
+      "municipio": "Igarapé-Miri",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 8,
+      "area_km2": 3.1168,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.4294
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 5,
+          "area_km2": 2.5947
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0927
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0927,
+        "area_ha": 9.27,
+        "ultima_data": "2026-10-21"
+      }
+    },
+    "1503408": {
+      "cod_ibge": "1503408",
+      "municipio": "Inhangapi",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1503457": {
+      "cod_ibge": "1503457",
+      "municipio": "Ipixuna do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 163,
+      "area_km2": 146.2153,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 57,
+          "area_km2": 9.1664
+        },
+        "DEGRADACAO": {
+          "n_alertas": 26,
+          "area_km2": 25.3692
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 50,
+          "area_km2": 21.3458
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 12,
+          "area_km2": 45.0731
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 18,
+          "area_km2": 45.2609
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 57,
+        "area_km2": 9.1664,
+        "area_ha": 916.64,
+        "ultima_data": "2026-12-01"
+      }
+    },
+    "1503507": {
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1961,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0947
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.1014
+        }
+      },
+      "ultima_data": "2026-10-29",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0947,
+        "area_ha": 9.47,
+        "ultima_data": "2026-01-25"
+      }
+    },
+    "1503606": {
+      "cod_ibge": "1503606",
+      "municipio": "Itaituba",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 861,
+      "area_km2": 258.2517,
+      "por_classe": {
+        "MINERACAO": {
+          "n_alertas": 289,
+          "area_km2": 21.7628
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 265,
+          "area_km2": 65.0864
+        },
+        "DEGRADACAO": {
+          "n_alertas": 28,
+          "area_km2": 17.913
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 32,
+          "area_km2": 62.2289
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 247,
+          "area_km2": 91.2606
+        }
+      },
+      "ultima_data": "2026-11-25",
+      "desmatamento": {
+        "n_alertas": 554,
+        "area_km2": 86.8492,
+        "area_ha": 8684.92,
+        "ultima_data": "2026-11-25"
+      }
+    },
+    "1503705": {
+      "cod_ibge": "1503705",
+      "municipio": "Itupiranga",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 33,
+      "area_km2": 3.7037,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 29,
+          "area_km2": 2.9089
+        },
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.2091
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 3,
+          "area_km2": 0.5858
+        }
+      },
+      "ultima_data": "2026-11-04",
+      "desmatamento": {
+        "n_alertas": 32,
+        "area_km2": 3.4947,
+        "area_ha": 349.47,
+        "ultima_data": "2026-11-04"
+      }
+    },
+    "1503754": {
+      "cod_ibge": "1503754",
+      "municipio": "Jacareacanga",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 374,
+      "area_km2": 111.3517,
+      "por_classe": {
+        "MINERACAO": {
+          "n_alertas": 84,
+          "area_km2": 6.4079
+        },
+        "DEGRADACAO": {
+          "n_alertas": 19,
+          "area_km2": 6.2795
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 121,
+          "area_km2": 22.8938
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 143,
+          "area_km2": 69.0997
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 3,
+          "area_km2": 0.8926
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 3,
+          "area_km2": 4.5629
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 1.2153
+        }
+      },
+      "ultima_data": "2026-12-02",
+      "desmatamento": {
+        "n_alertas": 208,
+        "area_km2": 30.1943,
+        "area_ha": 3019.43,
+        "ultima_data": "2026-11-27"
+      }
+    },
+    "1503804": {
+      "cod_ibge": "1503804",
+      "municipio": "Jacundá",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 4,
+      "area_km2": 0.3434,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 4,
+          "area_km2": 0.3434
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 4,
+        "area_km2": 0.3434,
+        "area_ha": 34.34,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1503903": {
+      "cod_ibge": "1503903",
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 527,
+      "area_km2": 548.6088,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 44,
+          "area_km2": 5.2816
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 412,
+          "area_km2": 408.1951
+        },
+        "DEGRADACAO": {
+          "n_alertas": 27,
+          "area_km2": 40.3466
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 36,
+          "area_km2": 83.2577
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 5,
+          "area_km2": 11.1266
+        },
+        "MINERACAO": {
+          "n_alertas": 3,
+          "area_km2": 0.4011
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 47,
+        "area_km2": 5.6828,
+        "area_ha": 568.28,
+        "ultima_data": "2026-11-17"
+      }
+    },
+    "1504000": {
+      "cod_ibge": "1504000",
+      "municipio": "Limoeiro do Ajuru",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1504059": {
+      "cod_ibge": "1504059",
+      "municipio": "Mãe do Rio",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1504109": {
+      "cod_ibge": "1504109",
+      "municipio": "Magalhães Barata",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0008,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0008
+        }
+      },
+      "ultima_data": "2026-09-02",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0008,
+        "area_ha": 0.08,
+        "ultima_data": "2026-09-02"
+      }
+    },
+    "1504208": {
+      "cod_ibge": "1504208",
+      "municipio": "Marabá",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 78,
+      "area_km2": 13.7578,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 64,
+          "area_km2": 8.2201
+        },
+        "DEGRADACAO": {
+          "n_alertas": 4,
+          "area_km2": 0.4991
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 2,
+          "area_km2": 0.2728
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 2.9448
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 7,
+          "area_km2": 1.8211
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 66,
+        "area_km2": 8.4929,
+        "area_ha": 849.29,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1504307": {
+      "cod_ibge": "1504307",
+      "municipio": "Maracanã",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.2421,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.2421
+        }
+      },
+      "ultima_data": "2026-09-02",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.2421,
+        "area_ha": 24.21,
+        "ultima_data": "2026-09-02"
+      }
+    },
+    "1504406": {
+      "cod_ibge": "1504406",
+      "municipio": "Marapanim",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 1.057,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.3111
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 4,
+          "area_km2": 0.7459
+        }
+      },
+      "ultima_data": "2026-11-13",
+      "desmatamento": {
+        "n_alertas": 4,
+        "area_km2": 0.7459,
+        "area_ha": 74.59,
+        "ultima_data": "2026-11-13"
+      }
+    },
+    "1504422": {
+      "cod_ibge": "1504422",
+      "municipio": "Marituba",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1504455": {
+      "cod_ibge": "1504455",
+      "municipio": "Medicilândia",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 154,
+      "area_km2": 69.4539,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 113,
+          "area_km2": 15.7761
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 4,
+          "area_km2": 2.2774
+        },
+        "DEGRADACAO": {
+          "n_alertas": 25,
+          "area_km2": 26.1274
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.1582
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 4,
+          "area_km2": 11.7562
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 7,
+          "area_km2": 13.3586
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 114,
+        "area_km2": 15.9342,
+        "area_ha": 1593.42,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1504505": {
+      "cod_ibge": "1504505",
+      "municipio": "Melgaço",
+      "mesorregiao": "Marajó",
+      "n_alertas": 14,
+      "area_km2": 9.3978,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 12,
+          "area_km2": 5.7507
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 3.6471
+        }
+      },
+      "ultima_data": "2026-11-15",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1504604": {
+      "cod_ibge": "1504604",
+      "municipio": "Mocajuba",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 13,
+      "area_km2": 2.3245,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 13,
+          "area_km2": 2.3245
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 13,
+        "area_km2": 2.3245,
+        "area_ha": 232.45,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1504703": {
+      "cod_ibge": "1504703",
+      "municipio": "Moju",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 276,
+      "area_km2": 86.2397,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 179,
+          "area_km2": 28.3843
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 66,
+          "area_km2": 39.6232
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 7,
+          "area_km2": 0.883
+        },
+        "DEGRADACAO": {
+          "n_alertas": 21,
+          "area_km2": 12.1732
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 2,
+          "area_km2": 3.3634
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 1.8125
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 186,
+        "area_km2": 29.2673,
+        "area_ha": 2926.73,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1504752": {
+      "cod_ibge": "1504752",
+      "municipio": "Mojuí dos Campos",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1504802": {
+      "cod_ibge": "1504802",
+      "municipio": "Monte Alegre",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 366,
+      "area_km2": 141.1639,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 17,
+          "area_km2": 7.3221
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 192,
+          "area_km2": 27.3436
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 3,
+          "area_km2": 0.3592
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 154,
+          "area_km2": 106.1391
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 195,
+        "area_km2": 27.7027,
+        "area_ha": 2770.27,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1504901": {
+      "cod_ibge": "1504901",
+      "municipio": "Muaná",
+      "mesorregiao": "Marajó",
+      "n_alertas": 2,
+      "area_km2": 1.5327,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 1.3735
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.1592
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.1592,
+        "area_ha": 15.92,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1504950": {
+      "cod_ibge": "1504950",
+      "municipio": "Nova Esperança do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 30,
+      "area_km2": 5.4758,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 19,
+          "area_km2": 1.9246
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 2.2212
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 9,
+          "area_km2": 1.3301
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 19,
+        "area_km2": 1.9246,
+        "area_ha": 192.46,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1504976": {
+      "cod_ibge": "1504976",
+      "municipio": "Nova Ipixuna",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 4,
+      "area_km2": 0.343,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 4,
+          "area_km2": 0.343
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 4,
+        "area_km2": 0.343,
+        "area_ha": 34.3,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1505007": {
+      "cod_ibge": "1505007",
+      "municipio": "Nova Timboteua",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1904,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.1904
+        }
+      },
+      "ultima_data": "2026-11-08",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.1904,
+        "area_ha": 19.04,
+        "ultima_data": "2026-11-08"
+      }
+    },
+    "1505031": {
+      "cod_ibge": "1505031",
+      "municipio": "Novo Progresso",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 507,
+      "area_km2": 140.9558,
+      "por_classe": {
+        "MINERACAO": {
+          "n_alertas": 76,
+          "area_km2": 6.075
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 139,
+          "area_km2": 33.6677
+        },
+        "DEGRADACAO": {
+          "n_alertas": 23,
+          "area_km2": 12.9564
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 6,
+          "area_km2": 4.7926
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 257,
+          "area_km2": 68.8122
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 4,
+          "area_km2": 14.191
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 2,
+          "area_km2": 0.4609
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 217,
+        "area_km2": 40.2036,
+        "area_ha": 4020.36,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1505064": {
+      "cod_ibge": "1505064",
+      "municipio": "Novo Repartimento",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 173,
+      "area_km2": 43.5063,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 167,
+          "area_km2": 42.441
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 3,
+          "area_km2": 0.6711
+        },
+        "MINERACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.0665
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.3277
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 171,
+        "area_km2": 43.1786,
+        "area_ha": 4317.86,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1505106": {
+      "cod_ibge": "1505106",
+      "municipio": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 399,
+      "area_km2": 114.0272,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 176,
+          "area_km2": 18.8006
+        },
+        "DEGRADACAO": {
+          "n_alertas": 10,
+          "area_km2": 3.5926
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 210,
+          "area_km2": 87.0864
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 3,
+          "area_km2": 4.5475
+        }
+      },
+      "ultima_data": "2026-12-02",
+      "desmatamento": {
+        "n_alertas": 176,
+        "area_km2": 18.8006,
+        "area_ha": 1880.06,
+        "ultima_data": "2026-12-02"
+      }
+    },
+    "1505205": {
+      "cod_ibge": "1505205",
+      "municipio": "Oeiras do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 20,
+      "area_km2": 3.9417,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 7,
+          "area_km2": 0.9801
+        },
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.479
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 12,
+          "area_km2": 2.4825
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 7,
+        "area_km2": 0.9801,
+        "area_ha": 98.01,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1505304": {
+      "cod_ibge": "1505304",
+      "municipio": "Oriximiná",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 273,
+      "area_km2": 82.1361,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 82,
+          "area_km2": 9.0414
+        },
+        "DEGRADACAO": {
+          "n_alertas": 10,
+          "area_km2": 5.7478
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.0645
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 4.5605
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 177,
+          "area_km2": 61.4981
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 1,
+          "area_km2": 1.2237
+        }
+      },
+      "ultima_data": "2026-12-02",
+      "desmatamento": {
+        "n_alertas": 83,
+        "area_km2": 9.1059,
+        "area_ha": 910.59,
+        "ultima_data": "2026-12-02"
+      }
+    },
+    "1505403": {
+      "cod_ibge": "1505403",
+      "municipio": "Ourém",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.2631,
+      "por_classe": {
+        "MINERACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.1064
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.1567
+        }
+      },
+      "ultima_data": "2026-11-06",
+      "desmatamento": {
+        "n_alertas": 3,
+        "area_km2": 0.2631,
+        "area_ha": 26.31,
+        "ultima_data": "2026-11-06"
+      }
+    },
+    "1505437": {
+      "cod_ibge": "1505437",
+      "municipio": "Ourilândia do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 63,
+      "area_km2": 19.8867,
+      "por_classe": {
+        "MINERACAO": {
+          "n_alertas": 15,
+          "area_km2": 1.177
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 14,
+          "area_km2": 1.4436
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 32,
+          "area_km2": 17.0088
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.2573
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 29,
+        "area_km2": 2.6206,
+        "area_ha": 262.06,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1505486": {
+      "cod_ibge": "1505486",
+      "municipio": "Pacajá",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 305,
+      "area_km2": 50.7973,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 272,
+          "area_km2": 40.1389
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 5,
+          "area_km2": 1.0329
+        },
+        "DEGRADACAO": {
+          "n_alertas": 10,
+          "area_km2": 1.9092
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 2.8374
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 16,
+          "area_km2": 4.8789
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 277,
+        "area_km2": 41.1718,
+        "area_ha": 4117.18,
+        "ultima_data": "2026-12-03"
+      }
+    },
+    "1505494": {
+      "cod_ibge": "1505494",
+      "municipio": "Palestina do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1422,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.1422
+        }
+      },
+      "ultima_data": "2026-07-29",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1505502": {
+      "cod_ibge": "1505502",
+      "municipio": "Paragominas",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 296,
+      "area_km2": 313.6372,
+      "por_classe": {
+        "CS_GEOMETRICO": {
+          "n_alertas": 56,
+          "area_km2": 120.356
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 135,
+          "area_km2": 28.6369
+        },
+        "DEGRADACAO": {
+          "n_alertas": 64,
+          "area_km2": 77.3733
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 36,
+          "area_km2": 86.3696
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 5,
+          "area_km2": 0.9014
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 135,
+        "area_km2": 28.6369,
+        "area_ha": 2863.69,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1505536": {
+      "cod_ibge": "1505536",
+      "municipio": "Parauapebas",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 18,
+      "area_km2": 4.2477,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 9,
+          "area_km2": 0.9503
+        },
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.2452
+        },
+        "MINERACAO": {
+          "n_alertas": 4,
+          "area_km2": 0.5359
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 4,
+          "area_km2": 2.5163
+        }
+      },
+      "ultima_data": "2026-11-23",
+      "desmatamento": {
+        "n_alertas": 13,
+        "area_km2": 1.4862,
+        "area_ha": 148.62,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1505551": {
+      "cod_ibge": "1505551",
+      "municipio": "Pau D'Arco",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 14,
+      "area_km2": 1.2945,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 14,
+          "area_km2": 1.2945
+        }
+      },
+      "ultima_data": "2026-10-24",
+      "desmatamento": {
+        "n_alertas": 14,
+        "area_km2": 1.2945,
+        "area_ha": 129.45,
+        "ultima_data": "2026-10-24"
+      }
+    },
+    "1505601": {
+      "cod_ibge": "1505601",
+      "municipio": "Peixe-Boi",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.3573,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.3573
+        }
+      },
+      "ultima_data": "2026-11-08",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.3573,
+        "area_ha": 35.73,
+        "ultima_data": "2026-11-08"
+      }
+    },
+    "1505635": {
+      "cod_ibge": "1505635",
+      "municipio": "Piçarra",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 7,
+      "area_km2": 0.638,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 5,
+          "area_km2": 0.4893
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.1487
+        }
+      },
+      "ultima_data": "2026-09-12",
+      "desmatamento": {
+        "n_alertas": 5,
+        "area_km2": 0.4893,
+        "area_ha": 48.93,
+        "ultima_data": "2026-09-12"
+      }
+    },
+    "1505650": {
+      "cod_ibge": "1505650",
+      "municipio": "Placas",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 309,
+      "area_km2": 157.9443,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 89,
+          "area_km2": 15.1848
+        },
+        "DEGRADACAO": {
+          "n_alertas": 3,
+          "area_km2": 1.7643
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 4,
+          "area_km2": 0.5236
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 2.819
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 211,
+          "area_km2": 137.6526
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 93,
+        "area_km2": 15.7084,
+        "area_ha": 1570.84,
+        "ultima_data": "2026-11-25"
+      }
+    },
+    "1505700": {
+      "cod_ibge": "1505700",
+      "municipio": "Ponta de Pedras",
+      "mesorregiao": "Marajó",
+      "n_alertas": 16,
+      "area_km2": 6.2928,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 16,
+          "area_km2": 6.2928
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1505809": {
+      "cod_ibge": "1505809",
+      "municipio": "Portel",
+      "mesorregiao": "Marajó",
+      "n_alertas": 628,
+      "area_km2": 490.1945,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 393,
+          "area_km2": 78.6332
+        },
+        "DEGRADACAO": {
+          "n_alertas": 102,
+          "area_km2": 228.4434
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 57,
+          "area_km2": 108.8085
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 6,
+          "area_km2": 1.58
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 23,
+          "area_km2": 58.0614
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 47,
+          "area_km2": 14.668
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 399,
+        "area_km2": 80.2132,
+        "area_ha": 8021.32,
+        "ultima_data": "2026-12-03"
+      }
+    },
+    "1505908": {
+      "cod_ibge": "1505908",
+      "municipio": "Porto de Moz",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 90,
+      "area_km2": 48.2235,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 49,
+          "area_km2": 5.0383
+        },
+        "DEGRADACAO": {
+          "n_alertas": 10,
+          "area_km2": 6.9601
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 11,
+          "area_km2": 22.1463
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 9,
+          "area_km2": 8.3958
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 11,
+          "area_km2": 5.683
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 49,
+        "area_km2": 5.0383,
+        "area_ha": 503.83,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1506005": {
+      "cod_ibge": "1506005",
+      "municipio": "Prainha",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 382,
+      "area_km2": 232.3927,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 179,
+          "area_km2": 25.9364
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 31,
+          "area_km2": 69.9654
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 3,
+          "area_km2": 0.8487
+        },
+        "DEGRADACAO": {
+          "n_alertas": 23,
+          "area_km2": 31.7907
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 145,
+          "area_km2": 102.4976
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 1.354
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 182,
+        "area_km2": 26.7851,
+        "area_ha": 2678.51,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1506104": {
+      "cod_ibge": "1506104",
+      "municipio": "Primavera",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.2164,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.2164
+        }
+      },
+      "ultima_data": "2026-11-06",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.2164,
+        "area_ha": 21.64,
+        "ultima_data": "2026-11-06"
+      }
+    },
+    "1506112": {
+      "cod_ibge": "1506112",
+      "municipio": "Quatipuru",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1396,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.07
+        },
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.0696
+        }
+      },
+      "ultima_data": "2025-12-31",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.07,
+        "area_ha": 7.0,
+        "ultima_data": "2025-12-31"
+      }
+    },
+    "1506138": {
+      "cod_ibge": "1506138",
+      "municipio": "Redenção",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.9597,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.946
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0137
+        }
+      },
+      "ultima_data": "2025-12-26",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0137,
+        "area_ha": 1.37,
+        "ultima_data": "2025-12-26"
+      }
+    },
+    "1506161": {
+      "cod_ibge": "1506161",
+      "municipio": "Rio Maria",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 35,
+      "area_km2": 6.7918,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 12,
+          "area_km2": 1.288
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 23,
+          "area_km2": 5.5038
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 12,
+        "area_km2": 1.288,
+        "area_ha": 128.8,
+        "ultima_data": "2026-09-27"
+      }
+    },
+    "1506187": {
+      "cod_ibge": "1506187",
+      "municipio": "Rondon do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 304,
+      "area_km2": 137.3826,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 128,
+          "area_km2": 17.6639
+        },
+        "DEGRADACAO": {
+          "n_alertas": 123,
+          "area_km2": 70.8196
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 26,
+          "area_km2": 43.5361
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 2,
+          "area_km2": 1.1098
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 1,
+          "area_km2": 0.3824
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 24,
+          "area_km2": 3.8708
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 130,
+        "area_km2": 18.7737,
+        "area_ha": 1877.37,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1506195": {
+      "cod_ibge": "1506195",
+      "municipio": "Rurópolis",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 248,
+      "area_km2": 75.5323,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 145,
+          "area_km2": 24.8396
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 2,
+          "area_km2": 0.5389
+        },
+        "DEGRADACAO": {
+          "n_alertas": 5,
+          "area_km2": 0.8319
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 96,
+          "area_km2": 49.3218
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 147,
+        "area_km2": 25.3785,
+        "area_ha": 2537.85,
+        "ultima_data": "2026-11-25"
+      }
+    },
+    "1506203": {
+      "cod_ibge": "1506203",
+      "municipio": "Salinópolis",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.3473,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 3,
+          "area_km2": 0.3473
+        }
+      },
+      "ultima_data": "2026-09-02",
+      "desmatamento": {
+        "n_alertas": 3,
+        "area_km2": 0.3473,
+        "area_ha": 34.73,
+        "ultima_data": "2026-09-02"
+      }
+    },
+    "1506302": {
+      "cod_ibge": "1506302",
+      "municipio": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "n_alertas": 2,
+      "area_km2": 0.1904,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.069
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.1214
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.069,
+        "area_ha": 6.9,
+        "ultima_data": "2026-01-20"
+      }
+    },
+    "1506351": {
+      "cod_ibge": "1506351",
+      "municipio": "Santa Bárbara do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_km2": 0.0752,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0752
+        }
+      },
+      "ultima_data": "2026-06-18",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0752,
+        "area_ha": 7.52,
+        "ultima_data": "2026-06-18"
+      }
+    },
+    "1506401": {
+      "cod_ibge": "1506401",
+      "municipio": "Santa Cruz do Arari",
+      "mesorregiao": "Marajó",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1506500": {
+      "cod_ibge": "1506500",
+      "municipio": "Santa Izabel do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 2,
+      "area_km2": 0.1559,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.1559
+        }
+      },
+      "ultima_data": "2026-10-19",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.1559,
+        "area_ha": 15.59,
+        "ultima_data": "2026-10-19"
+      }
+    },
+    "1506559": {
+      "cod_ibge": "1506559",
+      "municipio": "Santa Luzia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0687,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0687
+        }
+      },
+      "ultima_data": "2026-11-23",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0687,
+        "area_ha": 6.87,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1506583": {
+      "cod_ibge": "1506583",
+      "municipio": "Santa Maria das Barreiras",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 207,
+      "area_km2": 33.9742,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 130,
+          "area_km2": 18.9834
+        },
+        "MINERACAO": {
+          "n_alertas": 4,
+          "area_km2": 0.1145
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 7,
+          "area_km2": 2.3306
+        },
+        "DEGRADACAO": {
+          "n_alertas": 6,
+          "area_km2": 1.2876
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 60,
+          "area_km2": 11.258
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 141,
+        "area_km2": 21.4286,
+        "area_ha": 2142.86,
+        "ultima_data": "2026-12-01"
+      }
+    },
+    "1506609": {
+      "cod_ibge": "1506609",
+      "municipio": "Santa Maria do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1506708": {
+      "cod_ibge": "1506708",
+      "municipio": "Santana do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 113,
+      "area_km2": 20.3121,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 58,
+          "area_km2": 6.4939
+        },
+        "MINERACAO": {
+          "n_alertas": 7,
+          "area_km2": 0.6697
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 46,
+          "area_km2": 12.8976
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.2509
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 65,
+        "area_km2": 7.1636,
+        "area_ha": 716.36,
+        "ultima_data": "2026-12-03"
+      }
+    },
+    "1506807": {
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 832,
+      "area_km2": 1022.2037,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 87,
+          "area_km2": 23.9383
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 632,
+          "area_km2": 852.2848
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 19,
+          "area_km2": 25.6076
+        },
+        "DEGRADACAO": {
+          "n_alertas": 67,
+          "area_km2": 82.3589
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 9,
+          "area_km2": 2.0722
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 18,
+          "area_km2": 35.9419
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 96,
+        "area_km2": 26.0105,
+        "area_ha": 2601.05,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1506906": {
+      "cod_ibge": "1506906",
+      "municipio": "Santarém Novo",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1253,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.1253
+        }
+      },
+      "ultima_data": "2025-12-31",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.1253,
+        "area_ha": 12.53,
+        "ultima_data": "2025-12-31"
+      }
+    },
+    "1507003": {
+      "cod_ibge": "1507003",
+      "municipio": "Santo Antônio do Tauá",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1507102": {
+      "cod_ibge": "1507102",
+      "municipio": "São Caetano de Odivelas",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1507151": {
+      "cod_ibge": "1507151",
+      "municipio": "São Domingos do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.2893,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 3,
+          "area_km2": 0.2893
+        }
+      },
+      "ultima_data": "2026-09-09",
+      "desmatamento": {
+        "n_alertas": 3,
+        "area_km2": 0.2893,
+        "area_ha": 28.93,
+        "ultima_data": "2026-09-09"
+      }
+    },
+    "1507201": {
+      "cod_ibge": "1507201",
+      "municipio": "São Domingos do Capim",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 16,
+      "area_km2": 3.4681,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 13,
+          "area_km2": 1.8331
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 0.4564
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 2,
+          "area_km2": 1.1786
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 13,
+        "area_km2": 1.8331,
+        "area_ha": 183.31,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1507300": {
+      "cod_ibge": "1507300",
+      "municipio": "São Félix do Xingu",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1133,
+      "area_km2": 400.6173,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 519,
+          "area_km2": 121.0237
+        },
+        "DEGRADACAO": {
+          "n_alertas": 97,
+          "area_km2": 36.4129
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 10,
+          "area_km2": 2.0238
+        },
+        "MINERACAO": {
+          "n_alertas": 3,
+          "area_km2": 0.3395
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 502,
+          "area_km2": 238.4065
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 2,
+          "area_km2": 2.4109
+        }
+      },
+      "ultima_data": "2026-12-03",
+      "desmatamento": {
+        "n_alertas": 532,
+        "area_km2": 123.387,
+        "area_ha": 12338.7,
+        "ultima_data": "2026-12-03"
+      }
+    },
+    "1507409": {
+      "cod_ibge": "1507409",
+      "municipio": "São Francisco do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.319,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.2249
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0941
+        }
+      },
+      "ultima_data": "2026-08-18",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0941,
+        "area_ha": 9.41,
+        "ultima_data": "2026-08-18"
+      }
+    },
+    "1507458": {
+      "cod_ibge": "1507458",
+      "municipio": "São Geraldo do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0028,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 1,
+          "area_km2": 0.0028
+        }
+      },
+      "ultima_data": "2026-01-25",
+      "desmatamento": {
+        "n_alertas": 1,
+        "area_km2": 0.0028,
+        "area_ha": 0.28,
+        "ultima_data": "2026-01-25"
+      }
+    },
+    "1507466": {
+      "cod_ibge": "1507466",
+      "municipio": "São João da Ponta",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1664,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.1664
+        }
+      },
+      "ultima_data": "2026-06-14",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.1664,
+        "area_ha": 16.64,
+        "ultima_data": "2026-06-14"
+      }
+    },
+    "1507474": {
+      "cod_ibge": "1507474",
+      "municipio": "São João de Pirabas",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.2701,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.1822
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.0879
+        }
+      },
+      "ultima_data": "2026-11-06",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.0879,
+        "area_ha": 8.79,
+        "ultima_data": "2026-11-06"
+      }
+    },
+    "1507508": {
+      "cod_ibge": "1507508",
+      "municipio": "São João do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 11,
+      "area_km2": 1.6403,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 10,
+          "area_km2": 1.5284
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.1119
+        }
+      },
+      "ultima_data": "2026-10-07",
+      "desmatamento": {
+        "n_alertas": 10,
+        "area_km2": 1.5284,
+        "area_ha": 152.84,
+        "ultima_data": "2026-10-07"
+      }
+    },
+    "1507607": {
+      "cod_ibge": "1507607",
+      "municipio": "São Miguel do Guamá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 8,
+      "area_km2": 1.2567,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.4694
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 3,
+          "area_km2": 0.3717
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 3,
+          "area_km2": 0.319
+        },
+        "MINERACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.0967
+        }
+      },
+      "ultima_data": "2026-11-06",
+      "desmatamento": {
+        "n_alertas": 4,
+        "area_km2": 0.4684,
+        "area_ha": 46.84,
+        "ultima_data": "2026-11-06"
+      }
+    },
+    "1507706": {
+      "cod_ibge": "1507706",
+      "municipio": "São Sebastião da Boa Vista",
+      "mesorregiao": "Marajó",
+      "n_alertas": 20,
+      "area_km2": 16.9261,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 20,
+          "area_km2": 16.9261
+        }
+      },
+      "ultima_data": "2026-11-26",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1507755": {
+      "cod_ibge": "1507755",
+      "municipio": "Sapucaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1507805": {
+      "cod_ibge": "1507805",
+      "municipio": "Senador José Porfírio",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 199,
+      "area_km2": 30.8532,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 177,
+          "area_km2": 22.3016
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 5,
+          "area_km2": 0.7389
+        },
+        "DEGRADACAO": {
+          "n_alertas": 6,
+          "area_km2": 1.6119
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 11,
+          "area_km2": 6.2007
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 182,
+        "area_km2": 23.0405,
+        "area_ha": 2304.05,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1507904": {
+      "cod_ibge": "1507904",
+      "municipio": "Soure",
+      "mesorregiao": "Marajó",
+      "n_alertas": 13,
+      "area_km2": 3.3072,
+      "por_classe": {
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 13,
+          "area_km2": 3.3072
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1507953": {
+      "cod_ibge": "1507953",
+      "municipio": "Tailândia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 265,
+      "area_km2": 94.8342,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 105,
+          "area_km2": 14.0902
+        },
+        "DEGRADACAO": {
+          "n_alertas": 14,
+          "area_km2": 13.3302
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 4,
+          "area_km2": 0.5638
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 141,
+          "area_km2": 63.0362
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 3.8138
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 109,
+        "area_km2": 14.654,
+        "area_ha": 1465.4,
+        "ultima_data": "2026-12-01"
+      }
+    },
+    "1507961": {
+      "cod_ibge": "1507961",
+      "municipio": "Terra Alta",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1507979": {
+      "cod_ibge": "1507979",
+      "municipio": "Terra Santa",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 58,
+      "area_km2": 23.2724,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 42,
+          "area_km2": 4.2058
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 1,
+          "area_km2": 0.1219
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 9,
+          "area_km2": 2.6245
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 3,
+          "area_km2": 15.0555
+        },
+        "MINERACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.2023
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 1.0624
+        }
+      },
+      "ultima_data": "2026-12-02",
+      "desmatamento": {
+        "n_alertas": 44,
+        "area_km2": 4.53,
+        "area_ha": 453.0,
+        "ultima_data": "2026-11-22"
+      }
+    },
+    "1508001": {
+      "cod_ibge": "1508001",
+      "municipio": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 122,
+      "area_km2": 121.8317,
+      "por_classe": {
+        "DEGRADACAO": {
+          "n_alertas": 37,
+          "area_km2": 46.5899
+        },
+        "DESMATAMENTO_CR": {
+          "n_alertas": 50,
+          "area_km2": 7.8385
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 2,
+          "area_km2": 0.354
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 4,
+          "area_km2": 13.2144
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 15,
+          "area_km2": 48.8231
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 14,
+          "area_km2": 5.0117
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 52,
+        "area_km2": 8.1925,
+        "area_ha": 819.25,
+        "ultima_data": "2026-12-01"
+      }
+    },
+    "1508035": {
+      "cod_ibge": "1508035",
+      "municipio": "Tracuateua",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 0,
+      "area_km2": 0.0,
+      "por_classe": {},
+      "ultima_data": null,
+      "desmatamento": {
+        "n_alertas": 0,
+        "area_km2": 0.0,
+        "area_ha": 0.0,
+        "ultima_data": null
+      }
+    },
+    "1508050": {
+      "cod_ibge": "1508050",
+      "municipio": "Trairão",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 188,
+      "area_km2": 68.2883,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 112,
+          "area_km2": 20.8587
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 5,
+          "area_km2": 1.2236
+        },
+        "MINERACAO": {
+          "n_alertas": 9,
+          "area_km2": 0.8062
+        },
+        "DEGRADACAO": {
+          "n_alertas": 8,
+          "area_km2": 3.6032
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 17,
+          "area_km2": 31.722
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 37,
+          "area_km2": 10.0747
+        }
+      },
+      "ultima_data": "2026-11-25",
+      "desmatamento": {
+        "n_alertas": 126,
+        "area_km2": 22.8885,
+        "area_ha": 2288.85,
+        "ultima_data": "2026-11-25"
+      }
+    },
+    "1508084": {
+      "cod_ibge": "1508084",
+      "municipio": "Tucumã",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1884,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.1884
+        }
+      },
+      "ultima_data": "2026-09-16",
+      "desmatamento": {
+        "n_alertas": 2,
+        "area_km2": 0.1884,
+        "area_ha": 18.84,
+        "ultima_data": "2026-09-16"
+      }
+    },
+    "1508100": {
+      "cod_ibge": "1508100",
+      "municipio": "Tucuruí",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 10,
+      "area_km2": 1.5801,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 9,
+          "area_km2": 1.0067
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.5733
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 9,
+        "area_km2": 1.0067,
+        "area_ha": 100.67,
+        "ultima_data": "2026-11-28"
+      }
+    },
+    "1508126": {
+      "cod_ibge": "1508126",
+      "municipio": "Ulianópolis",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 70,
+      "area_km2": 31.315,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 28,
+          "area_km2": 2.9727
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 33,
+          "area_km2": 22.2233
+        },
+        "DEGRADACAO": {
+          "n_alertas": 8,
+          "area_km2": 5.0083
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 1,
+          "area_km2": 1.1107
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 28,
+        "area_km2": 2.9727,
+        "area_ha": 297.27,
+        "ultima_data": "2026-11-26"
+      }
+    },
+    "1508159": {
+      "cod_ibge": "1508159",
+      "municipio": "Uruará",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 601,
+      "area_km2": 563.9105,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 160,
+          "area_km2": 31.1008
+        },
+        "DEGRADACAO": {
+          "n_alertas": 25,
+          "area_km2": 18.0267
+        },
+        "DESMATAMENTO_VEG": {
+          "n_alertas": 4,
+          "area_km2": 1.1818
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 15,
+          "area_km2": 21.9512
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 397,
+          "area_km2": 491.65
+        }
+      },
+      "ultima_data": "2026-11-28",
+      "desmatamento": {
+        "n_alertas": 164,
+        "area_km2": 32.2826,
+        "area_ha": 3228.26,
+        "ultima_data": "2026-11-23"
+      }
+    },
+    "1508209": {
+      "cod_ibge": "1508209",
+      "municipio": "Vigia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.3132,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 2,
+          "area_km2": 0.2083
+        },
+        "MINERACAO": {
+          "n_alertas": 1,
+          "area_km2": 0.1049
+        }
+      },
+      "ultima_data": "2026-11-16",
+      "desmatamento": {
+        "n_alertas": 3,
+        "area_km2": 0.3132,
+        "area_ha": 31.32,
+        "ultima_data": "2026-11-16"
+      }
+    },
+    "1508308": {
+      "cod_ibge": "1508308",
+      "municipio": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 37,
+      "area_km2": 5.5576,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 29,
+          "area_km2": 4.2736
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 8,
+          "area_km2": 1.284
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 29,
+        "area_km2": 4.2736,
+        "area_ha": 427.36,
+        "ultima_data": "2026-11-21"
+      }
+    },
+    "1508357": {
+      "cod_ibge": "1508357",
+      "municipio": "Vitória do Xingu",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 18,
+      "area_km2": 26.0561,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 7,
+          "area_km2": 0.924
+        },
+        "CS_GEOMETRICO": {
+          "n_alertas": 7,
+          "area_km2": 20.0097
+        },
+        "CS_DESORDENADO": {
+          "n_alertas": 1,
+          "area_km2": 3.9324
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 1.0979
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.0921
+        }
+      },
+      "ultima_data": "2026-11-30",
+      "desmatamento": {
+        "n_alertas": 7,
+        "area_km2": 0.924,
+        "area_ha": 92.4,
+        "ultima_data": "2026-11-30"
+      }
+    },
+    "1508407": {
+      "cod_ibge": "1508407",
+      "municipio": "Xinguara",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 12,
+      "area_km2": 1.8518,
+      "por_classe": {
+        "DESMATAMENTO_CR": {
+          "n_alertas": 9,
+          "area_km2": 0.7826
+        },
+        "DEGRADACAO": {
+          "n_alertas": 2,
+          "area_km2": 0.9799
+        },
+        "CICATRIZ_DE_QUEIMADA": {
+          "n_alertas": 1,
+          "area_km2": 0.0893
+        }
+      },
+      "ultima_data": "2026-12-01",
+      "desmatamento": {
+        "n_alertas": 9,
+        "area_km2": 0.7826,
+        "area_ha": 78.26,
+        "ultima_data": "2026-12-01"
+      }
+    }
+  },
+  "ranking_municipios": [
+    {
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 1407,
+      "area_km2": 598.5795
+    },
+    {
+      "cod_ibge": "1507300",
+      "municipio": "São Félix do Xingu",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1133,
+      "area_km2": 400.6173
+    },
+    {
+      "cod_ibge": "1503606",
+      "municipio": "Itaituba",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 861,
+      "area_km2": 258.2517
+    },
+    {
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 832,
+      "area_km2": 1022.2037
+    },
+    {
+      "cod_ibge": "1500503",
+      "municipio": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 748,
+      "area_km2": 332.8351
+    },
+    {
+      "cod_ibge": "1505809",
+      "municipio": "Portel",
+      "mesorregiao": "Marajó",
+      "n_alertas": 628,
+      "area_km2": 490.1945
+    },
+    {
+      "cod_ibge": "1508159",
+      "municipio": "Uruará",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 601,
+      "area_km2": 563.9105
+    },
+    {
+      "cod_ibge": "1503903",
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 527,
+      "area_km2": 548.6088
+    },
+    {
+      "cod_ibge": "1501006",
+      "municipio": "Aveiro",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 522,
+      "area_km2": 352.1661
+    },
+    {
+      "cod_ibge": "1505031",
+      "municipio": "Novo Progresso",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 507,
+      "area_km2": 140.9558
+    },
+    {
+      "cod_ibge": "1500404",
+      "municipio": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 429,
+      "area_km2": 241.8748
+    },
+    {
+      "cod_ibge": "1505106",
+      "municipio": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 399,
+      "area_km2": 114.0272
+    },
+    {
+      "cod_ibge": "1506005",
+      "municipio": "Prainha",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 382,
+      "area_km2": 232.3927
+    },
+    {
+      "cod_ibge": "1503754",
+      "municipio": "Jacareacanga",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 374,
+      "area_km2": 111.3517
+    },
+    {
+      "cod_ibge": "1504802",
+      "municipio": "Monte Alegre",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 366,
+      "area_km2": 141.1639
+    },
+    {
+      "cod_ibge": "1505650",
+      "municipio": "Placas",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 309,
+      "area_km2": 157.9443
+    },
+    {
+      "cod_ibge": "1505486",
+      "municipio": "Pacajá",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 305,
+      "area_km2": 50.7973
+    },
+    {
+      "cod_ibge": "1506187",
+      "municipio": "Rondon do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 304,
+      "area_km2": 137.3826
+    },
+    {
+      "cod_ibge": "1505502",
+      "municipio": "Paragominas",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 296,
+      "area_km2": 313.6372
+    },
+    {
+      "cod_ibge": "1504703",
+      "municipio": "Moju",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 276,
+      "area_km2": 86.2397
+    },
+    {
+      "cod_ibge": "1505304",
+      "municipio": "Oriximiná",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 273,
+      "area_km2": 82.1361
+    },
+    {
+      "cod_ibge": "1507953",
+      "municipio": "Tailândia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 265,
+      "area_km2": 94.8342
+    },
+    {
+      "cod_ibge": "1506195",
+      "municipio": "Rurópolis",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 248,
+      "area_km2": 75.5323
+    },
+    {
+      "cod_ibge": "1501956",
+      "municipio": "Cachoeira do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 222,
+      "area_km2": 46.7369
+    },
+    {
+      "cod_ibge": "1500859",
+      "municipio": "Anapu",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 209,
+      "area_km2": 42.6551
+    },
+    {
+      "cod_ibge": "1506583",
+      "municipio": "Santa Maria das Barreiras",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 207,
+      "area_km2": 33.9742
+    },
+    {
+      "cod_ibge": "1507805",
+      "municipio": "Senador José Porfírio",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 199,
+      "area_km2": 30.8532
+    },
+    {
+      "cod_ibge": "1508050",
+      "municipio": "Trairão",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 188,
+      "area_km2": 68.2883
+    },
+    {
+      "cod_ibge": "1505064",
+      "municipio": "Novo Repartimento",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 173,
+      "area_km2": 43.5063
+    },
+    {
+      "cod_ibge": "1503457",
+      "municipio": "Ipixuna do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 163,
+      "area_km2": 146.2153
+    },
+    {
+      "cod_ibge": "1504455",
+      "municipio": "Medicilândia",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 154,
+      "area_km2": 69.4539
+    },
+    {
+      "cod_ibge": "1502939",
+      "municipio": "Dom Eliseu",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 152,
+      "area_km2": 107.0545
+    },
+    {
+      "cod_ibge": "1503093",
+      "municipio": "Goianésia do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 148,
+      "area_km2": 60.8882
+    },
+    {
+      "cod_ibge": "1502764",
+      "municipio": "Cumaru do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 146,
+      "area_km2": 30.3798
+    },
+    {
+      "cod_ibge": "1508001",
+      "municipio": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 122,
+      "area_km2": 121.8317
+    },
+    {
+      "cod_ibge": "1503101",
+      "municipio": "Gurupá",
+      "mesorregiao": "Marajó",
+      "n_alertas": 117,
+      "area_km2": 93.776
+    },
+    {
+      "cod_ibge": "1506708",
+      "municipio": "Santana do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 113,
+      "area_km2": 20.3121
+    },
+    {
+      "cod_ibge": "1501105",
+      "municipio": "Bagre",
+      "mesorregiao": "Marajó",
+      "n_alertas": 102,
+      "area_km2": 39.5677
+    },
+    {
+      "cod_ibge": "1505908",
+      "municipio": "Porto de Moz",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 90,
+      "area_km2": 48.2235
+    },
+    {
+      "cod_ibge": "1503002",
+      "municipio": "Faro",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 84,
+      "area_km2": 58.1274
+    },
+    {
+      "cod_ibge": "1501451",
+      "municipio": "Belterra",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 78,
+      "area_km2": 77.5334
+    },
+    {
+      "cod_ibge": "1504208",
+      "municipio": "Marabá",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 78,
+      "area_km2": 13.7578
+    },
+    {
+      "cod_ibge": "1508126",
+      "municipio": "Ulianópolis",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 70,
+      "area_km2": 31.315
+    },
+    {
+      "cod_ibge": "1505437",
+      "municipio": "Ourilândia do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 63,
+      "area_km2": 19.8867
+    },
+    {
+      "cod_ibge": "1502855",
+      "municipio": "Curuá",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 60,
+      "area_km2": 8.5047
+    },
+    {
+      "cod_ibge": "1507979",
+      "municipio": "Terra Santa",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 58,
+      "area_km2": 23.2724
+    },
+    {
+      "cod_ibge": "1502509",
+      "municipio": "Chaves",
+      "mesorregiao": "Marajó",
+      "n_alertas": 57,
+      "area_km2": 33.3684
+    },
+    {
+      "cod_ibge": "1501725",
+      "municipio": "Brasil Novo",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 56,
+      "area_km2": 48.4149
+    },
+    {
+      "cod_ibge": "1500206",
+      "municipio": "Acará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 52,
+      "area_km2": 8.7138
+    },
+    {
+      "cod_ibge": "1502707",
+      "municipio": "Conceição do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 47,
+      "area_km2": 7.2022
+    },
+    {
+      "cod_ibge": "1503077",
+      "municipio": "Garrafão do Norte",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 38,
+      "area_km2": 5.8282
+    },
+    {
+      "cod_ibge": "1508308",
+      "municipio": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 37,
+      "area_km2": 5.5576
+    },
+    {
+      "cod_ibge": "1506161",
+      "municipio": "Rio Maria",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 35,
+      "area_km2": 6.7918
+    },
+    {
+      "cod_ibge": "1503705",
+      "municipio": "Itupiranga",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 33,
+      "area_km2": 3.7037
+    },
+    {
+      "cod_ibge": "1502806",
+      "municipio": "Curralinho",
+      "mesorregiao": "Marajó",
+      "n_alertas": 31,
+      "area_km2": 13.8299
+    },
+    {
+      "cod_ibge": "1501782",
+      "municipio": "Breu Branco",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 31,
+      "area_km2": 3.8568
+    },
+    {
+      "cod_ibge": "1504950",
+      "municipio": "Nova Esperança do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 30,
+      "area_km2": 5.4758
+    },
+    {
+      "cod_ibge": "1501204",
+      "municipio": "Baião",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 30,
+      "area_km2": 4.836
+    },
+    {
+      "cod_ibge": "1500347",
+      "municipio": "Água Azul do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 28,
+      "area_km2": 14.3423
+    },
+    {
+      "cod_ibge": "1500701",
+      "municipio": "Anajás",
+      "mesorregiao": "Marajó",
+      "n_alertas": 22,
+      "area_km2": 13.3963
+    },
+    {
+      "cod_ibge": "1502301",
+      "municipio": "Capitão Poço",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 22,
+      "area_km2": 9.0709
+    },
+    {
+      "cod_ibge": "1501576",
+      "municipio": "Bom Jesus do Tocantins",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 21,
+      "area_km2": 2.4065
+    },
+    {
+      "cod_ibge": "1507706",
+      "municipio": "São Sebastião da Boa Vista",
+      "mesorregiao": "Marajó",
+      "n_alertas": 20,
+      "area_km2": 16.9261
+    },
+    {
+      "cod_ibge": "1505205",
+      "municipio": "Oeiras do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 20,
+      "area_km2": 3.9417
+    },
+    {
+      "cod_ibge": "1508357",
+      "municipio": "Vitória do Xingu",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 18,
+      "area_km2": 26.0561
+    },
+    {
+      "cod_ibge": "1505536",
+      "municipio": "Parauapebas",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 18,
+      "area_km2": 4.2477
+    },
+    {
+      "cod_ibge": "1505700",
+      "municipio": "Ponta de Pedras",
+      "mesorregiao": "Marajó",
+      "n_alertas": 16,
+      "area_km2": 6.2928
+    },
+    {
+      "cod_ibge": "1507201",
+      "municipio": "São Domingos do Capim",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 16,
+      "area_km2": 3.4681
+    },
+    {
+      "cod_ibge": "1504505",
+      "municipio": "Melgaço",
+      "mesorregiao": "Marajó",
+      "n_alertas": 14,
+      "area_km2": 9.3978
+    },
+    {
+      "cod_ibge": "1505551",
+      "municipio": "Pau D'Arco",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 14,
+      "area_km2": 1.2945
+    },
+    {
+      "cod_ibge": "1507904",
+      "municipio": "Soure",
+      "mesorregiao": "Marajó",
+      "n_alertas": 13,
+      "area_km2": 3.3072
+    },
+    {
+      "cod_ibge": "1504604",
+      "municipio": "Mocajuba",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 13,
+      "area_km2": 2.3245
+    },
+    {
+      "cod_ibge": "1508407",
+      "municipio": "Xinguara",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 12,
+      "area_km2": 1.8518
+    },
+    {
+      "cod_ibge": "1502954",
+      "municipio": "Eldorado do Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 12,
+      "area_km2": 1.3263
+    },
+    {
+      "cod_ibge": "1507508",
+      "municipio": "São João do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 11,
+      "area_km2": 1.6403
+    },
+    {
+      "cod_ibge": "1501253",
+      "municipio": "Bannach",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 10,
+      "area_km2": 4.1449
+    },
+    {
+      "cod_ibge": "1508100",
+      "municipio": "Tucuruí",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 10,
+      "area_km2": 1.5801
+    },
+    {
+      "cod_ibge": "1503309",
+      "municipio": "Igarapé-Miri",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 8,
+      "area_km2": 3.1168
+    },
+    {
+      "cod_ibge": "1507607",
+      "municipio": "São Miguel do Guamá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 8,
+      "area_km2": 1.2567
+    },
+    {
+      "cod_ibge": "1500958",
+      "municipio": "Aurora do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 7,
+      "area_km2": 1.773
+    },
+    {
+      "cod_ibge": "1500305",
+      "municipio": "Afuá",
+      "mesorregiao": "Marajó",
+      "n_alertas": 7,
+      "area_km2": 1.2637
+    },
+    {
+      "cod_ibge": "1505635",
+      "municipio": "Piçarra",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 7,
+      "area_km2": 0.638
+    },
+    {
+      "cod_ibge": "1503044",
+      "municipio": "Floresta do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 7,
+      "area_km2": 0.5759
+    },
+    {
+      "cod_ibge": "1502152",
+      "municipio": "Canaã dos Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 6,
+      "area_km2": 1.0467
+    },
+    {
+      "cod_ibge": "1504406",
+      "municipio": "Marapanim",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 1.057
+    },
+    {
+      "cod_ibge": "1502103",
+      "municipio": "Cametá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 0.7941
+    },
+    {
+      "cod_ibge": "1502756",
+      "municipio": "Concórdia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 0.5332
+    },
+    {
+      "cod_ibge": "1500131",
+      "municipio": "Abel Figueiredo",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 5,
+      "area_km2": 0.4447
+    },
+    {
+      "cod_ibge": "1502905",
+      "municipio": "Curuçá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 4,
+      "area_km2": 1.5606
+    },
+    {
+      "cod_ibge": "1501402",
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 4,
+      "area_km2": 1.4465
+    },
+    {
+      "cod_ibge": "1501907",
+      "municipio": "Bujaru",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 4,
+      "area_km2": 0.3723
+    },
+    {
+      "cod_ibge": "1503804",
+      "municipio": "Jacundá",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 4,
+      "area_km2": 0.3434
+    },
+    {
+      "cod_ibge": "1504976",
+      "municipio": "Nova Ipixuna",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 4,
+      "area_km2": 0.343
+    },
+    {
+      "cod_ibge": "1506138",
+      "municipio": "Redenção",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.9597
+    },
+    {
+      "cod_ibge": "1501808",
+      "municipio": "Breves",
+      "mesorregiao": "Marajó",
+      "n_alertas": 3,
+      "area_km2": 0.8068
+    },
+    {
+      "cod_ibge": "1506203",
+      "municipio": "Salinópolis",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.3473
+    },
+    {
+      "cod_ibge": "1508209",
+      "municipio": "Vigia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.3132
+    },
+    {
+      "cod_ibge": "1507151",
+      "municipio": "São Domingos do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.2893
+    },
+    {
+      "cod_ibge": "1507474",
+      "municipio": "São João de Pirabas",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.2701
+    },
+    {
+      "cod_ibge": "1505403",
+      "municipio": "Ourém",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_km2": 0.2631
+    },
+    {
+      "cod_ibge": "1504901",
+      "municipio": "Muaná",
+      "mesorregiao": "Marajó",
+      "n_alertas": 2,
+      "area_km2": 1.5327
+    },
+    {
+      "cod_ibge": "1505601",
+      "municipio": "Peixe-Boi",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.3573
+    },
+    {
+      "cod_ibge": "1507409",
+      "municipio": "São Francisco do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.319
+    },
+    {
+      "cod_ibge": "1504307",
+      "municipio": "Maracanã",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.2421
+    },
+    {
+      "cod_ibge": "1501758",
+      "municipio": "Brejo Grande do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.2417
+    },
+    {
+      "cod_ibge": "1506104",
+      "municipio": "Primavera",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.2164
+    },
+    {
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1961
+    },
+    {
+      "cod_ibge": "1506302",
+      "municipio": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "n_alertas": 2,
+      "area_km2": 0.1904
+    },
+    {
+      "cod_ibge": "1508084",
+      "municipio": "Tucumã",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1884
+    },
+    {
+      "cod_ibge": "1507466",
+      "municipio": "São João da Ponta",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1664
+    },
+    {
+      "cod_ibge": "1502202",
+      "municipio": "Capanema",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1589
+    },
+    {
+      "cod_ibge": "1506500",
+      "municipio": "Santa Izabel do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 2,
+      "area_km2": 0.1559
+    },
+    {
+      "cod_ibge": "1506112",
+      "municipio": "Quatipuru",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_km2": 0.1396
+    },
+    {
+      "cod_ibge": "1505007",
+      "municipio": "Nova Timboteua",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1904
+    },
+    {
+      "cod_ibge": "1505494",
+      "municipio": "Palestina do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1422
+    },
+    {
+      "cod_ibge": "1506906",
+      "municipio": "Santarém Novo",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1253
+    },
+    {
+      "cod_ibge": "1501600",
+      "municipio": "Bonito",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.1063
+    },
+    {
+      "cod_ibge": "1506351",
+      "municipio": "Santa Bárbara do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_km2": 0.0752
+    },
+    {
+      "cod_ibge": "1506559",
+      "municipio": "Santa Luzia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0687
+    },
+    {
+      "cod_ibge": "1503200",
+      "municipio": "Igarapé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0684
+    },
+    {
+      "cod_ibge": "1501303",
+      "municipio": "Barcarena",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_km2": 0.0683
+    },
+    {
+      "cod_ibge": "1507458",
+      "municipio": "São Geraldo do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0028
+    },
+    {
+      "cod_ibge": "1504109",
+      "municipio": "Magalhães Barata",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_km2": 0.0008
+    }
+  ],
+  "ranking_desmatamento": [
+    {
+      "cod_ibge": "1500602",
+      "municipio": "Altamira",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 589,
+      "area_ha": 19283.51
+    },
+    {
+      "cod_ibge": "1507300",
+      "municipio": "São Félix do Xingu",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 532,
+      "area_ha": 12338.7
+    },
+    {
+      "cod_ibge": "1503606",
+      "municipio": "Itaituba",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 554,
+      "area_ha": 8684.92
+    },
+    {
+      "cod_ibge": "1505809",
+      "municipio": "Portel",
+      "mesorregiao": "Marajó",
+      "n_alertas": 399,
+      "area_ha": 8021.32
+    },
+    {
+      "cod_ibge": "1505064",
+      "municipio": "Novo Repartimento",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 171,
+      "area_ha": 4317.86
+    },
+    {
+      "cod_ibge": "1505486",
+      "municipio": "Pacajá",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 277,
+      "area_ha": 4117.18
+    },
+    {
+      "cod_ibge": "1505031",
+      "municipio": "Novo Progresso",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 217,
+      "area_ha": 4020.36
+    },
+    {
+      "cod_ibge": "1500503",
+      "municipio": "Almeirim",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 229,
+      "area_ha": 3989.11
+    },
+    {
+      "cod_ibge": "1508159",
+      "municipio": "Uruará",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 164,
+      "area_ha": 3228.26
+    },
+    {
+      "cod_ibge": "1503754",
+      "municipio": "Jacareacanga",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 208,
+      "area_ha": 3019.43
+    },
+    {
+      "cod_ibge": "1504703",
+      "municipio": "Moju",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 186,
+      "area_ha": 2926.73
+    },
+    {
+      "cod_ibge": "1505502",
+      "municipio": "Paragominas",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 135,
+      "area_ha": 2863.69
+    },
+    {
+      "cod_ibge": "1504802",
+      "municipio": "Monte Alegre",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 195,
+      "area_ha": 2770.27
+    },
+    {
+      "cod_ibge": "1500859",
+      "municipio": "Anapu",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 191,
+      "area_ha": 2727.12
+    },
+    {
+      "cod_ibge": "1506005",
+      "municipio": "Prainha",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 182,
+      "area_ha": 2678.51
+    },
+    {
+      "cod_ibge": "1506807",
+      "municipio": "Santarém",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 96,
+      "area_ha": 2601.05
+    },
+    {
+      "cod_ibge": "1506195",
+      "municipio": "Rurópolis",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 147,
+      "area_ha": 2537.85
+    },
+    {
+      "cod_ibge": "1507805",
+      "municipio": "Senador José Porfírio",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 182,
+      "area_ha": 2304.05
+    },
+    {
+      "cod_ibge": "1508050",
+      "municipio": "Trairão",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 126,
+      "area_ha": 2288.85
+    },
+    {
+      "cod_ibge": "1506583",
+      "municipio": "Santa Maria das Barreiras",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 141,
+      "area_ha": 2142.86
+    },
+    {
+      "cod_ibge": "1501956",
+      "municipio": "Cachoeira do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 142,
+      "area_ha": 2056.12
+    },
+    {
+      "cod_ibge": "1505106",
+      "municipio": "Óbidos",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 176,
+      "area_ha": 1880.06
+    },
+    {
+      "cod_ibge": "1506187",
+      "municipio": "Rondon do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 130,
+      "area_ha": 1877.37
+    },
+    {
+      "cod_ibge": "1501006",
+      "municipio": "Aveiro",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 149,
+      "area_ha": 1778.03
+    },
+    {
+      "cod_ibge": "1504455",
+      "municipio": "Medicilândia",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 114,
+      "area_ha": 1593.42
+    },
+    {
+      "cod_ibge": "1505650",
+      "municipio": "Placas",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 93,
+      "area_ha": 1570.84
+    },
+    {
+      "cod_ibge": "1502764",
+      "municipio": "Cumaru do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 80,
+      "area_ha": 1467.32
+    },
+    {
+      "cod_ibge": "1507953",
+      "municipio": "Tailândia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 109,
+      "area_ha": 1465.4
+    },
+    {
+      "cod_ibge": "1500404",
+      "municipio": "Alenquer",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 115,
+      "area_ha": 1355.53
+    },
+    {
+      "cod_ibge": "1501105",
+      "municipio": "Bagre",
+      "mesorregiao": "Marajó",
+      "n_alertas": 57,
+      "area_ha": 1062.25
+    },
+    {
+      "cod_ibge": "1503457",
+      "municipio": "Ipixuna do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 57,
+      "area_ha": 916.64
+    },
+    {
+      "cod_ibge": "1505304",
+      "municipio": "Oriximiná",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 83,
+      "area_ha": 910.59
+    },
+    {
+      "cod_ibge": "1502939",
+      "municipio": "Dom Eliseu",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 44,
+      "area_ha": 888.21
+    },
+    {
+      "cod_ibge": "1504208",
+      "municipio": "Marabá",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 66,
+      "area_ha": 849.29
+    },
+    {
+      "cod_ibge": "1508001",
+      "municipio": "Tomé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 52,
+      "area_ha": 819.25
+    },
+    {
+      "cod_ibge": "1503093",
+      "municipio": "Goianésia do Pará",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 57,
+      "area_ha": 789.01
+    },
+    {
+      "cod_ibge": "1506708",
+      "municipio": "Santana do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 65,
+      "area_ha": 716.36
+    },
+    {
+      "cod_ibge": "1503077",
+      "municipio": "Garrafão do Norte",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 38,
+      "area_ha": 582.82
+    },
+    {
+      "cod_ibge": "1503903",
+      "municipio": "Juruti",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 47,
+      "area_ha": 568.28
+    },
+    {
+      "cod_ibge": "1502855",
+      "municipio": "Curuá",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 45,
+      "area_ha": 541.34
+    },
+    {
+      "cod_ibge": "1502707",
+      "municipio": "Conceição do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 41,
+      "area_ha": 513.63
+    },
+    {
+      "cod_ibge": "1505908",
+      "municipio": "Porto de Moz",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 49,
+      "area_ha": 503.83
+    },
+    {
+      "cod_ibge": "1507979",
+      "municipio": "Terra Santa",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 44,
+      "area_ha": 453.0
+    },
+    {
+      "cod_ibge": "1500206",
+      "municipio": "Acará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 39,
+      "area_ha": 429.69
+    },
+    {
+      "cod_ibge": "1508308",
+      "municipio": "Viseu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 29,
+      "area_ha": 427.36
+    },
+    {
+      "cod_ibge": "1501725",
+      "municipio": "Brasil Novo",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 30,
+      "area_ha": 400.52
+    },
+    {
+      "cod_ibge": "1503705",
+      "municipio": "Itupiranga",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 32,
+      "area_ha": 349.47
+    },
+    {
+      "cod_ibge": "1508126",
+      "municipio": "Ulianópolis",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 28,
+      "area_ha": 297.27
+    },
+    {
+      "cod_ibge": "1505437",
+      "municipio": "Ourilândia do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 29,
+      "area_ha": 262.06
+    },
+    {
+      "cod_ibge": "1501204",
+      "municipio": "Baião",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 22,
+      "area_ha": 260.65
+    },
+    {
+      "cod_ibge": "1503002",
+      "municipio": "Faro",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 25,
+      "area_ha": 245.8
+    },
+    {
+      "cod_ibge": "1501782",
+      "municipio": "Breu Branco",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 24,
+      "area_ha": 234.55
+    },
+    {
+      "cod_ibge": "1504604",
+      "municipio": "Mocajuba",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 13,
+      "area_ha": 232.45
+    },
+    {
+      "cod_ibge": "1504950",
+      "municipio": "Nova Esperança do Piriá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 19,
+      "area_ha": 192.46
+    },
+    {
+      "cod_ibge": "1501576",
+      "municipio": "Bom Jesus do Tocantins",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 19,
+      "area_ha": 186.35
+    },
+    {
+      "cod_ibge": "1507201",
+      "municipio": "São Domingos do Capim",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 13,
+      "area_ha": 183.31
+    },
+    {
+      "cod_ibge": "1507508",
+      "municipio": "São João do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 10,
+      "area_ha": 152.84
+    },
+    {
+      "cod_ibge": "1505536",
+      "municipio": "Parauapebas",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 13,
+      "area_ha": 148.62
+    },
+    {
+      "cod_ibge": "1500347",
+      "municipio": "Água Azul do Norte",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 10,
+      "area_ha": 145.37
+    },
+    {
+      "cod_ibge": "1502954",
+      "municipio": "Eldorado do Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 12,
+      "area_ha": 132.63
+    },
+    {
+      "cod_ibge": "1505551",
+      "municipio": "Pau D'Arco",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 14,
+      "area_ha": 129.45
+    },
+    {
+      "cod_ibge": "1506161",
+      "municipio": "Rio Maria",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 12,
+      "area_ha": 128.8
+    },
+    {
+      "cod_ibge": "1501253",
+      "municipio": "Bannach",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 7,
+      "area_ha": 105.28
+    },
+    {
+      "cod_ibge": "1508100",
+      "municipio": "Tucuruí",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 9,
+      "area_ha": 100.67
+    },
+    {
+      "cod_ibge": "1505205",
+      "municipio": "Oeiras do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 7,
+      "area_ha": 98.01
+    },
+    {
+      "cod_ibge": "1508357",
+      "municipio": "Vitória do Xingu",
+      "mesorregiao": "Sudoeste Paraense",
+      "n_alertas": 7,
+      "area_ha": 92.4
+    },
+    {
+      "cod_ibge": "1502301",
+      "municipio": "Capitão Poço",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 8,
+      "area_ha": 88.97
+    },
+    {
+      "cod_ibge": "1501451",
+      "municipio": "Belterra",
+      "mesorregiao": "Baixo Amazonas",
+      "n_alertas": 6,
+      "area_ha": 84.48
+    },
+    {
+      "cod_ibge": "1500958",
+      "municipio": "Aurora do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 6,
+      "area_ha": 81.84
+    },
+    {
+      "cod_ibge": "1508407",
+      "municipio": "Xinguara",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 9,
+      "area_ha": 78.26
+    },
+    {
+      "cod_ibge": "1504406",
+      "municipio": "Marapanim",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 4,
+      "area_ha": 74.59
+    },
+    {
+      "cod_ibge": "1503044",
+      "municipio": "Floresta do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 6,
+      "area_ha": 53.78
+    },
+    {
+      "cod_ibge": "1502756",
+      "municipio": "Concórdia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 5,
+      "area_ha": 53.32
+    },
+    {
+      "cod_ibge": "1505635",
+      "municipio": "Piçarra",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 5,
+      "area_ha": 48.93
+    },
+    {
+      "cod_ibge": "1507607",
+      "municipio": "São Miguel do Guamá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 4,
+      "area_ha": 46.84
+    },
+    {
+      "cod_ibge": "1501808",
+      "municipio": "Breves",
+      "mesorregiao": "Marajó",
+      "n_alertas": 2,
+      "area_ha": 44.52
+    },
+    {
+      "cod_ibge": "1501907",
+      "municipio": "Bujaru",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 4,
+      "area_ha": 37.23
+    },
+    {
+      "cod_ibge": "1505601",
+      "municipio": "Peixe-Boi",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 35.73
+    },
+    {
+      "cod_ibge": "1506203",
+      "municipio": "Salinópolis",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_ha": 34.73
+    },
+    {
+      "cod_ibge": "1503804",
+      "municipio": "Jacundá",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 4,
+      "area_ha": 34.34
+    },
+    {
+      "cod_ibge": "1504976",
+      "municipio": "Nova Ipixuna",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 4,
+      "area_ha": 34.3
+    },
+    {
+      "cod_ibge": "1502509",
+      "municipio": "Chaves",
+      "mesorregiao": "Marajó",
+      "n_alertas": 2,
+      "area_ha": 34.14
+    },
+    {
+      "cod_ibge": "1503101",
+      "municipio": "Gurupá",
+      "mesorregiao": "Marajó",
+      "n_alertas": 3,
+      "area_ha": 31.71
+    },
+    {
+      "cod_ibge": "1508209",
+      "municipio": "Vigia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_ha": 31.32
+    },
+    {
+      "cod_ibge": "1507151",
+      "municipio": "São Domingos do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 3,
+      "area_ha": 28.93
+    },
+    {
+      "cod_ibge": "1502103",
+      "municipio": "Cametá",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 26.47
+    },
+    {
+      "cod_ibge": "1505403",
+      "municipio": "Ourém",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 3,
+      "area_ha": 26.31
+    },
+    {
+      "cod_ibge": "1504307",
+      "municipio": "Maracanã",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 24.21
+    },
+    {
+      "cod_ibge": "1501758",
+      "municipio": "Brejo Grande do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 24.17
+    },
+    {
+      "cod_ibge": "1506104",
+      "municipio": "Primavera",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 21.64
+    },
+    {
+      "cod_ibge": "1500131",
+      "municipio": "Abel Figueiredo",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 3,
+      "area_ha": 20.01
+    },
+    {
+      "cod_ibge": "1500701",
+      "municipio": "Anajás",
+      "mesorregiao": "Marajó",
+      "n_alertas": 1,
+      "area_ha": 19.29
+    },
+    {
+      "cod_ibge": "1505007",
+      "municipio": "Nova Timboteua",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 19.04
+    },
+    {
+      "cod_ibge": "1508084",
+      "municipio": "Tucumã",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 18.84
+    },
+    {
+      "cod_ibge": "1507466",
+      "municipio": "São João da Ponta",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 16.64
+    },
+    {
+      "cod_ibge": "1504901",
+      "municipio": "Muaná",
+      "mesorregiao": "Marajó",
+      "n_alertas": 1,
+      "area_ha": 15.92
+    },
+    {
+      "cod_ibge": "1502202",
+      "municipio": "Capanema",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 15.89
+    },
+    {
+      "cod_ibge": "1502152",
+      "municipio": "Canaã dos Carajás",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 15.67
+    },
+    {
+      "cod_ibge": "1506500",
+      "municipio": "Santa Izabel do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 2,
+      "area_ha": 15.59
+    },
+    {
+      "cod_ibge": "1506906",
+      "municipio": "Santarém Novo",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 12.53
+    },
+    {
+      "cod_ibge": "1501402",
+      "municipio": "Belém",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_ha": 12.04
+    },
+    {
+      "cod_ibge": "1501600",
+      "municipio": "Bonito",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 10.63
+    },
+    {
+      "cod_ibge": "1503507",
+      "municipio": "Irituia",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 9.47
+    },
+    {
+      "cod_ibge": "1507409",
+      "municipio": "São Francisco do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 9.41
+    },
+    {
+      "cod_ibge": "1503309",
+      "municipio": "Igarapé-Miri",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 9.27
+    },
+    {
+      "cod_ibge": "1507474",
+      "municipio": "São João de Pirabas",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 2,
+      "area_ha": 8.79
+    },
+    {
+      "cod_ibge": "1506351",
+      "municipio": "Santa Bárbara do Pará",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_ha": 7.52
+    },
+    {
+      "cod_ibge": "1506112",
+      "municipio": "Quatipuru",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 7.0
+    },
+    {
+      "cod_ibge": "1506302",
+      "municipio": "Salvaterra",
+      "mesorregiao": "Marajó",
+      "n_alertas": 1,
+      "area_ha": 6.9
+    },
+    {
+      "cod_ibge": "1506559",
+      "municipio": "Santa Luzia do Pará",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 6.87
+    },
+    {
+      "cod_ibge": "1503200",
+      "municipio": "Igarapé-Açu",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 6.84
+    },
+    {
+      "cod_ibge": "1501303",
+      "municipio": "Barcarena",
+      "mesorregiao": "Metropolitana de Belém",
+      "n_alertas": 1,
+      "area_ha": 6.83
+    },
+    {
+      "cod_ibge": "1506138",
+      "municipio": "Redenção",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 1.37
+    },
+    {
+      "cod_ibge": "1507458",
+      "municipio": "São Geraldo do Araguaia",
+      "mesorregiao": "Sudeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 0.28
+    },
+    {
+      "cod_ibge": "1504109",
+      "municipio": "Magalhães Barata",
+      "mesorregiao": "Nordeste Paraense",
+      "n_alertas": 1,
+      "area_ha": 0.08
+    }
+  ]
+}

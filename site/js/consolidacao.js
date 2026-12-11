@@ -73,12 +73,24 @@
       }
     }
 
+    const municipiosDoRegistro = new Map();
+    for (const m of Object.values(bio?.municipios || {})) {
+      for (const id of m.empreendimentos_ids || []) {
+        const canonico = MESMO_REGISTRO[id] || id;
+        if (!municipiosDoRegistro.has(canonico)) municipiosDoRegistro.set(canonico, new Set());
+        municipiosDoRegistro.get(canonico).add(String(m.cod_ibge));
+      }
+    }
+
     const empreendimentos = deduplicar(bio?.empreendimentos || []);
     for (const r of empreendimentos) {
-      if (!dentro(r.cod_ibge)) continue;
+      const cods = new Set(municipiosDoRegistro.get(r.id) || []);
+      if (r.cod_ibge) cods.add(String(r.cod_ibge));
+      const noFiltro = filtro ? [...cods].filter((c) => filtro.has(c)) : [...cods];
+      if (filtro && noFiltro.length === 0) continue;
       const p = obter(porRegistro[r.cadeia] || r.cadeia, r.cadeia_rotulo);
       p.iniciativas.push(r);
-      if (r.cod_ibge) p.municipios.add(String(r.cod_ibge));
+      noFiltro.forEach((c) => p.municipios.add(c));
     }
 
     const produtos = {};
@@ -100,6 +112,7 @@
       totais.quantidade_t += p.quantidade_t;
       totais.iniciativas.push(...p.iniciativas);
     }
+    totais.iniciativas = [...new Map(totais.iniciativas.map((r) => [r.id, r])).values()];
     totais.n_iniciativas = totais.iniciativas.length;
 
     const camadas = {
