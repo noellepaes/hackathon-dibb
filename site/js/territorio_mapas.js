@@ -87,8 +87,10 @@
         fetch(URLS.queim).then((r) => r.json()),
       ]);
       estado.dados = { malha, regioes, bio, prio, queim };
+      estado.consolidado = consolidar(null);
 
       popularFiltrosCompartilhados();
+      rotularCamadasBio();
       ligarEventos();
       inicializarMapaBio();
       inicializarMapaPrio();
@@ -107,6 +109,19 @@
 
   function codigosNaRegiao() {
     return new Set(regiaoAtual().municipios_ibge || []);
+  }
+
+  function consolidar(cods) {
+    const total = Object.keys(estado.dados.regioes?.municipios || {}).length;
+    const filtro = cods && cods.size < total ? cods : null;
+    return window.FlorestaConsolidacao.consolidarProdutos(estado.dados.bio, estado.dados.queim?.alertas, filtro);
+  }
+
+  function rotularCamadasBio() {
+    document.querySelectorAll("#bio-camada-emp option[data-rotulo]").forEach((opt) => {
+      const lista = estado.consolidado.camadas[opt.value] || [];
+      opt.textContent = `${opt.dataset.rotulo} (${fmtNum(lista.length)})`;
+    });
   }
 
   function popularFiltrosCompartilhados() {
@@ -357,12 +372,7 @@
     if (estado.bioCamadaEmp === "nenhum") return;
 
     const cods = codigosNaRegiao();
-    const lista =
-      estado.bioCamadaEmp === "empreendimentos"
-        ? estado.dados.bio.empreendimentos
-        : estado.bioCamadaEmp === "em_verificacao"
-          ? estado.dados.bio.em_verificacao
-          : estado.dados.bio.apoio_governanca;
+    const lista = estado.consolidado.camadas[estado.bioCamadaEmp];
 
     for (const item of lista || []) {
       if (item.latitude == null || item.longitude == null) continue;
@@ -417,10 +427,10 @@
   function renderResumoBio(cods) {
     const el = $("resumo-bio");
     if (!el) return;
-    const muns = [...cods].map((c) => estado.dados.bio.municipios[c]).filter(Boolean);
-    const val = muns.reduce((s, m) => s + (m.valor_producao_mil_reais || 0), 0);
-    const qtd = muns.reduce((s, m) => s + (m.quantidade_produzida_t || 0), 0);
-    const emps = muns.reduce((s, m) => s + (m.n_empreendimentos_mapeados || 0), 0);
+    const { totais } = consolidar(cods);
+    const val = totais.valor_mil_reais;
+    const qtd = totais.quantidade_t;
+    const emps = totais.n_iniciativas;
     el.innerHTML = `
       <span><strong>${fmtMoedaMil(val)}</strong> valor observado (${estado.dados.bio.meta.ano_referencia})</span>
       <span><strong>${fmtNum(qtd, 0)} t</strong> produção</span>
@@ -481,7 +491,7 @@
       .map((s) => `<span>${s.ano}: ${fmtMoedaMil(s.valor_mil_reais)}</span>`)
       .join(" · ");
 
-    const emps = (estado.dados.bio.empreendimentos || []).filter((e) => e.cod_ibge === cod);
+    const emps = consolidar(new Set([cod])).totais.iniciativas;
     const empsHtml = emps.length
       ? `<p><strong>Iniciativas e empreendimentos mapeados (${emps.length})</strong></p>
          <ul class="motivos">${emps
@@ -536,8 +546,9 @@
     if (!ficha) return;
     const reg = regiaoAtual();
     const muns = [...cods].map((c) => estado.dados.bio.municipios[c]).filter(Boolean);
-    const val = muns.reduce((s, m) => s + (m.valor_producao_mil_reais || 0), 0);
-    const qtd = muns.reduce((s, m) => s + (m.quantidade_produzida_t || 0), 0);
+    const { totais } = consolidar(cods);
+    const val = totais.valor_mil_reais;
+    const qtd = totais.quantidade_t;
     const comDados = muns.filter((m) => m.tem_dados_producao).length;
 
     ficha.classList.remove("vazia");

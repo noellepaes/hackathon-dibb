@@ -26,9 +26,11 @@
           src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
           crossorigin=""></script>
+  <script defer src="js/consolidacao.js"></script>
   <script defer src="js/secoes.js"></script>
   <script defer src="js/app.js"></script>
   <script defer src="js/territorio_mapas.js"></script>
+  <script defer src="js/navegacao.js"></script>
 </head>
 
 <body>
@@ -86,7 +88,7 @@
           </p>
           <dl>
             <div><dt>Fonte</dt><dd id="hud-fonte">INPE — Programa Queimadas</dd></div>
-            <div><dt>Atualizado em</dt><dd id="hud-atualizado\  \\\z\\z">carregando…</dd></div>
+            <div><dt>Atualizado em</dt><dd id="hud-atualizado">carregando…</dd></div>
             <div><dt>Centro do mapa</dt><dd>3°48′ S · 52°30′ O</dd></div>
           </dl>
         </aside>
@@ -162,7 +164,6 @@
           </label>
         </div>
 
-        <!-- ==================== MAPA 1: BIOECONOMIA ==================== -->
         <div id="painel-mapa-bioeconomia" class="painel-modulo">
           <section class="toolbar">
             <label for="bio-indicador">
@@ -178,9 +179,9 @@
             <label for="bio-camada-emp">
               Registros mapeados (mandioca)
               <select id="bio-camada-emp">
-                <option value="empreendimentos">Empreendimentos (11)</option>
-                <option value="em_verificacao">Em verificação (13)</option>
-                <option value="apoio_governanca">Apoio e governança (3)</option>
+                <option value="empreendimentos" data-rotulo="Empreendimentos">Empreendimentos</option>
+                <option value="em_verificacao" data-rotulo="Em verificação">Em verificação</option>
+                <option value="apoio_governanca" data-rotulo="Apoio e governança">Apoio e governança</option>
                 <option value="nenhum">Ocultar pontos</option>
               </select>
             </label>
@@ -206,7 +207,6 @@
           </div>
         </div>
 
-        <!-- ==================== MAPA 2: QUEIMADAS (PRESERVADO) ==================== -->
         <div id="painel-mapa-queimadas" class="painel-modulo" hidden>
           <div class="aviso-foco" role="note">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 0 2 1 3 2 3 0-3 0-5 1-8z"/></svg>
@@ -275,7 +275,6 @@
           </div>
         </div>
 
-        <!-- ==================== MAPA 3: PRIORIDADE TERRITORIAL ==================== -->
         <div id="painel-mapa-prioridade" class="painel-modulo" hidden>
           <section class="toolbar">
             <label for="prio-nivel-filtro">

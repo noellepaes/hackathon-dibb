@@ -257,48 +257,27 @@
     }
   }
 
-  const MAPA_CADEIA_BIO = {
-    acai: { sidra: ["acai"], emp: ["acai"] },
-    castanha: { sidra: ["castanha"], emp: ["castanha"] },
-    cacau: { sidra: ["cacau"], emp: ["cacau"] },
-    mandioca: { sidra: ["mandioca"], emp: ["mandioca"] },
-    pesca: { sidra: [], emp: ["pesca_pirarucu"] },
-    florestais: { sidra: ["extrativismo"], emp: ["madeira_manejo"] },
-  };
-
   function preencherBioeconomia(alertas) {
-    const ibgeComAlerta = new Set((alertas || []).map((a) => String(a.cod_ibge || "")));
     fetch("data/dados_bioeconomia.json", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .then((bio) => {
-        if (!bio || !bio.municipios) return;
-        const muns = bio.municipios;
-        const emps = bio.empreendimentos || [];
+        if (!bio || !bio.municipios || !window.FlorestaConsolidacao) return;
+        const { produtos } = window.FlorestaConsolidacao.consolidarProdutos(bio, alertas);
 
         document.querySelectorAll(".bio-card[data-cadeia]").forEach((card) => {
-          const cfg = MAPA_CADEIA_BIO[card.dataset.cadeia];
+          const produto = produtos[card.dataset.cadeia];
           const dado = card.querySelector(".bio-dado");
-          if (!cfg || !dado) return;
+          if (!produto || !dado) return;
 
-          const munCadeia = new Set();
-          Object.values(muns).forEach((m) => {
-            const cads = m.cadeias || {};
-            if (cfg.sidra.some((k) => cads[k] && (cads[k].valor_mil_reais > 0 || cads[k].quantidade_t > 0))) {
-              munCadeia.add(String(m.cod_ibge));
-            }
-          });
-          const empsCadeia = emps.filter((e) => cfg.emp.includes(e.cadeia));
-          empsCadeia.forEach((e) => { if (e.cod_ibge) munCadeia.add(String(e.cod_ibge)); });
-
-          let nAlertas = 0;
-          munCadeia.forEach((cod) => { if (ibgeComAlerta.has(cod)) nAlertas += 1; });
+          const nAlertas = produto.n_municipios_com_alerta;
+          const nIniciativas = produto.n_iniciativas;
 
           const partes = [];
           if (nAlertas > 0) {
             partes.push(`${fmtNum(nAlertas)} ${nAlertas === 1 ? "município com alerta" : "municípios com alerta"}`);
           }
-          if (empsCadeia.length > 0) {
-            partes.push(`${fmtNum(empsCadeia.length)} ${empsCadeia.length === 1 ? "iniciativa mapeada" : "iniciativas mapeadas"}`);
+          if (nIniciativas > 0) {
+            partes.push(`${fmtNum(nIniciativas)} ${nIniciativas === 1 ? "iniciativa mapeada" : "iniciativas mapeadas"}`);
           }
 
           if (partes.length > 0) {
